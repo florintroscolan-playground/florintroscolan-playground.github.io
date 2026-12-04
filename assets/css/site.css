@@ -5639,7 +5639,7 @@ img.is-crop.obj-50-50,
 
 @media (width >= 768px) {
   .sx-brow {
-    grid-template-columns: 110px minmax(0, 1fr);
+    grid-template-columns: 200px minmax(0, 1fr);
     align-items: center;
   }
 }
@@ -5716,6 +5716,152 @@ img.is-crop.obj-50-50,
   color: var(--sx-brand);
 }
 
+
+/* token rows: token name, then the components that use it; hovering a row dims the others */
+.sx-spec code {
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0;
+  color: var(--fg);
+}
+
+.sx-thead,
+.sx-trow {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 10px 14px;
+  align-items: center;
+}
+
+.sx-thead {
+  font-size: 10px;
+}
+
+.sx-thead span:first-child {
+  grid-column: 2;
+}
+
+.sx-thead span:last-child {
+  display: none;
+}
+
+.sx-trows {
+  display: grid;
+}
+
+.sx-trow {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  transition: opacity .2s var(--ease);
+}
+
+.sx-trows:has(.sx-trow:hover) .sx-trow:not(:hover) {
+  opacity: .4;
+}
+
+.sx-tsw {
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.sx-tname {
+  display: grid;
+  gap: 2px;
+}
+
+.sx-alias {
+  color: var(--fg-muted);
+  font-size: 10px;
+  text-transform: none;
+  letter-spacing: .02em;
+}
+
+.sx-tarrow {
+  display: none;
+}
+
+.sx-uses {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 2;
+  gap: 6px;
+}
+
+.sx-uses li {
+  padding: 3px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 14px;
+  line-height: 1.4;
+  transition: border-color .2s var(--ease);
+}
+
+.sx-trow:hover .sx-uses li {
+  border-color: var(--orange);
+}
+
+@media (width >= 640px) {
+  .sx-thead,
+  .sx-trow {
+    grid-template-columns: 24px minmax(0, 200px) 32px minmax(0, 1fr);
+  }
+
+  .sx-thead span:last-child {
+    display: block;
+    grid-column: 4;
+  }
+
+  .sx-tarrow {
+    position: relative;
+    display: block;
+    height: 1px;
+    background: repeating-linear-gradient(90deg, var(--muted-d) 0 3px, transparent 3px 6px);
+  }
+
+  .sx-tarrow::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    right: 0;
+    border: 3.5px solid transparent;
+    border-right: 0;
+    border-left: 5px solid var(--muted-d);
+  }
+
+  .sx-trow:hover .sx-tarrow {
+    background: repeating-linear-gradient(90deg, var(--orange) 0 3px, transparent 3px 6px);
+  }
+
+  .sx-trow:hover .sx-tarrow::after {
+    border-left-color: var(--orange);
+  }
+
+  .sx-uses {
+    grid-column: 4;
+  }
+}
+
+.sx-spec-fin .sx-accs {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.sx-acc > span:last-child {
+  display: grid;
+  gap: 2px;
+}
+
+.sx-buses {
+  max-width: 24ch;
+  margin-top: 6px;
+  line-height: 1.3;
+}
+
+.sx-buses code {
+  color: var(--fg-muted);
+  font-size: 11px;
+}
 
 /* Coded diagrams, round 15 (site.js initDiagrams): small interactive versions of four diagram images.
    Panel, radii and type follow the figures; orange only where the image or the decision needs it.
