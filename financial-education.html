@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f899fcbe">
+    <link rel="stylesheet" href="assets/css/site.css?v=501deb8e">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -154,7 +154,7 @@
                 <span class="chip">Gamification</span>
               </li>
             </ul>
-            <p class="mono read-time">4 min&nbsp;read</p>
+            <p class="mono read-time">5 min&nbsp;read</p>
           </div>
           <div class="case-glance case-glance-hero" id="overview" data-glance="financial-education">
             <h2 class="sr">At a&nbsp;glance</h2>
@@ -451,257 +451,426 @@
                 <p class="body is-muted">15 templates, buildable on Next.js 14 and Ant Design 5 from day one, with responsive&nbsp;notes.</p>
               </li>
             </ol>
-            <div class="case-art sys-art">
-              <h3 class="t-h3 rv">One card, eight&nbsp;slots</h3>
-              <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
-                <div class="dg sx-anat" data-diagram="anatomy" data-view="all" data-on="">
-                  <div class="dg-toggle js-only" role="group" aria-label="Card setup">
-                    <button class="dg-tog" type="button" aria-pressed="true" data-show="all">All slots</button>
-                    <button class="dg-tog" type="button" aria-pressed="false" data-show="required">Required only</button>
-                    <button class="dg-tog" type="button" aria-pressed="false" data-show="progress">My courses</button>
-                  </div>
-                  <div class="sx-anat-grid">
-                    <div class="sx-stage">
-                      <div class="sx-card" aria-hidden="true">
-                        <div class="sx-media">
-                          <span class="sx-badge" data-slot="1" data-n="1">New<b class="sx-mk" aria-hidden="true">1</b></span>
-                          <span class="sx-corner" data-slot="2" data-n="2">4h<b class="sx-mk" aria-hidden="true">2</b></span>
+            <div class="sx-tabs-wrap" data-case="financial-education">
+              <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
+                <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-foundations" aria-controls="sxp-foundations" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">02</span>Foundations</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-states" aria-controls="sxp-states" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">03</span>States</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-handoff" aria-controls="sxp-handoff" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">04</span>Handoff</button>
+              </div>
+              <div class="sx-panels">
+                <div class="sx-panel" role="tabpanel" id="sxp-components" aria-labelledby="sxt-components" data-tab="components">
+                  <h3 class="sx-panel-title mono is-muted">Components</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">One card, eight&nbsp;slots</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
+                      <div class="dg sx-anat" data-diagram="anatomy" data-view="all" data-on="">
+                        <div class="dg-toggle js-only" role="group" aria-label="Card setup">
+                          <button class="dg-tog" type="button" aria-pressed="true" data-show="all">All slots</button>
+                          <button class="dg-tog" type="button" aria-pressed="false" data-show="required">Required only</button>
+                          <button class="dg-tog" type="button" aria-pressed="false" data-show="progress">My courses</button>
                         </div>
-                        <div class="sx-body">
-                          <span class="sx-tag" data-slot="3" data-n="3">Category<b class="sx-mk" aria-hidden="true">3</b></span>
-                          <span class="sx-title" data-slot="4" data-n="4">Resource title, two lines at most<b class="sx-mk" aria-hidden="true">4</b></span>
-                          <span class="sx-desc" data-slot="5" data-n="5">A short line on what the learner gets from it.<b class="sx-mk" aria-hidden="true">5</b></span>
-                          <span class="sx-meta" data-slot="6" data-n="6"><i>Meta 1</i><i>Meta 2</i><b class="sx-mk" aria-hidden="true">6</b></span>
-                          <span class="sx-prog" data-slot="7" data-n="7"><span class="sx-bar"><b></b></span><span>Progress</span><b class="sx-mk" aria-hidden="true">7</b></span>
-                        </div>
-                        <div class="sx-foot" data-slot="8" data-n="8">
-                          <span>Context&nbsp;info</span>
-                          <span class="sx-cta"><span class="sx-cta-base">Enrol</span><span class="sx-cta-prog">Continue</span> &rarr;</span>
-                          <b class="sx-mk" aria-hidden="true">8</b>
+                        <div class="sx-anat-grid">
+                          <div class="sx-stage">
+                            <div class="sx-card" aria-hidden="true">
+                              <div class="sx-media">
+                                <span class="sx-badge" data-slot="1" data-n="1">New<b class="sx-mk" aria-hidden="true">1</b></span>
+                                <span class="sx-corner" data-slot="2" data-n="2">4h<b class="sx-mk" aria-hidden="true">2</b></span>
+                              </div>
+                              <div class="sx-body">
+                                <span class="sx-tag" data-slot="3" data-n="3">Category<b class="sx-mk" aria-hidden="true">3</b></span>
+                                <span class="sx-title" data-slot="4" data-n="4">Resource title, two lines at most<b class="sx-mk" aria-hidden="true">4</b></span>
+                                <span class="sx-desc" data-slot="5" data-n="5">A short line on what the learner gets from it.<b class="sx-mk" aria-hidden="true">5</b></span>
+                                <span class="sx-meta" data-slot="6" data-n="6"><i>Meta 1</i><i>Meta 2</i><b class="sx-mk" aria-hidden="true">6</b></span>
+                                <span class="sx-prog" data-slot="7" data-n="7"><span class="sx-bar"><b></b></span><span>Progress</span><b class="sx-mk" aria-hidden="true">7</b></span>
+                              </div>
+                              <div class="sx-foot" data-slot="8" data-n="8">
+                                <span>Context&nbsp;info</span>
+                                <span class="sx-cta"><span class="sx-cta-base">Enrol</span><span class="sx-cta-prog">Continue</span> &rarr;</span>
+                                <b class="sx-mk" aria-hidden="true">8</b>
+                              </div>
+                            </div>
+                          </div>
+                          <ol class="sx-slots">
+                            <li class="sx-slot is-opt" data-slot="1">
+                              <button type="button" class="sx-slot-btn" data-slot="1" aria-pressed="false"><span class="sx-n mono">1</span><span class="sx-slot-name">Media badge</span><span class="mono sx-opt">Optional</span></button>
+                              <p class="body is-muted sx-note">Status only, never the resource type: New, Popular, Recommended, Past or&nbsp;Finished.</p>
+                            </li>
+                            <li class="sx-slot is-opt" data-slot="2">
+                              <button type="button" class="sx-slot-btn" data-slot="2" aria-pressed="false"><span class="sx-n mono">2</span><span class="sx-slot-name">Media corner</span><span class="mono sx-opt">Optional</span></button>
+                              <p class="body is-muted sx-note">One quick fact, visible without hover: duration, places left or&nbsp;points.</p>
+                            </li>
+                            <li class="sx-slot" data-slot="3">
+                              <button type="button" class="sx-slot-btn" data-slot="3" aria-pressed="false"><span class="sx-n mono">3</span><span class="sx-slot-name">Tag</span></button>
+                              <p class="body is-muted sx-note">The category. A click filters the listing by&nbsp;it.</p>
+                            </li>
+                            <li class="sx-slot" data-slot="4">
+                              <button type="button" class="sx-slot-btn" data-slot="4" aria-pressed="false"><span class="sx-n mono">4</span><span class="sx-slot-name">Title</span></button>
+                              <p class="body is-muted sx-note">Always present, two lines at most. Opens the detail&nbsp;page.</p>
+                            </li>
+                            <li class="sx-slot is-opt" data-slot="5">
+                              <button type="button" class="sx-slot-btn" data-slot="5" aria-pressed="false"><span class="sx-n mono">5</span><span class="sx-slot-name">Description</span><span class="mono sx-opt">Optional</span></button>
+                              <p class="body is-muted sx-note">Two lines at most, left out where the meta row is&nbsp;dense.</p>
+                            </li>
+                            <li class="sx-slot" data-slot="6">
+                              <button type="button" class="sx-slot-btn" data-slot="6" aria-pressed="false"><span class="sx-n mono">6</span><span class="sx-slot-name">Meta row</span></button>
+                              <p class="body is-muted sx-note">Two facts with icons at most, like duration and level, or date and&nbsp;author.</p>
+                            </li>
+                            <li class="sx-slot is-opt" data-slot="7">
+                              <button type="button" class="sx-slot-btn" data-slot="7" aria-pressed="false"><span class="sx-n mono">7</span><span class="sx-slot-name">Progress</span><span class="mono sx-opt">Optional</span></button>
+                              <p class="body is-muted sx-note">Only in My courses. A modifier of the same card, not a new&nbsp;component.</p>
+                            </li>
+                            <li class="sx-slot" data-slot="8">
+                              <button type="button" class="sx-slot-btn" data-slot="8" aria-pressed="false"><span class="sx-n mono">8</span><span class="sx-slot-name">Footer</span></button>
+                              <p class="body is-muted sx-note">Secondary info on the left, the main action on the right: Enrol, Continue, Read, Download or&nbsp;Start.</p>
+                            </li>
+                          </ol>
                         </div>
                       </div>
-                    </div>
-                    <ol class="sx-slots">
-                      <li class="sx-slot is-opt" data-slot="1">
-                        <button type="button" class="sx-slot-btn" data-slot="1" aria-pressed="false"><span class="sx-n mono">1</span><span class="sx-slot-name">Media badge</span><span class="mono sx-opt">Optional</span></button>
-                        <p class="body is-muted sx-note">Status only, never the resource type: New, Popular, Recommended, Past or&nbsp;Finished.</p>
-                      </li>
-                      <li class="sx-slot is-opt" data-slot="2">
-                        <button type="button" class="sx-slot-btn" data-slot="2" aria-pressed="false"><span class="sx-n mono">2</span><span class="sx-slot-name">Media corner</span><span class="mono sx-opt">Optional</span></button>
-                        <p class="body is-muted sx-note">One quick fact, visible without hover: duration, places left or&nbsp;points.</p>
-                      </li>
-                      <li class="sx-slot" data-slot="3">
-                        <button type="button" class="sx-slot-btn" data-slot="3" aria-pressed="false"><span class="sx-n mono">3</span><span class="sx-slot-name">Tag</span></button>
-                        <p class="body is-muted sx-note">The category. A click filters the listing by&nbsp;it.</p>
-                      </li>
-                      <li class="sx-slot" data-slot="4">
-                        <button type="button" class="sx-slot-btn" data-slot="4" aria-pressed="false"><span class="sx-n mono">4</span><span class="sx-slot-name">Title</span></button>
-                        <p class="body is-muted sx-note">Always present, two lines at most. Opens the detail&nbsp;page.</p>
-                      </li>
-                      <li class="sx-slot is-opt" data-slot="5">
-                        <button type="button" class="sx-slot-btn" data-slot="5" aria-pressed="false"><span class="sx-n mono">5</span><span class="sx-slot-name">Description</span><span class="mono sx-opt">Optional</span></button>
-                        <p class="body is-muted sx-note">Two lines at most, left out where the meta row is&nbsp;dense.</p>
-                      </li>
-                      <li class="sx-slot" data-slot="6">
-                        <button type="button" class="sx-slot-btn" data-slot="6" aria-pressed="false"><span class="sx-n mono">6</span><span class="sx-slot-name">Meta row</span></button>
-                        <p class="body is-muted sx-note">Two facts with icons at most, like duration and level, or date and&nbsp;author.</p>
-                      </li>
-                      <li class="sx-slot is-opt" data-slot="7">
-                        <button type="button" class="sx-slot-btn" data-slot="7" aria-pressed="false"><span class="sx-n mono">7</span><span class="sx-slot-name">Progress</span><span class="mono sx-opt">Optional</span></button>
-                        <p class="body is-muted sx-note">Only in My courses. A modifier of the same card, not a new&nbsp;component.</p>
-                      </li>
-                      <li class="sx-slot" data-slot="8">
-                        <button type="button" class="sx-slot-btn" data-slot="8" aria-pressed="false"><span class="sx-n mono">8</span><span class="sx-slot-name">Footer</span></button>
-                        <p class="body is-muted sx-note">Secondary info on the left, the main action on the right: Enrol, Continue, Read, Download or&nbsp;Start.</p>
-                      </li>
-                    </ol>
+                      <figcaption><span class="cap-text">Pick a slot to find it on the card. Optional slots switch off&nbsp;cleanly.</span></figcaption>
+                    </figure>
                   </div>
-                </div>
-                <figcaption><span class="cap-text">Pick a slot to find it on the card. Optional slots switch off&nbsp;cleanly.</span></figcaption>
-              </figure>
-            </div>
-            <div class="sx-rules-wrap">
-              <p class="mono is-muted sx-rules-head">Rules that kept it&nbsp;small</p>
-              <ul class="sx-rules">
-                <li class="rv">
-                  <h4 class="t-h3b">One&nbsp;component</h4>
-                  <p class="body is-muted">Pages differ only in content and one modifier, so developers build the card&nbsp;once.</p>
-                </li>
-                <li class="rv">
-                  <h4 class="t-h3b">Each fact in one&nbsp;place</h4>
-                  <p class="body is-muted">The resource type is clear from the page, so it never repeats in a&nbsp;badge.</p>
-                </li>
-                <li class="rv">
-                  <h4 class="t-h3b">Left out on&nbsp;purpose</h4>
-                  <p class="body is-muted">Avatars, likes, comment counts and ratings. A ninth slot only if a later version needs&nbsp;it.</p>
-                </li>
-                <li class="rv">
-                  <h4 class="t-h3b">Two exceptions, on&nbsp;purpose</h4>
-                  <p class="body is-muted">A compact quiz and a goals dashboard keep their own layout. Forcing them in would hurt&nbsp;both.</p>
-                </li>
-              </ul>
-            </div>
-            <div class="case-art sys-art">
-              <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
-              <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
-                <div class="dg sx-spec sx-spec-fin">
-                  <div class="sx-group">
-                    <p class="mono">Colour tokens, from token to&nbsp;use</p>
-                    <div class="sx-thead mono is-muted" aria-hidden="true">
-                      <span>Token</span>
-                      <span>Used&nbsp;in</span>
-                    </div>
-                    <ul class="sx-trows">
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#C81F43"></span>
-                        <span class="sx-tname"><code>color/brand/primary</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Primary&nbsp;button</li>
-                          <li>Link</li>
-                          <li>Eyebrow</li>
-                        </ul>
+                  <div class="sx-rules-wrap">
+                    <p class="mono is-muted sx-rules-head">Rules that kept it&nbsp;small</p>
+                    <ul class="sx-rules">
+                      <li class="rv">
+                        <h4 class="t-h3b">One&nbsp;component</h4>
+                        <p class="body is-muted">Pages differ only in content and one modifier, so developers build the card&nbsp;once.</p>
                       </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#00497B"></span>
-                        <span class="sx-tname"><code>color/brand/secondary</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Heading</li>
-                          <li>Card&nbsp;title</li>
-                          <li>Active&nbsp;tab</li>
-                          <li>Active&nbsp;page</li>
-                        </ul>
+                      <li class="rv">
+                        <h4 class="t-h3b">Each fact in one&nbsp;place</h4>
+                        <p class="body is-muted">The resource type is clear from the page, so it never repeats in a&nbsp;badge.</p>
                       </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#1C1D20"></span>
-                        <span class="sx-tname"><code>color/neutral/black</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Body&nbsp;text</li>
-                          <li>Footer&nbsp;surface</li>
-                        </ul>
+                      <li class="rv">
+                        <h4 class="t-h3b">Left out on&nbsp;purpose</h4>
+                        <p class="body is-muted">Avatars, likes, comment counts and ratings. A ninth slot only if a later version needs&nbsp;it.</p>
                       </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#FFFFFF"></span>
-                        <span class="sx-tname"><code>color/neutral/white</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Page&nbsp;surface</li>
-                          <li>Tag</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#F9D1DF"></span>
-                        <span class="sx-tname"><code>color/accent/primary</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Progress&nbsp;track</li>
-                          <li>Soft&nbsp;card</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#00CEF0"></span>
-                        <span class="sx-tname"><code>color/accent/secondary</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Logo</li>
-                          <li>Footer</li>
-                        </ul>
+                      <li class="rv">
+                        <h4 class="t-h3b">Two exceptions, on&nbsp;purpose</h4>
+                        <p class="body is-muted">A compact quiz and a goals dashboard keep their own layout. Forcing them in would hurt&nbsp;both.</p>
                       </li>
                     </ul>
                   </div>
-                  <div class="sx-group">
-                    <p class="mono">Badge tokens, one per&nbsp;category</p>
-                    <ul class="sx-accs">
-                      <li class="sx-acc">
-                        <span class="sx-dot" style="background:#F2C94C"></span>
-                        <span><code>color/badge/explore</code></span>
-                      </li>
-                      <li class="sx-acc">
-                        <span class="sx-dot" style="background:#00497B"></span>
-                        <span><code>color/badge/mastery</code><span class="sx-alias mono">alias of color/brand/secondary</span></span>
-                      </li>
-                      <li class="sx-acc">
-                        <span class="sx-dot" style="background:#27AE60"></span>
-                        <span><code>color/badge/discipline</code></span>
-                      </li>
-                      <li class="sx-acc">
-                        <span class="sx-dot" style="background:#F2994A"></span>
-                        <span><code>color/badge/apply</code></span>
-                      </li>
-                      <li class="sx-acc">
-                        <span class="sx-dot" style="background:#BB6BD9"></span>
-                        <span><code>color/badge/community</code></span>
-                      </li>
-                      <li class="sx-acc">
-                        <span class="sx-dot" style="background:#6D28D9"></span>
-                        <span><code>color/badge/seasonal</code></span>
-                      </li>
-                    </ul>
+                </div>
+                <div class="sx-panel" role="tabpanel" id="sxp-foundations" aria-labelledby="sxt-foundations" data-tab="foundations">
+                  <h3 class="sx-panel-title mono is-muted">Foundations</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
+                      <div class="dg sx-spec sx-spec-fin">
+                        <div class="sx-group">
+                          <p class="mono">Colour tokens, from token to&nbsp;use</p>
+                          <div class="sx-thead mono is-muted" aria-hidden="true">
+                            <span>Token</span>
+                            <span>Used&nbsp;in</span>
+                          </div>
+                          <ul class="sx-trows">
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#C81F43"></span>
+                              <span class="sx-tname"><code>color/brand/primary</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Primary&nbsp;button</li>
+                                <li>Link</li>
+                                <li>Eyebrow</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#00497B"></span>
+                              <span class="sx-tname"><code>color/brand/secondary</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Heading</li>
+                                <li>Card&nbsp;title</li>
+                                <li>Active&nbsp;tab</li>
+                                <li>Active&nbsp;page</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#1C1D20"></span>
+                              <span class="sx-tname"><code>color/neutral/black</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Body&nbsp;text</li>
+                                <li>Footer&nbsp;surface</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#FFFFFF"></span>
+                              <span class="sx-tname"><code>color/neutral/white</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Page&nbsp;surface</li>
+                                <li>Tag</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#F9D1DF"></span>
+                              <span class="sx-tname"><code>color/accent/primary</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Progress&nbsp;track</li>
+                                <li>Soft&nbsp;card</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#00CEF0"></span>
+                              <span class="sx-tname"><code>color/accent/secondary</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Logo</li>
+                                <li>Footer</li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="sx-group">
+                          <p class="mono">Badge tokens, one per&nbsp;category</p>
+                          <ul class="sx-accs">
+                            <li class="sx-acc">
+                              <span class="sx-dot" style="background:#F2C94C"></span>
+                              <span><code>color/badge/explore</code></span>
+                            </li>
+                            <li class="sx-acc">
+                              <span class="sx-dot" style="background:#00497B"></span>
+                              <span><code>color/badge/mastery</code><span class="sx-alias mono">alias of color/brand/secondary</span></span>
+                            </li>
+                            <li class="sx-acc">
+                              <span class="sx-dot" style="background:#27AE60"></span>
+                              <span><code>color/badge/discipline</code></span>
+                            </li>
+                            <li class="sx-acc">
+                              <span class="sx-dot" style="background:#F2994A"></span>
+                              <span><code>color/badge/apply</code></span>
+                            </li>
+                            <li class="sx-acc">
+                              <span class="sx-dot" style="background:#BB6BD9"></span>
+                              <span><code>color/badge/community</code></span>
+                            </li>
+                            <li class="sx-acc">
+                              <span class="sx-dot" style="background:#6D28D9"></span>
+                              <span><code>color/badge/seasonal</code></span>
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="sx-group sx-group-wide">
+                          <p class="mono">Buttons, three levels, and the tokens they&nbsp;use</p>
+                          <div class="sx-brow">
+                            <div>
+                              <p class="mono">Primary</p>
+                              <p class="sx-buses"><code>color/brand/primary</code></p>
+                            </div>
+                            <div class="sx-bcells">
+                              <div class="sx-bcell">
+                                <span class="sx-btn sx-pri">Button<span class="sx-ico"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></span>
+                                <span class="mono">Default +&nbsp;icon</span>
+                              </div>
+                              <div class="sx-bcell">
+                                <span class="sx-btn sx-pri is-hover">Button<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+                                <span class="mono">Hover +&nbsp;icon</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="sx-brow">
+                            <div>
+                              <p class="mono">Secondary</p>
+                              <p class="sx-buses"><code>color/neutral/black, color/brand/primary on&nbsp;hover</code></p>
+                            </div>
+                            <div class="sx-bcells">
+                              <div class="sx-bcell">
+                                <span class="sx-btn sx-sec">Button</span>
+                                <span class="mono">Default</span>
+                              </div>
+                              <div class="sx-bcell">
+                                <span class="sx-btn sx-sec is-hover">Button</span>
+                                <span class="mono">Hover</span>
+                              </div>
+                              <div class="sx-bcell">
+                                <span class="sx-btn sx-sec">Button<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+                                <span class="mono">Default +&nbsp;icon</span>
+                              </div>
+                              <div class="sx-bcell">
+                                <span class="sx-btn sx-sec is-hover">Button<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+                                <span class="mono">Hover +&nbsp;icon</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="sx-brow">
+                            <div>
+                              <p class="mono">Ghost</p>
+                              <p class="sx-buses"><code>color/brand/primary</code></p>
+                            </div>
+                            <div class="sx-bcells">
+                              <div class="sx-bcell">
+                                <span class="sx-btn sx-gho">Button</span>
+                                <span class="mono">Default</span>
+                              </div>
+                              <div class="sx-bcell">
+                                <span class="sx-btn sx-gho">Button<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+                                <span class="mono">Default +&nbsp;icon</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <figcaption><span class="cap-text">Each colour has a name and a job. Buttons use the same&nbsp;tokens.</span></figcaption>
+                    </figure>
                   </div>
-                  <div class="sx-group sx-group-wide">
-                    <p class="mono">Buttons, three levels, and the tokens they&nbsp;use</p>
-                    <div class="sx-brow">
-                      <div>
-                        <p class="mono">Primary</p>
-                        <p class="sx-buses"><code>color/brand/primary</code></p>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Three widths, one rule for&nbsp;filters</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
+                      <div class="dg sx-plain">
+                        <ul class="bps">
+                          <li class="bp">
+                            <span class="bp-frame" style="--bp:0.3"><i></i></span>
+                            <span class="t-h3b">Mobile</span>
+                            <span class="mono">Up to 767&nbsp;px</span>
+                            <span class="body is-muted">Designed at 393. Filters open in a bottom&nbsp;sheet.</span>
+                          </li>
+                          <li class="bp">
+                            <span class="bp-frame" style="--bp:0.6"><i></i></span>
+                            <span class="t-h3b">Tablet</span>
+                            <span class="mono">768 to 1023&nbsp;px</span>
+                            <span class="body is-muted">Filters stay in the bottom sheet, the same for every&nbsp;listing.</span>
+                          </li>
+                          <li class="bp">
+                            <span class="bp-frame" style="--bp:1"><i></i></span>
+                            <span class="t-h3b">Desktop</span>
+                            <span class="mono">1024 px and&nbsp;up</span>
+                            <span class="body is-muted">Inline filters beside every&nbsp;listing.</span>
+                          </li>
+                        </ul>
                       </div>
-                      <div class="sx-bcells">
-                        <div class="sx-bcell">
-                          <span class="sx-btn sx-pri">Button<span class="sx-ico"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></span>
-                          <span class="mono">Default +&nbsp;icon</span>
-                        </div>
-                        <div class="sx-bcell">
-                          <span class="sx-btn sx-pri is-hover">Button<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
-                          <span class="mono">Hover +&nbsp;icon</span>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="sx-brow">
-                      <div>
-                        <p class="mono">Secondary</p>
-                        <p class="sx-buses"><code>color/neutral/black, color/brand/primary on&nbsp;hover</code></p>
-                      </div>
-                      <div class="sx-bcells">
-                        <div class="sx-bcell">
-                          <span class="sx-btn sx-sec">Button</span>
-                          <span class="mono">Default</span>
-                        </div>
-                        <div class="sx-bcell">
-                          <span class="sx-btn sx-sec is-hover">Button</span>
-                          <span class="mono">Hover</span>
-                        </div>
-                        <div class="sx-bcell">
-                          <span class="sx-btn sx-sec">Button<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
-                          <span class="mono">Default +&nbsp;icon</span>
-                        </div>
-                        <div class="sx-bcell">
-                          <span class="sx-btn sx-sec is-hover">Button<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
-                          <span class="mono">Hover +&nbsp;icon</span>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="sx-brow">
-                      <div>
-                        <p class="mono">Ghost</p>
-                        <p class="sx-buses"><code>color/brand/primary</code></p>
-                      </div>
-                      <div class="sx-bcells">
-                        <div class="sx-bcell">
-                          <span class="sx-btn sx-gho">Button</span>
-                          <span class="mono">Default</span>
-                        </div>
-                        <div class="sx-bcell">
-                          <span class="sx-btn sx-gho">Button<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
-                          <span class="mono">Default +&nbsp;icon</span>
-                        </div>
-                      </div>
-                    </div>
+                      <figcaption><span class="cap-text">Inline filters from 1024 px and a bottom sheet below, for every&nbsp;listing.</span></figcaption>
+                    </figure>
                   </div>
                 </div>
-                <figcaption><span class="cap-text">Each colour has a name and a job. Buttons use the same&nbsp;tokens.</span></figcaption>
-              </figure>
+                <div class="sx-panel" role="tabpanel" id="sxp-states" aria-labelledby="sxt-states" data-tab="states">
+                  <h3 class="sx-panel-title mono is-muted">States</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Input, four variants and four&nbsp;states</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
+                      <div class="dg sx-exp sx-exp-fin-input" data-diagram="explorer" data-variant="icon" data-state="normal">
+                        <div class="sx-tgs">
+                          <div class="sx-tg">
+                            <span class="mono is-muted">Variant</span>
+                            <div class="dg-toggle js-only" role="group" aria-label="Variant" data-key="variant">
+                              <button class="dg-tog" type="button" aria-pressed="true" data-v="icon">With icon</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="simple">Simple</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="dropdown">Dropdown</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="both">Icon and dropdown</button>
+                            </div>
+                          </div>
+                          <div class="sx-tg">
+                            <span class="mono is-muted">State</span>
+                            <div class="dg-toggle js-only" role="group" aria-label="State" data-key="state">
+                              <button class="dg-tog" type="button" aria-pressed="true" data-v="normal">Normal</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="focus">Focus</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="error">Error</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="warning">Warning</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sx-anat-grid">
+                          <div class="sx-stage">
+                            <span class="fi" aria-hidden="true"><svg class="fi-ico" viewBox="0 0 16 16" width="16" height="16"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.4"/></svg><span class="fi-val" data-by="state" data-values='{&quot;normal&quot;: &quot;name@email.com&quot;, &quot;focus&quot;: &quot;name@email.com&quot;, &quot;error&quot;: &quot;name&quot;, &quot;warning&quot;: &quot;password123&quot;}'>name@email.com</span><svg class="fi-chev" viewBox="0 0 16 16" width="16" height="16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+                          </div>
+                          <div class="sx-props">
+                            <p class="mono sx-count js-only" data-total="16">Variant <span>1</span> of&nbsp;16</p>
+                            <ul>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Used&nbsp;for</span>
+                                <code>Search, forms and sign-in</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">State</span>
+                                <code data-by="state" data-values="{&quot;normal&quot;: &quot;At rest&quot;, &quot;focus&quot;: &quot;While typing&quot;, &quot;error&quot;: &quot;Derived from existing tokens&quot;, &quot;warning&quot;: &quot;Derived from existing tokens&quot;}">At rest</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Shape</span>
+                                <code>Pill, the same as buttons</code>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <figcaption><span class="cap-text">Error and warning were derived from tokens the system already&nbsp;had.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+                <div class="sx-panel" role="tabpanel" id="sxp-handoff" aria-labelledby="sxt-handoff" data-tab="handoff">
+                  <h3 class="sx-panel-title mono is-muted">Handoff</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">How the card was handed&nbsp;over</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
+                      <div class="dg sx-plain">
+                        <article class="sx-group ss">
+                          <header class="ss-head">
+                            <p class="mono">Component&nbsp;spec</p>
+                            <p class="t-h3b">Universal&nbsp;card</p>
+                            <p class="body is-muted">One card for courses, articles and events, on 6 base pages and 3&nbsp;variants.</p>
+                          </header>
+                          <div class="ss-sec ss-props">
+                            <p class="mono is-muted">Properties</p>
+                            <ul>
+                              <li>
+                                <code>Slots</code>
+                                <span class="ss-vals"><span>8 in total</span><span>4&nbsp;optional</span></span>
+                              </li>
+                              <li>
+                                <code>Modifier</code>
+                                <span class="ss-vals"><span>with progress, My courses&nbsp;only</span></span>
+                              </li>
+                              <li>
+                                <code>Content</code>
+                                <span class="ss-vals"><span>Course</span><span>Article</span><span>Event</span></span>
+                              </li>
+                              <li>
+                                <code>Exceptions</code>
+                                <span class="ss-vals"><span>Compact&nbsp;quiz</span><span>Goals&nbsp;dashboard</span></span>
+                              </li>
+                            </ul>
+                          </div>
+                          <div class="ss-sec ss-toks">
+                            <p class="mono is-muted">Tokens</p>
+                            <ul>
+                              <li>
+                                <code>color/brand/secondary</code>
+                                <span>Card&nbsp;title</span>
+                              </li>
+                              <li>
+                                <code>color/brand/primary</code>
+                                <span>Main action in the&nbsp;footer</span>
+                              </li>
+                              <li>
+                                <code>color/accent/primary</code>
+                                <span>Progress&nbsp;track</span>
+                              </li>
+                            </ul>
+                          </div>
+                          <div class="ss-sec ss-rules">
+                            <p class="mono is-muted">Rules</p>
+                            <ul>
+                              <li>Each fact lives in one slot&nbsp;only.</li>
+                              <li>The resource type never repeats in a&nbsp;badge.</li>
+                              <li>Avatars, likes, comment counts and ratings stay&nbsp;out.</li>
+                            </ul>
+                          </div>
+                          <div class="ss-sec ss-deliv">
+                            <p class="mono is-muted">Delivered&nbsp;as</p>
+                            <ul>
+                              <li>One HTML and CSS component, with no JavaScript&nbsp;variants</li>
+                              <li>Built on Next.js 14 and Ant Design&nbsp;5</li>
+                              <li>Responsive notes and a log of every change&nbsp;request</li>
+                            </ul>
+                          </div>
+                        </article>
+                      </div>
+                      <figcaption><span class="cap-text">The spec developers built from: one component, content and one&nbsp;modifier.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
             </div>
           </section>
           <section id="decisions" class="case-sec ">
@@ -844,6 +1013,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=0aefeffb" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

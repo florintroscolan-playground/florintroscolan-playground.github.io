@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f899fcbe">
+    <link rel="stylesheet" href="assets/css/site.css?v=501deb8e">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -385,74 +385,127 @@
                 <p class="body is-muted">Desktop and mobile web, plus the course&nbsp;admin.</p>
               </li>
             </ol>
-            <div class="case-art sys-art">
-              <h3 class="t-h3 rv">One card, four&nbsp;variants</h3>
-              <figure class="case-fig case-wide case-diagram rv" data-case="elearning-platform">
-                <div class="dg sx-exp sx-exp-el-card" data-diagram="explorer" data-size="small" data-state="resting">
-                  <div class="sx-tgs">
-                    <div class="sx-tg">
-                      <span class="mono is-muted">Size</span>
-                      <div class="dg-toggle js-only" role="group" aria-label="Size" data-key="size">
-                        <button class="dg-tog" type="button" aria-pressed="true" data-v="small">Small</button>
-                        <button class="dg-tog" type="button" aria-pressed="false" data-v="big">Big</button>
+            <div class="sx-tabs-wrap" data-case="elearning-platform">
+              <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
+                <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-handoff" aria-controls="sxp-handoff" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">02</span>Handoff</button>
+              </div>
+              <div class="sx-panels">
+                <div class="sx-panel" role="tabpanel" id="sxp-components" aria-labelledby="sxt-components" data-tab="components">
+                  <h3 class="sx-panel-title mono is-muted">Components</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">One card, four&nbsp;variants</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="elearning-platform">
+                      <div class="dg sx-exp sx-exp-el-card" data-diagram="explorer" data-size="small" data-state="resting">
+                        <div class="sx-tgs">
+                          <div class="sx-tg">
+                            <span class="mono is-muted">Size</span>
+                            <div class="dg-toggle js-only" role="group" aria-label="Size" data-key="size">
+                              <button class="dg-tog" type="button" aria-pressed="true" data-v="small">Small</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="big">Big</button>
+                            </div>
+                          </div>
+                          <div class="sx-tg">
+                            <span class="mono is-muted">State</span>
+                            <div class="dg-toggle js-only" role="group" aria-label="State" data-key="state">
+                              <button class="dg-tog" type="button" aria-pressed="true" data-v="resting">Resting</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="hover">Hover</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sx-anat-grid">
+                          <div class="sx-stage">
+                            <div class="ec" aria-hidden="true">
+                              <div class="ec-media">
+                                <span class="ec-tag">Category</span>
+                                <svg class="ec-play" viewBox="0 0 24 24" width="28" height="28"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+                              </div>
+                              <div class="ec-body">
+                                <span class="ec-author">Author</span>
+                                <span class="ec-title">Course title, two lines at&nbsp;most</span>
+                                <span class="ec-meta"><span>&#9719;&nbsp;Duration</span><span class="ec-save"></span></span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="sx-props">
+                            <p class="mono sx-count js-only" data-total="4">Variant <span>1</span> of&nbsp;4</p>
+                            <ul>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Layout</span>
+                                <code data-by="size" data-values="{&quot;small&quot;: &quot;Image on top&quot;, &quot;big&quot;: &quot;Image on the left&quot;}">Image on top</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Media</span>
+                                <code data-by="state" data-values="{&quot;resting&quot;: &quot;Still image&quot;, &quot;hover&quot;: &quot;Dimmed, with a play button&quot;}">Still image</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Always&nbsp;there</span>
+                                <code>Category, author, title, duration, save</code>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
                       </div>
-                    </div>
-                    <div class="sx-tg">
-                      <span class="mono is-muted">State</span>
-                      <div class="dg-toggle js-only" role="group" aria-label="State" data-key="state">
-                        <button class="dg-tog" type="button" aria-pressed="true" data-v="resting">Resting</button>
-                        <button class="dg-tog" type="button" aria-pressed="false" data-v="hover">Hover</button>
-                      </div>
-                    </div>
+                      <figcaption><span class="cap-text">Switch size and state. The structure of the card stays the&nbsp;same.</span></figcaption>
+                    </figure>
                   </div>
-                  <div class="sx-anat-grid">
-                    <div class="sx-stage">
-                      <div class="ec" aria-hidden="true">
-                        <div class="ec-media">
-                          <span class="ec-tag">Category</span>
-                          <svg class="ec-play" viewBox="0 0 24 24" width="28" height="28"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
-                        </div>
-                        <div class="ec-body">
-                          <span class="ec-author">Author</span>
-                          <span class="ec-title">Course title, two lines at&nbsp;most</span>
-                          <span class="ec-meta"><span>&#9719;&nbsp;Duration</span><span class="ec-save"></span></span>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="sx-props">
-                      <p class="mono sx-count js-only" data-total="4">Variant <span>1</span> of&nbsp;4</p>
-                      <ul>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Layout</span>
-                          <code data-by="size" data-values="{&quot;small&quot;: &quot;Image on top&quot;, &quot;big&quot;: &quot;Image on the left&quot;}">Image on top</code>
-                        </li>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Media</span>
-                          <code data-by="state" data-values="{&quot;resting&quot;: &quot;Still image&quot;, &quot;hover&quot;: &quot;Dimmed, with a play button&quot;}">Still image</code>
-                        </li>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Always&nbsp;there</span>
-                          <code>Category, author, title, duration, save</code>
-                        </li>
-                      </ul>
-                    </div>
+                  <div class="sx-rules-wrap">
+                    <p class="mono is-muted sx-rules-head">Rules</p>
+                    <ul class="sx-rules">
+                      <li class="rv">
+                        <h4 class="t-h3b">Same parts in every&nbsp;size</h4>
+                        <p class="body is-muted">Category, author, title, duration and save keep their order from the small card to the big&nbsp;one.</p>
+                      </li>
+                      <li class="rv">
+                        <h4 class="t-h3b">Hover previews the&nbsp;lesson</h4>
+                        <p class="body is-muted">The image dims and a play button appears, so a course reads as video before the&nbsp;click.</p>
+                      </li>
+                    </ul>
                   </div>
                 </div>
-                <figcaption><span class="cap-text">Switch size and state. The structure of the card stays the&nbsp;same.</span></figcaption>
-              </figure>
-            </div>
-            <div class="sx-rules-wrap">
-              <p class="mono is-muted sx-rules-head">Rules</p>
-              <ul class="sx-rules">
-                <li class="rv">
-                  <h4 class="t-h3b">Same parts in every&nbsp;size</h4>
-                  <p class="body is-muted">Category, author, title, duration and save keep their order from the small card to the big&nbsp;one.</p>
-                </li>
-                <li class="rv">
-                  <h4 class="t-h3b">Hover previews the&nbsp;lesson</h4>
-                  <p class="body is-muted">The image dims and a play button appears, so a course reads as video before the&nbsp;click.</p>
-                </li>
-              </ul>
+                <div class="sx-panel" role="tabpanel" id="sxp-handoff" aria-labelledby="sxt-handoff" data-tab="handoff">
+                  <h3 class="sx-panel-title mono is-muted">Handoff</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">How the card was handed&nbsp;over</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="elearning-platform">
+                      <div class="dg sx-plain">
+                        <article class="sx-group ss">
+                          <header class="ss-head">
+                            <p class="mono">Component&nbsp;spec</p>
+                            <p class="t-h3b">Course&nbsp;card</p>
+                            <p class="body is-muted">One card for every course&nbsp;listing.</p>
+                          </header>
+                          <div class="ss-sec ss-props">
+                            <p class="mono is-muted">Properties</p>
+                            <ul>
+                              <li>
+                                <code>Size</code>
+                                <span class="ss-vals"><span>Small</span><span>Big</span></span>
+                              </li>
+                              <li>
+                                <code>State</code>
+                                <span class="ss-vals"><span>Resting</span><span>Hover</span></span>
+                              </li>
+                              <li>
+                                <code>Parts</code>
+                                <span class="ss-vals"><span>Category</span><span>Author</span><span>Title</span><span>Duration</span><span>Save</span></span>
+                              </li>
+                            </ul>
+                          </div>
+                          <div class="ss-sec ss-deliv">
+                            <p class="mono is-muted">Delivered&nbsp;as</p>
+                            <ul>
+                              <li>Desktop and mobile web&nbsp;screens</li>
+                              <li>The course&nbsp;admin</li>
+                            </ul>
+                          </div>
+                        </article>
+                      </div>
+                      <figcaption><span class="cap-text">Two sizes and two states, the same parts in&nbsp;each.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
             </div>
           </section>
           <section id="decisions" class="case-sec ">
@@ -594,6 +647,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=0aefeffb" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

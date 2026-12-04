@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f899fcbe">
+    <link rel="stylesheet" href="assets/css/site.css?v=501deb8e">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -154,7 +154,7 @@
                 <span class="chip">Benchmark</span>
               </li>
             </ul>
-            <p class="mono read-time">3 min&nbsp;read</p>
+            <p class="mono read-time">4 min&nbsp;read</p>
           </div>
           <div class="case-glance case-glance-hero" id="overview" data-glance="water-utility">
             <h2 class="sr">At a&nbsp;glance</h2>
@@ -467,259 +467,383 @@
                 <p class="body is-muted">Action buttons by intent, ready for the&nbsp;build.</p>
               </li>
             </ol>
-            <div class="case-art sys-art">
-              <h3 class="t-h3 rv">Buttons by&nbsp;intent</h3>
-              <figure class="case-fig case-wide case-diagram rv" data-case="water-utility">
-                <div class="dg sx-exp sx-exp-water-button" data-diagram="explorer" data-intent="normal">
-                  <div class="sx-tgs">
-                    <div class="sx-tg">
-                      <span class="mono is-muted">Intent</span>
-                      <div class="dg-toggle js-only" role="group" aria-label="Intent" data-key="intent">
-                        <button class="dg-tog" type="button" aria-pressed="true" data-v="normal">Everyday</button>
-                        <button class="dg-tog" type="button" aria-pressed="false" data-v="secondary">Secondary</button>
-                        <button class="dg-tog" type="button" aria-pressed="false" data-v="urgent">Urgent</button>
-                        <button class="dg-tog" type="button" aria-pressed="false" data-v="alert">Alert</button>
-                        <button class="dg-tog" type="button" aria-pressed="false" data-v="accent">Accent</button>
+            <div class="sx-tabs-wrap" data-case="water-utility">
+              <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
+                <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-foundations" aria-controls="sxp-foundations" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">02</span>Foundations</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-states" aria-controls="sxp-states" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">03</span>States</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-handoff" aria-controls="sxp-handoff" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">04</span>Handoff</button>
+              </div>
+              <div class="sx-panels">
+                <div class="sx-panel" role="tabpanel" id="sxp-components" aria-labelledby="sxt-components" data-tab="components">
+                  <h3 class="sx-panel-title mono is-muted">Components</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Buttons by&nbsp;intent</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="water-utility">
+                      <div class="dg sx-exp sx-exp-water-button" data-diagram="explorer" data-intent="normal">
+                        <div class="sx-tgs">
+                          <div class="sx-tg">
+                            <span class="mono is-muted">Intent</span>
+                            <div class="dg-toggle js-only" role="group" aria-label="Intent" data-key="intent">
+                              <button class="dg-tog" type="button" aria-pressed="true" data-v="normal">Everyday</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="secondary">Secondary</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="urgent">Urgent</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="alert">Alert</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="accent">Accent</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sx-anat-grid">
+                          <div class="sx-stage">
+                            <span class="wb" aria-hidden="true"><svg class="wb-bell" viewBox="0 0 16 16" width="16" height="16"><path d="M4 11h8l-1-2V7a3 3 0 0 0-6 0v2zM7 13h2" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span data-by="intent" data-values='{&quot;normal&quot;: &quot;Pay the bill&quot;, &quot;secondary&quot;: &quot;Submit a meter reading&quot;, &quot;urgent&quot;: &quot;Report an outage&quot;, &quot;alert&quot;: &quot;Notify me&quot;, &quot;accent&quot;: &quot;Accent, rare&quot;}'>Pay the&nbsp;bill</span></span>
+                          </div>
+                          <div class="sx-props">
+                            <p class="mono sx-count js-only" data-total="5">Variant <span>1</span> of&nbsp;5</p>
+                            <ul>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Token</span>
+                                <code data-by="intent" data-values="{&quot;normal&quot;: &quot;color/brand/blue&quot;, &quot;secondary&quot;: &quot;color/brand/blue, ghost&quot;, &quot;urgent&quot;: &quot;color/status/urgent&quot;, &quot;alert&quot;: &quot;color/status/urgent, outline&quot;, &quot;accent&quot;: &quot;color/accent/sand&quot;}">color/brand/blue</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Used&nbsp;for</span>
+                                <code data-by="intent" data-values="{&quot;normal&quot;: &quot;Everyday actions, like paying the bill&quot;, &quot;secondary&quot;: &quot;Secondary actions&quot;, &quot;urgent&quot;: &quot;Outages and emergencies only&quot;, &quot;alert&quot;: &quot;Outage alerts&quot;, &quot;accent&quot;: &quot;A rare warm highlight&quot;}">Everyday actions, like paying the bill</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Shape</span>
+                                <code>radius/pill, visible focus</code>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
                       </div>
-                    </div>
+                      <figcaption><span class="cap-text">Pick an intent. Each one has its own token and its own&nbsp;use.</span></figcaption>
+                    </figure>
                   </div>
-                  <div class="sx-anat-grid">
-                    <div class="sx-stage">
-                      <span class="wb" aria-hidden="true"><svg class="wb-bell" viewBox="0 0 16 16" width="16" height="16"><path d="M4 11h8l-1-2V7a3 3 0 0 0-6 0v2zM7 13h2" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span data-by="intent" data-values='{&quot;normal&quot;: &quot;Pay the bill&quot;, &quot;secondary&quot;: &quot;Submit a meter reading&quot;, &quot;urgent&quot;: &quot;Report an outage&quot;, &quot;alert&quot;: &quot;Notify me&quot;, &quot;accent&quot;: &quot;Accent, rare&quot;}'>Pay the&nbsp;bill</span></span>
-                    </div>
-                    <div class="sx-props">
-                      <p class="mono sx-count js-only" data-total="5">Variant <span>1</span> of&nbsp;5</p>
-                      <ul>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Token</span>
-                          <code data-by="intent" data-values="{&quot;normal&quot;: &quot;color/brand/blue&quot;, &quot;secondary&quot;: &quot;color/brand/blue, ghost&quot;, &quot;urgent&quot;: &quot;color/status/urgent&quot;, &quot;alert&quot;: &quot;color/status/urgent, outline&quot;, &quot;accent&quot;: &quot;color/accent/sand&quot;}">color/brand/blue</code>
-                        </li>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Used&nbsp;for</span>
-                          <code data-by="intent" data-values="{&quot;normal&quot;: &quot;Everyday actions, like paying the bill&quot;, &quot;secondary&quot;: &quot;Secondary actions&quot;, &quot;urgent&quot;: &quot;Outages and emergencies only&quot;, &quot;alert&quot;: &quot;Outage alerts&quot;, &quot;accent&quot;: &quot;A rare warm highlight&quot;}">Everyday actions, like paying the bill</code>
-                        </li>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Shape</span>
-                          <code>radius/pill, visible focus</code>
-                        </li>
-                      </ul>
-                    </div>
+                  <div class="sx-rules-wrap">
+                    <p class="mono is-muted sx-rules-head">Rules</p>
+                    <ul class="sx-rules">
+                      <li class="rv">
+                        <h4 class="t-h3b">Red means an&nbsp;outage</h4>
+                        <p class="body is-muted">The red token is reserved, so a red button on this site always means something is&nbsp;wrong.</p>
+                      </li>
+                      <li class="rv">
+                        <h4 class="t-h3b">Warm, but&nbsp;rarely</h4>
+                        <p class="body is-muted">Sand is the one warm accent, used sparingly so it still stands&nbsp;out.</p>
+                      </li>
+                      <li class="rv">
+                        <h4 class="t-h3b">Soft, not&nbsp;heavy</h4>
+                        <p class="body is-muted">Generous corners and blue-tinted shadows instead of black, with wide white&nbsp;space.</p>
+                      </li>
+                    </ul>
                   </div>
                 </div>
-                <figcaption><span class="cap-text">Pick an intent. Each one has its own token and its own&nbsp;use.</span></figcaption>
-              </figure>
-            </div>
-            <div class="sx-rules-wrap">
-              <p class="mono is-muted sx-rules-head">Rules</p>
-              <ul class="sx-rules">
-                <li class="rv">
-                  <h4 class="t-h3b">Red means an&nbsp;outage</h4>
-                  <p class="body is-muted">The red token is reserved, so a red button on this site always means something is&nbsp;wrong.</p>
-                </li>
-                <li class="rv">
-                  <h4 class="t-h3b">Warm, but&nbsp;rarely</h4>
-                  <p class="body is-muted">Sand is the one warm accent, used sparingly so it still stands&nbsp;out.</p>
-                </li>
-                <li class="rv">
-                  <h4 class="t-h3b">Soft, not&nbsp;heavy</h4>
-                  <p class="body is-muted">Generous corners and blue-tinted shadows instead of black, with wide white&nbsp;space.</p>
-                </li>
-              </ul>
-            </div>
-            <div class="case-art sys-art">
-              <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
-              <figure class="case-fig case-wide case-diagram rv" data-case="water-utility">
-                <div class="dg sx-spec sx-spec-water">
-                  <div class="sx-group">
-                    <p class="mono">Colour tokens, from token to&nbsp;use</p>
-                    <div class="sx-thead mono is-muted" aria-hidden="true">
-                      <span>Token</span>
-                      <span>Used&nbsp;in</span>
-                    </div>
-                    <ul class="sx-trows">
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#22A7E0"></span>
-                        <span class="sx-tname"><code>color/brand/sky</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Accent</li>
-                          <li>Links</li>
-                          <li>Tints</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#0069AE"></span>
-                        <span class="sx-tname"><code>color/brand/blue</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Buttons</li>
-                          <li>Text on&nbsp;white</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#082F4C"></span>
-                        <span class="sx-tname"><code>color/brand/navy</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Headings</li>
-                          <li>Footer</li>
-                          <li>Dark&nbsp;sections</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#3FB2AD"></span>
-                        <span class="sx-tname"><code>color/brand/teal</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Secondary</li>
-                          <li>Sustainability</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#E4322B"></span>
-                        <span class="sx-tname"><code>color/status/urgent</code><span class="sx-alias mono">reserved</span></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Outages</li>
-                          <li>Emergencies</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#2E9E5B"></span>
-                        <span class="sx-tname"><code>color/status/success</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Paid</li>
-                          <li>All&nbsp;good</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#E8912B"></span>
-                        <span class="sx-tname"><code>color/status/warning</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Planned&nbsp;works</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#FFB74D"></span>
-                        <span class="sx-tname"><code>color/accent/sand</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Warm accent,&nbsp;rare</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#0F2230"></span>
-                        <span class="sx-tname"><code>color/neutral/ink</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Body&nbsp;text</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#5A6B75"></span>
-                        <span class="sx-tname"><code>color/neutral/slate</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Secondary&nbsp;text</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#F3F7F7"></span>
-                        <span class="sx-tname"><code>color/surface/paper</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Page&nbsp;background</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#F7F3EA"></span>
-                        <span class="sx-tname"><code>color/surface/cream</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Warm panel,&nbsp;rare</li>
-                        </ul>
-                      </li>
-                    </ul>
-                  </div>
-                  <div class="sx-group wl">
-                    <p class="mono">Layout&nbsp;tokens</p>
-                    <ul class="wl-rad">
-                      <li>
-                        <span class="wr" style="border-radius:12px"></span>
-                        <code>radius/sm</code>
-                        <span class="mono">12</span>
-                      </li>
-                      <li>
-                        <span class="wr" style="border-radius:18px"></span>
-                        <code>radius/md</code>
-                        <span class="mono">18</span>
-                      </li>
-                      <li>
-                        <span class="wr" style="border-radius:24px"></span>
-                        <code>radius/lg</code>
-                        <span class="mono">24</span>
-                      </li>
-                      <li>
-                        <span class="wr" style="border-radius:40px"></span>
-                        <code>radius/pill</code>
-                        <span class="mono">999</span>
-                      </li>
-                    </ul>
-                    <ul class="wl-sp">
-                      <li>
-                        <span class="ws" style="width:8px"></span>
-                        <code>space/4</code>
-                      </li>
-                      <li>
-                        <span class="ws" style="width:16px"></span>
-                        <code>space/8</code>
-                      </li>
-                      <li>
-                        <span class="ws" style="width:24px"></span>
-                        <code>space/12</code>
-                      </li>
-                      <li>
-                        <span class="ws" style="width:32px"></span>
-                        <code>space/16</code>
-                      </li>
-                      <li>
-                        <span class="ws" style="width:48px"></span>
-                        <code>space/24</code>
-                      </li>
-                      <li>
-                        <span class="ws" style="width:64px"></span>
-                        <code>space/32</code>
-                      </li>
-                      <li>
-                        <span class="ws" style="width:96px"></span>
-                        <code>space/48</code>
-                      </li>
-                      <li>
-                        <span class="ws" style="width:128px"></span>
-                        <code>space/64</code>
-                      </li>
-                    </ul>
-                    <ul class="wl-sh">
-                      <li>
-                        <span class="wsh wsh-sm"></span>
-                        <code>shadow/sm</code>
-                      </li>
-                      <li>
-                        <span class="wsh wsh-md"></span>
-                        <code>shadow/md</code>
-                      </li>
-                      <li>
-                        <span class="wsh wsh-lg"></span>
-                        <code>shadow/lg</code>
-                      </li>
-                    </ul>
-                    <p class="sx-note-s">Generous corners, soft blue shadows instead of black, wide white&nbsp;space.</p>
+                <div class="sx-panel" role="tabpanel" id="sxp-foundations" aria-labelledby="sxt-foundations" data-tab="foundations">
+                  <h3 class="sx-panel-title mono is-muted">Foundations</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="water-utility">
+                      <div class="dg sx-spec sx-spec-water">
+                        <div class="sx-group">
+                          <p class="mono">Colour tokens, from token to&nbsp;use</p>
+                          <div class="sx-thead mono is-muted" aria-hidden="true">
+                            <span>Token</span>
+                            <span>Used&nbsp;in</span>
+                          </div>
+                          <ul class="sx-trows">
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#22A7E0"></span>
+                              <span class="sx-tname"><code>color/brand/sky</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Accent</li>
+                                <li>Links</li>
+                                <li>Tints</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#0069AE"></span>
+                              <span class="sx-tname"><code>color/brand/blue</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Buttons</li>
+                                <li>Text on&nbsp;white</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#082F4C"></span>
+                              <span class="sx-tname"><code>color/brand/navy</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Headings</li>
+                                <li>Footer</li>
+                                <li>Dark&nbsp;sections</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#3FB2AD"></span>
+                              <span class="sx-tname"><code>color/brand/teal</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Secondary</li>
+                                <li>Sustainability</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#E4322B"></span>
+                              <span class="sx-tname"><code>color/status/urgent</code><span class="sx-alias mono">reserved</span></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Outages</li>
+                                <li>Emergencies</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#2E9E5B"></span>
+                              <span class="sx-tname"><code>color/status/success</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Paid</li>
+                                <li>All&nbsp;good</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#E8912B"></span>
+                              <span class="sx-tname"><code>color/status/warning</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Planned&nbsp;works</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#FFB74D"></span>
+                              <span class="sx-tname"><code>color/accent/sand</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Warm accent,&nbsp;rare</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#0F2230"></span>
+                              <span class="sx-tname"><code>color/neutral/ink</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Body&nbsp;text</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#5A6B75"></span>
+                              <span class="sx-tname"><code>color/neutral/slate</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Secondary&nbsp;text</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#F3F7F7"></span>
+                              <span class="sx-tname"><code>color/surface/paper</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Page&nbsp;background</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#F7F3EA"></span>
+                              <span class="sx-tname"><code>color/surface/cream</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Warm panel,&nbsp;rare</li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="sx-group wl">
+                          <p class="mono">Layout&nbsp;tokens</p>
+                          <ul class="wl-rad">
+                            <li>
+                              <span class="wr" style="border-radius:12px"></span>
+                              <code>radius/sm</code>
+                              <span class="mono">12</span>
+                            </li>
+                            <li>
+                              <span class="wr" style="border-radius:18px"></span>
+                              <code>radius/md</code>
+                              <span class="mono">18</span>
+                            </li>
+                            <li>
+                              <span class="wr" style="border-radius:24px"></span>
+                              <code>radius/lg</code>
+                              <span class="mono">24</span>
+                            </li>
+                            <li>
+                              <span class="wr" style="border-radius:40px"></span>
+                              <code>radius/pill</code>
+                              <span class="mono">999</span>
+                            </li>
+                          </ul>
+                          <ul class="wl-sp">
+                            <li>
+                              <span class="ws" style="width:8px"></span>
+                              <code>space/4</code>
+                            </li>
+                            <li>
+                              <span class="ws" style="width:16px"></span>
+                              <code>space/8</code>
+                            </li>
+                            <li>
+                              <span class="ws" style="width:24px"></span>
+                              <code>space/12</code>
+                            </li>
+                            <li>
+                              <span class="ws" style="width:32px"></span>
+                              <code>space/16</code>
+                            </li>
+                            <li>
+                              <span class="ws" style="width:48px"></span>
+                              <code>space/24</code>
+                            </li>
+                            <li>
+                              <span class="ws" style="width:64px"></span>
+                              <code>space/32</code>
+                            </li>
+                            <li>
+                              <span class="ws" style="width:96px"></span>
+                              <code>space/48</code>
+                            </li>
+                            <li>
+                              <span class="ws" style="width:128px"></span>
+                              <code>space/64</code>
+                            </li>
+                          </ul>
+                          <ul class="wl-sh">
+                            <li>
+                              <span class="wsh wsh-sm"></span>
+                              <code>shadow/sm</code>
+                            </li>
+                            <li>
+                              <span class="wsh wsh-md"></span>
+                              <code>shadow/md</code>
+                            </li>
+                            <li>
+                              <span class="wsh wsh-lg"></span>
+                              <code>shadow/lg</code>
+                            </li>
+                          </ul>
+                          <p class="sx-note-s">Generous corners, soft blue shadows instead of black, wide white&nbsp;space.</p>
+                        </div>
+                      </div>
+                      <figcaption><span class="cap-text">Twelve colour tokens with their jobs, then radius, spacing and&nbsp;shadows.</span></figcaption>
+                    </figure>
                   </div>
                 </div>
-                <figcaption><span class="cap-text">Twelve colour tokens with their jobs, then radius, spacing and&nbsp;shadows.</span></figcaption>
-              </figure>
+                <div class="sx-panel" role="tabpanel" id="sxp-states" aria-labelledby="sxt-states" data-tab="states">
+                  <h3 class="sx-panel-title mono is-muted">States</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Status colours, one meaning&nbsp;each</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="water-utility">
+                      <div class="dg sx-exp sx-exp-water-status" data-diagram="explorer" data-status="urgent">
+                        <div class="sx-tgs">
+                          <div class="sx-tg">
+                            <span class="mono is-muted">Status</span>
+                            <div class="dg-toggle js-only" role="group" aria-label="Status" data-key="status">
+                              <button class="dg-tog" type="button" aria-pressed="true" data-v="urgent">Urgent</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="success">Success</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="warning">Warning</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sx-anat-grid">
+                          <div class="sx-stage">
+                            <div class="wsb" aria-hidden="true">
+                              <i></i>
+                              <span class="" data-by="status" data-values='{&quot;urgent&quot;: &quot;Outage&quot;, &quot;success&quot;: &quot;Paid&quot;, &quot;warning&quot;: &quot;Planned works&quot;}'>Outage</span>
+                            </div>
+                          </div>
+                          <div class="sx-props">
+                            <p class="mono sx-count js-only" data-total="3">Variant <span>1</span> of&nbsp;3</p>
+                            <ul>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Token</span>
+                                <code data-by="status" data-values="{&quot;urgent&quot;: &quot;color/status/urgent&quot;, &quot;success&quot;: &quot;color/status/success&quot;, &quot;warning&quot;: &quot;color/status/warning&quot;}">color/status/urgent</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Used&nbsp;for</span>
+                                <code data-by="status" data-values="{&quot;urgent&quot;: &quot;Outages and emergencies&quot;, &quot;success&quot;: &quot;Paid, all good&quot;, &quot;warning&quot;: &quot;Planned works&quot;}">Outages and emergencies</code>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <figcaption><span class="cap-text">Urgent, success and warning never stand in for each&nbsp;other.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+                <div class="sx-panel" role="tabpanel" id="sxp-handoff" aria-labelledby="sxt-handoff" data-tab="handoff">
+                  <h3 class="sx-panel-title mono is-muted">Handoff</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">How the buttons were&nbsp;specified</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="water-utility">
+                      <div class="dg sx-plain">
+                        <article class="sx-group ss">
+                          <header class="ss-head">
+                            <p class="mono">Component&nbsp;spec</p>
+                            <p class="t-h3b">Action&nbsp;button</p>
+                            <p class="body is-muted">One shape, five&nbsp;intents.</p>
+                          </header>
+                          <div class="ss-sec ss-props">
+                            <p class="mono is-muted">Properties</p>
+                            <ul>
+                              <li>
+                                <code>Intent</code>
+                                <span class="ss-vals"><span>Everyday</span><span>Secondary</span><span>Urgent</span><span>Alert</span><span>Accent</span></span>
+                              </li>
+                              <li>
+                                <code>Shape</code>
+                                <span class="ss-vals"><span>radius/pill</span></span>
+                              </li>
+                              <li>
+                                <code>Focus</code>
+                                <span class="ss-vals"><span>Always&nbsp;visible</span></span>
+                              </li>
+                            </ul>
+                          </div>
+                          <div class="ss-sec ss-toks">
+                            <p class="mono is-muted">Tokens</p>
+                            <ul>
+                              <li>
+                                <code>color/brand/blue</code>
+                                <span>Everyday&nbsp;actions</span>
+                              </li>
+                              <li>
+                                <code>color/status/urgent</code>
+                                <span>Outages&nbsp;only</span>
+                              </li>
+                              <li>
+                                <code>color/accent/sand</code>
+                                <span>Rare&nbsp;accent</span>
+                              </li>
+                            </ul>
+                          </div>
+                          <div class="ss-sec ss-rules">
+                            <p class="mono is-muted">Rules</p>
+                            <ul>
+                              <li>Red is reserved for outages and&nbsp;emergencies.</li>
+                              <li>Ghost buttons carry secondary&nbsp;actions.</li>
+                            </ul>
+                          </div>
+                          <div class="ss-sec ss-deliv">
+                            <p class="mono is-muted">Delivered&nbsp;as</p>
+                            <ul>
+                              <li>A design system draft inside a&nbsp;pitch</li>
+                              <li>104 requirements, each traced to the&nbsp;brief</li>
+                            </ul>
+                          </div>
+                        </article>
+                      </div>
+                      <figcaption><span class="cap-text">Part of a build-ready proposal, with every requirement&nbsp;traced.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
             </div>
           </section>
           <section id="decisions" class="case-sec ">
@@ -862,6 +986,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=0aefeffb" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

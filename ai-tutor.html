@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f899fcbe">
+    <link rel="stylesheet" href="assets/css/site.css?v=501deb8e">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -154,7 +154,7 @@
                 <span class="chip">Gamification</span>
               </li>
             </ul>
-            <p class="mono read-time">3 min&nbsp;read</p>
+            <p class="mono read-time">4 min&nbsp;read</p>
           </div>
           <div class="case-glance case-glance-hero" id="overview" data-glance="ai-tutor">
             <h2 class="sr">At a&nbsp;glance</h2>
@@ -447,124 +447,233 @@
                 <p class="body is-muted">Every call dated, with module specs for the&nbsp;build.</p>
               </li>
             </ol>
-            <div class="case-art sys-art">
-              <h3 class="t-h3 rv">The same parts on both&nbsp;grounds</h3>
-              <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
-                <div class="dg sx-exp sx-exp-ai-ground" data-diagram="explorer" data-ground="cream">
-                  <div class="sx-tgs">
-                    <div class="sx-tg">
-                      <span class="mono is-muted">Ground</span>
-                      <div class="dg-toggle js-only" role="group" aria-label="Ground" data-key="ground">
-                        <button class="dg-tog" type="button" aria-pressed="true" data-v="cream">Cream</button>
-                        <button class="dg-tog" type="button" aria-pressed="false" data-v="navy">Navy</button>
+            <div class="sx-tabs-wrap" data-case="ai-tutor">
+              <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
+                <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-foundations" aria-controls="sxp-foundations" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">02</span>Foundations</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-states" aria-controls="sxp-states" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">03</span>States</button>
+                <button type="button" class="sx-tab" role="tab" id="sxt-handoff" aria-controls="sxp-handoff" aria-selected="false" tabindex="-1"><span class="sx-tab-n mono">04</span>Handoff</button>
+              </div>
+              <div class="sx-panels">
+                <div class="sx-panel" role="tabpanel" id="sxp-components" aria-labelledby="sxt-components" data-tab="components">
+                  <h3 class="sx-panel-title mono is-muted">Components</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">The same parts on both&nbsp;grounds</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
+                      <div class="dg sx-exp sx-exp-ai-ground" data-diagram="explorer" data-ground="cream">
+                        <div class="sx-tgs">
+                          <div class="sx-tg">
+                            <span class="mono is-muted">Ground</span>
+                            <div class="dg-toggle js-only" role="group" aria-label="Ground" data-key="ground">
+                              <button class="dg-tog" type="button" aria-pressed="true" data-v="cream">Cream</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="navy">Navy</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sx-anat-grid">
+                          <div class="sx-stage">
+                            <div class="ag" aria-hidden="true">
+                              <span class="ag-mark"></span>
+                              <span class="ag-h">Today’s&nbsp;practice</span>
+                              <span class="ag-p">Two short tasks, about ten&nbsp;minutes.</span>
+                              <span class="ag-bar"><b></b></span>
+                              <span class="ag-btn">Start</span>
+                            </div>
+                          </div>
+                          <div class="sx-props">
+                            <p class="mono sx-count js-only" data-total="2">Variant <span>1</span> of&nbsp;2</p>
+                            <ul>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Ground</span>
+                                <code data-by="ground" data-values="{&quot;cream&quot;: &quot;color/cream&quot;, &quot;navy&quot;: &quot;color/navy-ink&quot;}">color/cream</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Mark</span>
+                                <code data-by="ground" data-values="{&quot;cream&quot;: &quot;color/indigo&quot;, &quot;navy&quot;: &quot;color/mint&quot;}">color/indigo</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Progress</span>
+                                <code>color/lavender</code>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
                       </div>
-                    </div>
+                      <figcaption><span class="cap-text">Switch the ground. The mark follows it, mint on navy and indigo on&nbsp;cream.</span></figcaption>
+                    </figure>
                   </div>
-                  <div class="sx-anat-grid">
-                    <div class="sx-stage">
-                      <div class="ag" aria-hidden="true">
-                        <span class="ag-mark"></span>
-                        <span class="ag-h">Today’s&nbsp;practice</span>
-                        <span class="ag-p">Two short tasks, about ten&nbsp;minutes.</span>
-                        <span class="ag-bar"><b></b></span>
-                        <span class="ag-btn">Start</span>
-                      </div>
-                    </div>
-                    <div class="sx-props">
-                      <p class="mono sx-count js-only" data-total="2">Variant <span>1</span> of&nbsp;2</p>
-                      <ul>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Ground</span>
-                          <code data-by="ground" data-values="{&quot;cream&quot;: &quot;color/cream&quot;, &quot;navy&quot;: &quot;color/navy-ink&quot;}">color/cream</code>
-                        </li>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Mark</span>
-                          <code data-by="ground" data-values="{&quot;cream&quot;: &quot;color/indigo&quot;, &quot;navy&quot;: &quot;color/mint&quot;}">color/indigo</code>
-                        </li>
-                        <li class="sx-prop">
-                          <span class="mono is-muted">Progress</span>
-                          <code>color/lavender</code>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-                <figcaption><span class="cap-text">Switch the ground. The mark follows it, mint on navy and indigo on&nbsp;cream.</span></figcaption>
-              </figure>
-            </div>
-            <div class="sx-rules-wrap">
-              <p class="mono is-muted sx-rules-head">Rules</p>
-              <ul class="sx-rules">
-                <li class="rv">
-                  <h4 class="t-h3b">One job per&nbsp;colour</h4>
-                  <p class="body is-muted">Indigo acts, lavender fills, navy carries text, cream is the canvas and mint only marks dark&nbsp;grounds.</p>
-                </li>
-                <li class="rv">
-                  <h4 class="t-h3b">Every AI wait has a&nbsp;state</h4>
-                  <p class="body is-muted">Missing loading states were rated P0, so waits got visible steps before anything&nbsp;else.</p>
-                </li>
-              </ul>
-            </div>
-            <div class="case-art sys-art">
-              <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
-              <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
-                <div class="dg sx-spec sx-spec-ai">
-                  <div class="sx-group sx-group-wide">
-                    <p class="mono">Five colours, each with one&nbsp;job</p>
-                    <div class="sx-thead mono is-muted" aria-hidden="true">
-                      <span>Token</span>
-                      <span>Used&nbsp;in</span>
-                    </div>
-                    <ul class="sx-trows">
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#0E1B2E"></span>
-                        <span class="sx-tname"><code>color/navy-ink</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Text</li>
-                          <li>Dark&nbsp;grounds</li>
-                        </ul>
+                  <div class="sx-rules-wrap">
+                    <p class="mono is-muted sx-rules-head">Rules</p>
+                    <ul class="sx-rules">
+                      <li class="rv">
+                        <h4 class="t-h3b">One job per&nbsp;colour</h4>
+                        <p class="body is-muted">Indigo acts, lavender fills, navy carries text, cream is the canvas and mint only marks dark&nbsp;grounds.</p>
                       </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#3B3BC9"></span>
-                        <span class="sx-tname"><code>color/indigo</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Primary</li>
-                          <li>Actions</li>
-                          <li>Links</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#B8B5FF"></span>
-                        <span class="sx-tname"><code>color/lavender</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Soft&nbsp;fills</li>
-                          <li>Progress</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#2CE0C4"></span>
-                        <span class="sx-tname"><code>color/mint</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>The mark on dark&nbsp;grounds</li>
-                        </ul>
-                      </li>
-                      <li class="sx-trow">
-                        <span class="sx-tsw" style="background:#FAF9F6"></span>
-                        <span class="sx-tname"><code>color/cream</code></span>
-                        <span class="sx-tarrow" aria-hidden="true"></span>
-                        <ul class="sx-uses" aria-label="Used in">
-                          <li>Light&nbsp;canvas</li>
-                        </ul>
+                      <li class="rv">
+                        <h4 class="t-h3b">Every AI wait has a&nbsp;state</h4>
+                        <p class="body is-muted">Missing loading states were rated P0, so waits got visible steps before anything&nbsp;else.</p>
                       </li>
                     </ul>
                   </div>
                 </div>
-                <figcaption><span class="cap-text">Names follow the palette, each token with the one job it&nbsp;has.</span></figcaption>
-              </figure>
+                <div class="sx-panel" role="tabpanel" id="sxp-foundations" aria-labelledby="sxt-foundations" data-tab="foundations">
+                  <h3 class="sx-panel-title mono is-muted">Foundations</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
+                      <div class="dg sx-spec sx-spec-ai">
+                        <div class="sx-group sx-group-wide">
+                          <p class="mono">Five colours, each with one&nbsp;job</p>
+                          <div class="sx-thead mono is-muted" aria-hidden="true">
+                            <span>Token</span>
+                            <span>Used&nbsp;in</span>
+                          </div>
+                          <ul class="sx-trows">
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#0E1B2E"></span>
+                              <span class="sx-tname"><code>color/navy-ink</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Text</li>
+                                <li>Dark&nbsp;grounds</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#3B3BC9"></span>
+                              <span class="sx-tname"><code>color/indigo</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Primary</li>
+                                <li>Actions</li>
+                                <li>Links</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#B8B5FF"></span>
+                              <span class="sx-tname"><code>color/lavender</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Soft&nbsp;fills</li>
+                                <li>Progress</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#2CE0C4"></span>
+                              <span class="sx-tname"><code>color/mint</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>The mark on dark&nbsp;grounds</li>
+                              </ul>
+                            </li>
+                            <li class="sx-trow">
+                              <span class="sx-tsw" style="background:#FAF9F6"></span>
+                              <span class="sx-tname"><code>color/cream</code></span>
+                              <span class="sx-tarrow" aria-hidden="true"></span>
+                              <ul class="sx-uses" aria-label="Used in">
+                                <li>Light&nbsp;canvas</li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                      <figcaption><span class="cap-text">Names follow the palette, each token with the one job it&nbsp;has.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+                <div class="sx-panel" role="tabpanel" id="sxp-states" aria-labelledby="sxt-states" data-tab="states">
+                  <h3 class="sx-panel-title mono is-muted">States</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Every AI wait has a&nbsp;state</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
+                      <div class="dg sx-exp sx-exp-ai-wait" data-diagram="explorer" data-step="upload">
+                        <div class="sx-tgs">
+                          <div class="sx-tg">
+                            <span class="mono is-muted">Step</span>
+                            <div class="dg-toggle js-only" role="group" aria-label="Step" data-key="step">
+                              <button class="dg-tog" type="button" aria-pressed="true" data-v="upload">Upload</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="analyse">Analyse</button>
+                              <button class="dg-tog" type="button" aria-pressed="false" data-v="result">Result</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sx-anat-grid">
+                          <div class="sx-stage">
+                            <div class="aw" aria-hidden="true">
+                              <ol>
+                                <li data-s="upload">
+                                  <i></i>
+                                  <span>Upload</span>
+                                </li>
+                                <li data-s="analyse">
+                                  <i></i>
+                                  <span>Analyse</span>
+                                </li>
+                                <li data-s="result">
+                                  <i></i>
+                                  <span>Result</span>
+                                </li>
+                              </ol>
+                              <span class="aw-bar"><b></b></span>
+                            </div>
+                          </div>
+                          <div class="sx-props">
+                            <p class="mono sx-count js-only" data-total="3">Variant <span>1</span> of&nbsp;3</p>
+                            <ul>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Step</span>
+                                <code data-by="step" data-values="{&quot;upload&quot;: &quot;Upload the homework&quot;, &quot;analyse&quot;: &quot;Analyse, with visible steps&quot;, &quot;result&quot;: &quot;The result&quot;}">Upload the homework</code>
+                              </li>
+                              <li class="sx-prop">
+                                <span class="mono is-muted">Why</span>
+                                <code>Missing loading states were rated P0</code>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <figcaption><span class="cap-text">Analysis takes seconds, so the wait got its own screen with visible&nbsp;steps.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+                <div class="sx-panel" role="tabpanel" id="sxp-handoff" aria-labelledby="sxt-handoff" data-tab="handoff">
+                  <h3 class="sx-panel-title mono is-muted">Handoff</h3>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">How the system was handed&nbsp;over</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
+                      <div class="dg sx-plain">
+                        <article class="sx-group ss">
+                          <header class="ss-head">
+                            <p class="mono">Component&nbsp;spec</p>
+                            <p class="t-h3b">Component&nbsp;library</p>
+                            <p class="body is-muted">Onboarding, gamification and one AI identity on the same&nbsp;parts.</p>
+                          </header>
+                          <div class="ss-sec ss-props">
+                            <p class="mono is-muted">Properties</p>
+                            <ul>
+                              <li>
+                                <code>Navigation</code>
+                                <span class="ss-vals"><span>3 items</span><span>Settings in the user&nbsp;menu</span></span>
+                              </li>
+                              <li>
+                                <code>Palette</code>
+                                <span class="ss-vals"><span>5 colours, one job&nbsp;each</span></span>
+                              </li>
+                            </ul>
+                          </div>
+                          <div class="ss-sec ss-deliv">
+                            <p class="mono is-muted">Delivered&nbsp;as</p>
+                            <ul>
+                              <li>A dated decision&nbsp;log</li>
+                              <li>Module specs for the&nbsp;build</li>
+                            </ul>
+                          </div>
+                        </article>
+                      </div>
+                      <figcaption><span class="cap-text">Every call dated, so the team worked from the same&nbsp;decisions.</span></figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
             </div>
           </section>
           <section id="decisions" class="case-sec ">
@@ -707,6 +816,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=0aefeffb" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

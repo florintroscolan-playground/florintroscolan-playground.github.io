@@ -1191,6 +1191,46 @@
    * Four small diagrams (round 15), wired when they come near the viewport. Colour, value and position change in
    * CSS (200 to 300ms); reduced motion turns those transitions off there. One "Diagram interact" event per block.
    */
+  /* Design system tabs (round 18): Components, Foundations, States, Handoff. Arrow keys move between tabs;
+     without JS every panel stays visible with its own title. */
+  function initSystemTabs() {
+    $$('.sx-tabs-wrap').forEach((wrap) => {
+      const tabs = $$('.sx-tab', wrap);
+      const panels = $$('.sx-panel', wrap);
+      if (!tabs.length) return;
+      let used = false;
+      const show = (i, focus) => {
+        tabs.forEach((t, j) => {
+          t.setAttribute('aria-selected', j === i ? 'true' : 'false');
+          t.tabIndex = j === i ? 0 : -1;
+        });
+        panels.forEach((p, j) => { p.hidden = j !== i; });
+        const bar = tabs[i].parentElement;
+        if (bar.scrollWidth > bar.clientWidth) {
+          const dx = tabs[i].getBoundingClientRect().left - bar.getBoundingClientRect().left;
+          bar.scrollTo({ left: bar.scrollLeft + dx - 16, behavior: 'smooth' });
+        }
+        if (focus) tabs[i].focus();
+        window.dispatchEvent(new Event('resize'));
+      };
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => {
+          show(i);
+          if (!used) {
+            used = true;
+            track('Diagram interact', { case: wrap.dataset.case, diagram: 'system-tabs' });
+          }
+        });
+        t.addEventListener('keydown', (e) => {
+          if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+          e.preventDefault();
+          show((i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length, true);
+        });
+      });
+      show(0);
+    });
+  }
+
   function initDiagrams() {
     const blocks = $$('.case-diagram .dg');
     if (!blocks.length) return;
@@ -1529,4 +1569,5 @@
   initStageRow();
   initAnatomyTabs();
   initDiagrams();
+  initSystemTabs();
 })();
