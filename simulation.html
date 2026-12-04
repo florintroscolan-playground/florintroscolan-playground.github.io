@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=b58f8962">
+    <link rel="stylesheet" href="assets/css/site.css?v=f899fcbe">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -154,7 +154,7 @@
                 <span class="chip">Onboarding</span>
               </li>
             </ul>
-            <p class="mono read-time">2 min&nbsp;read</p>
+            <p class="mono read-time">3 min&nbsp;read</p>
           </div>
           <div class="case-glance case-glance-hero" id="overview" data-glance="simulation">
             <h2 class="sr">At a&nbsp;glance</h2>
@@ -217,6 +217,9 @@
             </li>
             <li>
               <a href="#the-work">The&nbsp;work</a>
+            </li>
+            <li>
+              <a href="#system">System</a>
             </li>
             <li>
               <a href="#decisions">Decisions</a>
@@ -393,17 +396,253 @@
               </figure>
             </div>
             <div class="case-art">
-              <h3 class="t-h3 rv">Colour&nbsp;system</h3>
-              <figure class="case-fig case-wide rv">
-                <a class="zoom" href="assets/img/simulation/colour-system.webp" aria-label="Open full image: Colour system"><img src="assets/img/simulation/colour-system-1400.webp" srcset="assets/img/simulation/colour-system-400.webp 400w, assets/img/simulation/colour-system-800.webp 800w, assets/img/simulation/colour-system-1400.webp 1400w, assets/img/simulation/colour-system-2000.webp 2000w, assets/img/simulation/colour-system.webp 2400w" sizes="(max-width: 1023px) 100vw, 1000px" width="2400" height="1350" alt="Colour system: Light and dark themes, axis colours and one colour per physics type." decoding="async" loading="lazy"></a>
-                <figcaption><span class="cap-text">Light and dark themes, axis colours and one colour per physics&nbsp;type.</span><span class="zoom-hint mono" aria-hidden="true">Tap to&nbsp;zoom</span></figcaption>
-              </figure>
-            </div>
-            <div class="case-art">
               <h3 class="t-h3 rv">What changed when the solver left the&nbsp;desktop</h3>
               <figure class="case-fig case-wide rv">
                 <a class="zoom" href="assets/img/simulation/gallery-desktop-to-browser.webp" aria-label="Open full image: What changed when the solver left the desktop"><img src="assets/img/simulation/gallery-desktop-to-browser-1400.webp" srcset="assets/img/simulation/gallery-desktop-to-browser-400.webp 400w, assets/img/simulation/gallery-desktop-to-browser-800.webp 800w, assets/img/simulation/gallery-desktop-to-browser-1400.webp 1400w, assets/img/simulation/gallery-desktop-to-browser.webp 2000w" sizes="(max-width: 1023px) 100vw, 1000px" width="2000" height="754" alt="What changed when the solver left the desktop: The browser version had to teach what the desktop version assumed." decoding="async" loading="lazy"></a>
                 <figcaption><span class="cap-text">The browser version had to teach what the desktop version&nbsp;assumed.</span><span class="zoom-hint mono" aria-hidden="true">Tap to&nbsp;zoom</span></figcaption>
+              </figure>
+            </div>
+          </section>
+          <section id="system" class="case-sec ">
+            <header class="case-head rv">
+              <p class="mono is-accent">Design&nbsp;system</p>
+              <h2 class="t-h2">Every component works around the 3D&nbsp;model</h2>
+              <p class="lead is-muted">Material Design covered the grid and core components. The custom work went into the layer around the model, so no panel ever covers the&nbsp;viewport.</p>
+            </header>
+            <ul class="case-outcome sx-stats">
+              <li class="rv">
+                <span class="num num-xl" data-count="3">3</span>
+                <span class="body">View densities for the same&nbsp;workspace</span>
+              </li>
+              <li class="rv">
+                <span class="num num-xl" data-count="4">4</span>
+                <span class="body">Area colours, one for each part of the&nbsp;workflow</span>
+              </li>
+              <li class="rv">
+                <span class="num num-xl" data-count="2">2</span>
+                <span class="body">Themes, light and dark, on one&nbsp;palette</span>
+              </li>
+            </ul>
+            <ol class="sx-flow" aria-label="How the system was built">
+              <li class="rv">
+                <span class="sx-step mono is-accent">01</span>
+                <h3 class="t-h3b">Material&nbsp;base</h3>
+                <p class="body is-muted">The grid and core components, so the custom work could go where it&nbsp;mattered.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">02</span>
+                <h3 class="t-h3b">Assistive&nbsp;layer</h3>
+                <p class="body is-muted">Help menus, quick guides, onboarding highlights and feedback at the current&nbsp;step.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">03</span>
+                <h3 class="t-h3b">State&nbsp;catalogue</h3>
+                <p class="body is-muted">Every job state, from not started to archived, with its own label, colour and&nbsp;actions.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">04</span>
+                <h3 class="t-h3b">Online&nbsp;library</h3>
+                <p class="body is-muted">Interactive components with their code, for the web front&nbsp;end.</p>
+              </li>
+            </ol>
+            <div class="case-art sys-art">
+              <h3 class="t-h3 rv">One frame, every&nbsp;area</h3>
+              <figure class="case-fig case-wide case-diagram rv" data-case="simulation">
+                <div class="dg sx-exp sx-exp-sim-frame" data-diagram="explorer" data-area="library" data-theme="light">
+                  <div class="sx-tgs">
+                    <div class="sx-tg">
+                      <span class="mono is-muted">Area</span>
+                      <div class="dg-toggle js-only" role="group" aria-label="Area" data-key="area">
+                        <button class="dg-tog" type="button" aria-pressed="true" data-v="library">Library</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="physics">Physics</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="parameter">Parameter</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="simulation">Simulation</button>
+                      </div>
+                    </div>
+                    <div class="sx-tg">
+                      <span class="mono is-muted">Theme</span>
+                      <div class="dg-toggle js-only" role="group" aria-label="Theme" data-key="theme">
+                        <button class="dg-tog" type="button" aria-pressed="true" data-v="light">Light</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="dark">Dark</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sx-anat-grid">
+                    <div class="sx-stage">
+                      <div class="sf" aria-hidden="true">
+                        <div class="sf-bar">
+                          <span class="sf-dot"></span>
+                          <span class="sf-tab" data-a="library">Library</span>
+                          <span class="sf-tab" data-a="physics">Physics</span>
+                          <span class="sf-tab" data-a="parameter">Parameter</span>
+                          <span class="sf-tab" data-a="simulation">Simulation</span>
+                        </div>
+                        <div class="sf-body">
+                          <div class="sf-side">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                          </div>
+                          <div class="sf-view">
+                            <svg viewBox="0 0 120 90" width="120" height="90"><path d="M30 35l30-15 30 15v30l-30 15-30-15z M30 35l30 15 30-15 M60 50v30" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+                          </div>
+                          <div class="sf-panel">
+                            <i></i>
+                            <i></i>
+                            <b></b>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="sx-props">
+                      <p class="mono sx-count js-only" data-total="8">Variant <span>1</span> of&nbsp;8</p>
+                      <ul>
+                        <li class="sx-prop">
+                          <span class="mono is-muted">Area&nbsp;colour</span>
+                          <code data-by="area" data-values="{&quot;library&quot;: &quot;color/secondary/library&quot;, &quot;physics&quot;: &quot;color/secondary/physics&quot;, &quot;parameter&quot;: &quot;color/secondary/parameter&quot;, &quot;simulation&quot;: &quot;color/secondary/simulation&quot;}">color/secondary/library</code>
+                        </li>
+                        <li class="sx-prop">
+                          <span class="mono is-muted">Background</span>
+                          <code data-by="theme" data-values="{&quot;light&quot;: &quot;color/background&quot;, &quot;dark&quot;: &quot;color/dark/background&quot;}">color/background</code>
+                        </li>
+                        <li class="sx-prop">
+                          <span class="mono is-muted">Panels</span>
+                          <code data-by="theme" data-values="{&quot;light&quot;: &quot;color/surface/white&quot;, &quot;dark&quot;: &quot;color/dark/surface&quot;}">color/surface/white</code>
+                        </li>
+                        <li class="sx-prop">
+                          <span class="mono is-muted">Viewport</span>
+                          <code>Never covered by a panel</code>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <figcaption><span class="cap-text">Switch the area and the theme. The model in the middle stays&nbsp;clear.</span></figcaption>
+              </figure>
+            </div>
+            <div class="sx-rules-wrap">
+              <p class="mono is-muted sx-rules-head">Rules around the&nbsp;model</p>
+              <ul class="sx-rules">
+                <li class="rv">
+                  <h4 class="t-h3b">Panels sit at the&nbsp;edges</h4>
+                  <p class="body is-muted">Guidance, job states and view densities sit around the model, never on top of&nbsp;it.</p>
+                </li>
+                <li class="rv">
+                  <h4 class="t-h3b">Every wait has a&nbsp;state</h4>
+                  <p class="body is-muted">Simulating, syncing, offline, errors and not enough core-hours each have an explicit&nbsp;state.</p>
+                </li>
+                <li class="rv">
+                  <h4 class="t-h3b">Colour marks the&nbsp;area</h4>
+                  <p class="body is-muted">One secondary colour per area, so people always know which part of the workflow they are&nbsp;in.</p>
+                </li>
+              </ul>
+            </div>
+            <div class="case-art sys-art">
+              <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
+              <figure class="case-fig case-wide case-diagram rv" data-case="simulation">
+                <div class="dg sx-spec sx-spec-sim">
+                  <div class="sx-group">
+                    <p class="mono">Status, area and theme&nbsp;tokens</p>
+                    <div class="sx-thead mono is-muted" aria-hidden="true">
+                      <span>Token</span>
+                      <span>Used&nbsp;in</span>
+                    </div>
+                    <ul class="sx-trows">
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#EE3253"></span>
+                        <span class="sx-tname"><code>color/status/red</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Job&nbsp;states</li>
+                          <li>Errors</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#FFB441"></span>
+                        <span class="sx-tname"><code>color/status/orange</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Job&nbsp;states</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#B27765"></span>
+                        <span class="sx-tname"><code>color/secondary/library</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Library</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#FF8A47"></span>
+                        <span class="sx-tname"><code>color/secondary/physics</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Physics</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#D73195"></span>
+                        <span class="sx-tname"><code>color/secondary/parameter</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Parameter</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#26B87A"></span>
+                        <span class="sx-tname"><code>color/secondary/simulation</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Simulation</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#201F27"></span>
+                        <span class="sx-tname"><code>color/dark/background</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Dark&nbsp;theme</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#292732"></span>
+                        <span class="sx-tname"><code>color/dark/surface</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Dark theme&nbsp;panels</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="sx-group">
+                    <p class="mono">Core&nbsp;palette</p>
+                    <ul class="sx-accs">
+                      <li class="sx-acc">
+                        <span class="sx-dot" style="background:#050237"></span>
+                        <code>color/primary/dark-blue</code>
+                      </li>
+                      <li class="sx-acc">
+                        <span class="sx-dot" style="background:#1C6DFC"></span>
+                        <code>color/primary/blue</code>
+                      </li>
+                      <li class="sx-acc">
+                        <span class="sx-dot" style="background:#FFFFFF"></span>
+                        <code>color/surface/white</code>
+                      </li>
+                      <li class="sx-acc">
+                        <span class="sx-dot" style="background:#F4F5F7"></span>
+                        <code>color/background</code>
+                      </li>
+                      <li class="sx-acc">
+                        <span class="sx-dot" style="background:#000000"></span>
+                        <code>color/neutral/black</code>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <figcaption><span class="cap-text">Names as in the colour system, grouped by status, area and&nbsp;theme.</span></figcaption>
               </figure>
             </div>
           </section>
@@ -547,6 +786,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=7e7a2e41" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=0aefeffb" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

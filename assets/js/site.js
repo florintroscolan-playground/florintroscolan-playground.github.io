@@ -1325,7 +1325,45 @@
       window.addEventListener('resize', () => requestAnimationFrame(draw), { passive: true });
       pick(slots.length ? slots[0].dataset.slot : '');
     };
-    const wire = { 'core-hours': coreHours, 'engagement-loop': loop, 'information-architecture': toggle, 'nav-four-to-three': toggle, anatomy };
+    /* Component explorer (round 18): each toggle group sets one property on the block; the property list
+       reads the current value from its own map, and the counter shows which of the variants is on screen. */
+    const explorer = (block) => {
+      const groups = $$('.dg-toggle[data-key]', block);
+      const props = $$('[data-by]', block);
+      const count = block.querySelector('.sx-count span');
+      const update = () => {
+        props.forEach((c) => {
+          const map = JSON.parse(c.dataset.values);
+          const v = map[block.dataset[c.dataset.by]];
+          if (v !== undefined && c.textContent !== v) {
+            c.textContent = v;
+            c.classList.remove('is-new');
+            void c.offsetWidth;
+            c.classList.add('is-new');
+          }
+        });
+        if (count) {
+          let idx = 0;
+          groups.forEach((g) => {
+            const opts = $$('.dg-tog', g);
+            const i = opts.findIndex((o) => o.getAttribute('aria-pressed') === 'true');
+            idx = idx * opts.length + Math.max(0, i);
+          });
+          count.textContent = String(idx + 1);
+        }
+      };
+      groups.forEach((g) => {
+        const opts = $$('.dg-tog', g);
+        opts.forEach((btn) => btn.addEventListener('click', () => {
+          block.dataset[g.dataset.key] = btn.dataset.v;
+          opts.forEach((o) => o.setAttribute('aria-pressed', o === btn ? 'true' : 'false'));
+          update();
+          firstUse(block);
+        }));
+      });
+      update();
+    };
+    const wire = { explorer, 'core-hours': coreHours, 'engagement-loop': loop, 'information-architecture': toggle, 'nav-four-to-three': toggle, anatomy };
     const start = (block) => {
       if (block.dataset.ready) return;
       block.dataset.ready = '1';

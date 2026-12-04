@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=b58f8962">
+    <link rel="stylesheet" href="assets/css/site.css?v=f899fcbe">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -154,7 +154,7 @@
                 <span class="chip">Fintech&nbsp;trust</span>
               </li>
             </ul>
-            <p class="mono read-time">2 min&nbsp;read</p>
+            <p class="mono read-time">4 min&nbsp;read</p>
           </div>
           <div class="case-glance case-glance-hero" id="overview" data-glance="pawn-from-home">
             <h2 class="sr">At a&nbsp;glance</h2>
@@ -217,6 +217,9 @@
             </li>
             <li>
               <a href="#the-work">The&nbsp;work</a>
+            </li>
+            <li>
+              <a href="#system">System</a>
             </li>
             <li>
               <a href="#decisions">Decisions</a>
@@ -339,18 +342,278 @@
                 <figcaption><span class="cap-text">Login moved from the first step to the&nbsp;fourth.</span><span class="zoom-hint mono" aria-hidden="true">Tap to&nbsp;zoom</span></figcaption>
               </figure>
             </div>
-            <div class="case-art">
-              <h3 class="t-h3 rv">Brand tokens&nbsp;first</h3>
-              <figure class="case-fig case-wide rv">
-                <a class="zoom" href="assets/img/pawn-from-home/brand-tokens-first.webp" aria-label="Open full image: Brand tokens first"><img src="assets/img/pawn-from-home/brand-tokens-first-1400.webp" srcset="assets/img/pawn-from-home/brand-tokens-first-400.webp 400w, assets/img/pawn-from-home/brand-tokens-first-800.webp 800w, assets/img/pawn-from-home/brand-tokens-first-1400.webp 1400w, assets/img/pawn-from-home/brand-tokens-first-2000.webp 2000w, assets/img/pawn-from-home/brand-tokens-first.webp 2399w" sizes="(max-width: 1023px) 100vw, 1000px" width="2399" height="1350" alt="Brand tokens first: Core colours, the primary gradient, text and surface tokens." decoding="async" loading="lazy"></a>
-                <figcaption><span class="cap-text">Core colours, the primary gradient, text and surface&nbsp;tokens.</span><span class="zoom-hint mono" aria-hidden="true">Tap to&nbsp;zoom</span></figcaption>
+          </section>
+          <section id="system" class="case-sec ">
+            <header class="case-head rv">
+              <p class="mono is-accent">Design&nbsp;system</p>
+              <h2 class="t-h2">A brand layer that works as a&nbsp;system</h2>
+              <p class="lead is-muted">Colour, type, spacing and radii became tokens, with atoms, molecules, organisms and templates on top. A new category or state reuses parts that already&nbsp;exist.</p>
+            </header>
+            <ul class="case-outcome sx-stats">
+              <li class="rv">
+                <span class="num num-xl" data-count="18">18</span>
+                <span class="body">Button variants from one component: 3 styles, 3 sizes, 2&nbsp;states</span>
+              </li>
+              <li class="rv">
+                <span class="num num-xl">4<span class="num-unit">px</span></span>
+                <span class="body">Spacing scale, with five corner radii bound to every gap and&nbsp;padding</span>
+              </li>
+              <li class="rv">
+                <span class="num num-xl" data-count="5">5</span>
+                <span class="body">Fixes, four colour tokens and one pattern, that remove about 90% of AA&nbsp;failures</span>
+              </li>
+            </ul>
+            <ol class="sx-flow" aria-label="How the system was built">
+              <li class="rv">
+                <span class="sx-step mono is-accent">01</span>
+                <h3 class="t-h3b">Brand&nbsp;guide</h3>
+                <p class="body is-muted">Core colours from the new brand guide, with the chrome measured on the live&nbsp;site.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">02</span>
+                <h3 class="t-h3b">Variables</h3>
+                <p class="body is-muted">Colour, type, spacing and radii as variables. The gradient lives as three&nbsp;stops.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">03</span>
+                <h3 class="t-h3b">Components</h3>
+                <p class="body is-muted">Buttons, inputs, chips, checkbox chips and radio cards, each with its&nbsp;states.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">04</span>
+                <h3 class="t-h3b">Audit and&nbsp;handoff</h3>
+                <p class="body is-muted">An accessibility audit of the prototype, then a flow file with edge states&nbsp;grouped.</p>
+              </li>
+            </ol>
+            <div class="case-art sys-art">
+              <h3 class="t-h3 rv">One button, eighteen&nbsp;variants</h3>
+              <figure class="case-fig case-wide case-diagram rv" data-case="pawn-from-home">
+                <div class="dg sx-exp sx-exp-pawn-button" data-diagram="explorer" data-style="primary" data-size="md" data-state="default">
+                  <div class="sx-tgs">
+                    <div class="sx-tg">
+                      <span class="mono is-muted">Style</span>
+                      <div class="dg-toggle js-only" role="group" aria-label="Style" data-key="style">
+                        <button class="dg-tog" type="button" aria-pressed="true" data-v="primary">Primary</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="outline">Outline</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="ghost">Ghost</button>
+                      </div>
+                    </div>
+                    <div class="sx-tg">
+                      <span class="mono is-muted">Size</span>
+                      <div class="dg-toggle js-only" role="group" aria-label="Size" data-key="size">
+                        <button class="dg-tog" type="button" aria-pressed="true" data-v="md">Md</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="sm">Sm</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="lg">Lg</button>
+                      </div>
+                    </div>
+                    <div class="sx-tg">
+                      <span class="mono is-muted">State</span>
+                      <div class="dg-toggle js-only" role="group" aria-label="State" data-key="state">
+                        <button class="dg-tog" type="button" aria-pressed="true" data-v="default">Default</button>
+                        <button class="dg-tog" type="button" aria-pressed="false" data-v="disabled">Disabled</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sx-anat-grid">
+                    <div class="sx-stage">
+                      <span class="px-btn" aria-hidden="true"><span class="px-lab">Get an&nbsp;offer</span><svg class="px-arr" viewBox="0 0 16 16" width="16" height="16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+                    </div>
+                    <div class="sx-props">
+                      <p class="mono sx-count js-only" data-total="18">Variant <span>1</span> of&nbsp;18</p>
+                      <ul>
+                        <li class="sx-prop">
+                          <span class="mono is-muted">Fill</span>
+                          <code data-by="style" data-values="{&quot;primary&quot;: &quot;gradient/primary&quot;, &quot;outline&quot;: &quot;surface/page, 1 px border&quot;, &quot;ghost&quot;: &quot;none, a text link&quot;}">gradient/primary</code>
+                        </li>
+                        <li class="sx-prop">
+                          <span class="mono is-muted">Label&nbsp;size</span>
+                          <code data-by="size" data-values="{&quot;sm&quot;: &quot;13&quot;, &quot;md&quot;: &quot;15&quot;, &quot;lg&quot;: &quot;20&quot;}">15</code>
+                        </li>
+                        <li class="sx-prop">
+                          <span class="mono is-muted">State</span>
+                          <code data-by="state" data-values="{&quot;default&quot;: &quot;Interactive&quot;, &quot;disabled&quot;: &quot;Faded, not clickable&quot;}">Interactive</code>
+                        </li>
+                        <li class="sx-prop">
+                          <span class="mono is-muted">Text&nbsp;property</span>
+                          <code>Label</code>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <figcaption><span class="cap-text">Switch style, size and state. The tokens behind the button update with&nbsp;it.</span></figcaption>
               </figure>
             </div>
-            <div class="case-art">
-              <h3 class="t-h3 rv">Then&nbsp;components</h3>
-              <figure class="case-fig case-wide rv">
-                <a class="zoom" href="assets/img/pawn-from-home/then-components.webp" aria-label="Open full image: Then components"><img src="assets/img/pawn-from-home/then-components-1400.webp" srcset="assets/img/pawn-from-home/then-components-400.webp 400w, assets/img/pawn-from-home/then-components-800.webp 800w, assets/img/pawn-from-home/then-components-1400.webp 1400w, assets/img/pawn-from-home/then-components-2000.webp 2000w, assets/img/pawn-from-home/then-components.webp 2400w" sizes="(max-width: 1023px) 100vw, 1000px" width="2400" height="1350" alt="Then components: Buttons, inputs, chips and radio cards, each with its states." decoding="async" loading="lazy"></a>
-                <figcaption><span class="cap-text">Buttons, inputs, chips and radio cards, each with its&nbsp;states.</span><span class="zoom-hint mono" aria-hidden="true">Tap to&nbsp;zoom</span></figcaption>
+            <div class="sx-rules-wrap">
+              <p class="mono is-muted sx-rules-head">Rules that kept it&nbsp;consistent</p>
+              <ul class="sx-rules">
+                <li class="rv">
+                  <h4 class="t-h3b">The gradient, applied by&nbsp;hand</h4>
+                  <p class="body is-muted">Figma cannot bind a gradient to a variable, so its three stops live as variables and the gradient is the one value set&nbsp;manually.</p>
+                </li>
+                <li class="rv">
+                  <h4 class="t-h3b">Guide and live, both written&nbsp;down</h4>
+                  <p class="body is-muted">Live text is pure black where the guide asks for Black 7C. Both are documented, and brand/black stays the reference for editorial&nbsp;content.</p>
+                </li>
+                <li class="rv">
+                  <h4 class="t-h3b">Fix the token, not the&nbsp;screen</h4>
+                  <p class="body is-muted">Muted text failed AA at 3.29:1. Same hue, one step darker, it passes at 4.51:1 everywhere it is&nbsp;used.</p>
+                </li>
+                <li class="rv">
+                  <h4 class="t-h3b">Every size is a&nbsp;token</h4>
+                  <p class="body is-muted">Controls are 48 high and chips 37, with radius/sm and radius/pill, so states never drift between&nbsp;screens.</p>
+                </li>
+              </ul>
+            </div>
+            <div class="case-art sys-art">
+              <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
+              <figure class="case-fig case-wide case-diagram rv" data-case="pawn-from-home">
+                <div class="dg sx-spec sx-spec-pawn">
+                  <div class="sx-group">
+                    <p class="mono">Colour variables, from token to&nbsp;use</p>
+                    <div class="sx-thead mono is-muted" aria-hidden="true">
+                      <span>Token</span>
+                      <span>Used&nbsp;in</span>
+                    </div>
+                    <ul class="sx-trows">
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:linear-gradient(90deg,#EF4923,#DB4325 58%,#892B2C)"></span>
+                        <span class="sx-tname"><code>gradient/primary</code><span class="sx-alias mono">three stops: brand/gradient-start, <span class="nw"><span class="nw">-mid, -end</span></span></span></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Primary&nbsp;button</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#922920"></span>
+                        <span class="sx-tname"><code>brand/red-700</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Chip,&nbsp;active</li>
+                          <li>Input,&nbsp;focus</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#000000"></span>
+                        <span class="sx-tname"><code>text/primary</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Body&nbsp;text</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#575757"></span>
+                        <span class="sx-tname"><code>text/secondary</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Navigation</li>
+                          <li>Footer&nbsp;links</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#757575"></span>
+                        <span class="sx-tname"><code>text/muted</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Secondary&nbsp;icons</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#FFFFFF"></span>
+                        <span class="sx-tname"><code>surface/page</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Page</li>
+                          <li>Input&nbsp;fill</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#F4F4F4"></span>
+                        <span class="sx-tname"><code>surface/alt</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Footer</li>
+                          <li>Newsletter</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw" style="background:#F3F3F3"></span>
+                        <span class="sx-tname"><code>surface/input</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Search&nbsp;input</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="sx-group">
+                    <p class="mono">Size and radius&nbsp;variables</p>
+                    <ul class="sx-trows">
+                      <li class="sx-trow">
+                        <span class="sx-tsw sx-tsw-num mono">48</span>
+                        <span class="sx-tname"><code>size/control</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Input&nbsp;height</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw sx-tsw-num mono">37</span>
+                        <span class="sx-tname"><code>size/chip</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Chip&nbsp;height</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw sx-tsw-rad" style="border-top-left-radius:4px"></span>
+                        <span class="sx-tname"><code>radius/sm</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Input</li>
+                        </ul>
+                      </li>
+                      <li class="sx-trow">
+                        <span class="sx-tsw sx-tsw-rad" style="border-top-left-radius:14px"></span>
+                        <span class="sx-tname"><code>radius/pill</code></span>
+                        <span class="sx-tarrow" aria-hidden="true"></span>
+                        <ul class="sx-uses" aria-label="Used in">
+                          <li>Chip</li>
+                          <li>Checkbox&nbsp;chip</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="sx-group sx-group-wide px-comp">
+                    <p class="mono">Built from those&nbsp;tokens</p>
+                    <div class="px-set">
+                      <p class="mono is-muted">Chip, single&nbsp;choice</p>
+                      <div class="px-row">
+                        <span class="px-chip">Ring</span>
+                        <span class="px-chip is-on">Chain</span>
+                        <span class="px-chip">14K <small>up to 5,000&nbsp;lei</small></span>
+                        <span class="px-chip is-on">18K <small>up to 5,000&nbsp;lei</small></span>
+                      </div>
+                    </div>
+                    <div class="px-set">
+                      <p class="mono is-muted">Checkbox chip, several&nbsp;choices</p>
+                      <div class="px-row">
+                        <span class="px-chip px-check"><i></i>Cracked&nbsp;screen</span>
+                        <span class="px-chip px-check is-on"><i><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></i>Weak&nbsp;battery</span>
+                        <span class="px-chip px-check"><i></i>Scratched&nbsp;case</span>
+                      </div>
+                    </div>
+                    <div class="px-set">
+                      <p class="mono is-muted">Input</p>
+                      <div class="px-inputs">
+                        <span class="px-in"><span class="mono">Default</span><b>Ion&nbsp;Popescu</b></span>
+                        <span class="px-in is-focus"><span class="mono">Focus</span><b>Ion&nbsp;Popescu</b></span>
+                        <span class="px-in px-sel"><span class="mono">Select</span><b>Choose the&nbsp;model</b></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <figcaption><span class="cap-text">Token names as in the variables collection, then the components built from&nbsp;them.</span></figcaption>
               </figure>
             </div>
           </section>
@@ -494,6 +757,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=7e7a2e41" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=0aefeffb" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>
