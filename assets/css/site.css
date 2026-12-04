@@ -5055,6 +5055,668 @@ img.is-crop.obj-50-50,
   }
 }
 
+/* Design system block, round 18 (gen.py system_block, site.js initDiagrams 'anatomy'): the same anatomy in
+   every case. Scale, a four-step flow, an interactive anatomy drawn in the site's own style (a simplified
+   schematic, not the client's component), the rules behind it, and a specimen bento rebuilt in English.
+   Everything is code, so nothing is ever cropped; without JS every slot and note is visible. */
+.sx-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 40px 48px;
+  margin-top: clamp(32px, 4vw, 56px);
+}
+
+.sx-stats .num-xl {
+  font-size: clamp(48px, 4.8vw, 72px);
+}
+
+.sx-split {
+  margin-top: 4px;
+}
+
+.sx-segs {
+  display: flex;
+  gap: 3px;
+  height: 8px;
+}
+
+.sx-seg {
+  border-radius: 2px;
+}
+
+.sx-seg-0 {
+  background: var(--ink);
+}
+
+.sx-seg-1 {
+  background: #A8A8A8;
+}
+
+.sx-seg-2 {
+  background: var(--orange);
+}
+
+.sx-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  color: var(--fg-muted);
+}
+
+.sx-legend li {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.sx-key {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.sx-legend .num-s {
+  color: var(--fg);
+}
+
+.sx-flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 32px 24px;
+  margin-top: clamp(48px, 6vw, 88px);
+  margin-bottom: clamp(64px, 8vw, 120px);
+  counter-reset: sxflow;
+}
+
+.sx-flow li {
+  position: relative;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.sx-flow li::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.sx-flow li:last-child::before {
+  background: var(--orange);
+}
+
+.sx-flow .t-h3b {
+  font-size: clamp(22px, 2vw, 26px);
+}
+
+/* anatomy: a schematic on a dot grid, numbered markers, and one dashed orange leader to the picked slot */
+.sx-anat {
+  position: relative;
+}
+
+.sx-anat-grid {
+  position: relative;
+  display: grid;
+  gap: 24px;
+}
+
+@media (width >= 900px) {
+  .sx-anat-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 56px;
+    align-items: center;
+  }
+}
+
+.sx-stage {
+  display: grid;
+  place-items: center;
+  padding: clamp(32px, 5vw, 56px) clamp(44px, 6vw, 72px) clamp(32px, 5vw, 56px) clamp(20px, 4vw, 48px);
+  border-radius: 12px;
+  background-color: var(--surface);
+  background-image: radial-gradient(rgb(0 0 0 / 14%) 1px, transparent 1.4px);
+  background-size: 16px 16px;
+}
+
+.sx-card {
+  position: relative;
+  width: min(300px, 100%);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 4%), 0 12px 32px -12px rgb(0 0 0 / 18%);
+  font-family: var(--sans);
+}
+
+.sx-media {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  aspect-ratio: 16 / 9;
+  padding: 12px;
+  border-radius: 11px 11px 0 0;
+  background: repeating-linear-gradient(135deg, #EFEFED 0 10px, #E7E7E4 10px 20px);
+}
+
+.sx-badge,
+.sx-corner {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font: 500 11px/1.4 var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.sx-badge {
+  background: var(--ink);
+  color: #FFF;
+}
+
+.sx-corner {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.sx-ph {
+  display: none;
+}
+
+.sx-body {
+  display: grid;
+  gap: 8px;
+  padding: 16px 16px 14px;
+}
+
+.sx-tag {
+  font: 500 11px/1.4 var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent-fg);
+}
+
+.sx-title {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.sx-desc {
+  color: var(--fg-muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.sx-meta {
+  display: flex;
+  gap: 14px;
+  color: var(--fg-muted);
+  font: 500 11px/1.4 var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.sx-meta i {
+  font-style: normal;
+}
+
+.sx-meta i::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border: 1.5px solid currentcolor;
+  border-radius: 50%;
+}
+
+.sx-prog {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--fg-muted);
+  font: 500 11px/1.4 var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.sx-bar {
+  flex: 1;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--panel);
+}
+
+.sx-bar b {
+  display: block;
+  width: 40%;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--ink);
+}
+
+.sx-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--fg-muted);
+  font-size: 13px;
+}
+
+.sx-cta {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.sx-cta-prog {
+  display: none;
+}
+
+/* markers sit outside the card's right edge (the badge's sits below it), so the card itself stays clean */
+.sx-card [data-n] {
+  position: relative;
+  border-radius: 6px;
+  outline: 1.5px dashed transparent;
+  outline-offset: 3px;
+  transition: outline-color .2s var(--ease), opacity .2s var(--ease);
+}
+
+.sx-tag {
+  display: block;
+}
+
+.sx-mk {
+  position: absolute;
+  top: 50%;
+  right: -49px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #FFF;
+  font: 500 11px/1 var(--mono);
+  letter-spacing: 0;
+  text-transform: none;
+  translate: 0 -50%;
+  transition: background-color .2s var(--ease), scale .2s var(--ease);
+}
+
+.sx-corner .sx-mk {
+  right: -45px;
+}
+
+.sx-badge .sx-mk {
+  top: auto;
+  right: auto;
+  bottom: -32px;
+  left: 50%;
+  translate: -50% 0;
+}
+
+.sx-foot .sx-mk {
+  right: -33px;
+}
+
+.sx-anat.has-on .sx-card [data-n] {
+  opacity: .5;
+}
+
+.sx-anat.has-on .sx-card [data-n].is-on {
+  opacity: 1;
+  outline-color: var(--orange);
+}
+
+.sx-card .is-on > .sx-mk {
+  background: var(--orange);
+  scale: 1.12;
+}
+
+.sx-lead-line {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.sx-lead-line path {
+  fill: none;
+  stroke: var(--orange);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.sx-lead-line circle {
+  fill: var(--orange);
+}
+
+@media (width < 900px) {
+  .sx-lead-line {
+    display: none;
+  }
+}
+
+/* modes: optional slots switch off, the progress slot only shows for My courses */
+.sx-anat[data-view="required"] .sx-card .sx-badge,
+.sx-anat[data-view="required"] .sx-card .sx-corner,
+.sx-anat[data-view="required"] .sx-card .sx-desc,
+.sx-anat[data-view="required"] .sx-card .sx-prog,
+.sx-anat[data-view="all"] .sx-card .sx-prog-only {
+  display: none;
+}
+
+.sx-anat[data-view="required"] .sx-slot.is-opt {
+  opacity: .45;
+}
+
+.sx-anat[data-view="progress"] .sx-cta-base {
+  display: none;
+}
+
+.sx-anat[data-view="progress"] .sx-cta-prog {
+  display: inline;
+}
+
+.sx-slots {
+  display: grid;
+  gap: 4px;
+}
+
+.sx-slot {
+  border-bottom: 1px solid var(--line);
+  transition: opacity .2s var(--ease);
+}
+
+.sx-slot-btn {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  color: var(--fg);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sx-n {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface);
+  font-size: 11px;
+  letter-spacing: 0;
+  transition: background-color .2s var(--ease), color .2s var(--ease);
+}
+
+.sx-slot-name {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.sx-opt {
+  color: var(--fg-muted);
+  font-size: 11px;
+}
+
+.sx-slot-btn[aria-pressed="true"] .sx-n {
+  background: var(--orange);
+  color: #FFF;
+}
+
+.sx-note {
+  padding: 0 0 14px 36px;
+}
+
+.js .sx-note {
+  display: none;
+}
+
+.js .sx-slot.is-on .sx-note {
+  display: block;
+}
+
+.sx-slot-btn:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+
+/* rules: four short cards */
+.sx-rules-wrap {
+  margin-top: clamp(48px, 6vw, 80px);
+}
+
+.sx-rules-head {
+  margin-bottom: 20px;
+}
+
+.sx-rules {
+  display: grid;
+  gap: 28px 48px;
+}
+
+@media (width >= 768px) {
+  .sx-rules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.sx-rules li {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.sx-rules .t-h3b {
+  margin: 0;
+  font-size: clamp(20px, 1.8vw, 24px);
+}
+
+.sx-anat .dg-tog {
+  white-space: nowrap;
+}
+
+@media (width < 640px) {
+  .sx-anat .dg-tog {
+    padding: 0 12px;
+    letter-spacing: .03em;
+  }
+}
+
+.sx-rules-wrap + .sys-art {
+  margin-top: clamp(64px, 8vw, 120px);
+}
+
+/* specimen bento: white cards on the panel, a mono label on each */
+.sx-spec {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (width >= 900px) {
+  .sx-spec {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+}
+
+.sx-group {
+  display: grid;
+  gap: 18px;
+  align-content: start;
+  padding: clamp(18px, 2.4vw, 28px);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.sx-group-wide {
+  grid-column: 1 / -1;
+}
+
+.sx-sws {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 124px), 1fr));
+  gap: 18px 16px;
+}
+
+.sx-sw {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.sx-chip {
+  height: 56px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.sx-sw-name {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.sx-sw-role {
+  color: var(--fg-muted);
+  font-size: 11px;
+  text-transform: none;
+  letter-spacing: .02em;
+}
+
+.sx-accs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+}
+
+.sx-acc {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 16px;
+}
+
+.sx-dot {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.sx-brow {
+  display: grid;
+  gap: 12px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+
+.sx-brow:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+@media (width >= 768px) {
+  .sx-brow {
+    grid-template-columns: 110px minmax(0, 1fr);
+    align-items: center;
+  }
+}
+
+.sx-bcells {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 20px;
+}
+
+.sx-bcell {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+
+.sx-bcell .mono {
+  color: var(--fg-muted);
+  font-size: 10px;
+}
+
+.sx-btn {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font: 500 15px/1 var(--sans);
+  white-space: nowrap;
+  transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
+  --sx-brand: #C81F43;
+}
+
+.sx-pri {
+  padding-right: 6px;
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.sx-pri .sx-ico {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--sx-brand);
+  color: #FFF;
+}
+
+.sx-pri.is-hover,
+.sx-pri:hover {
+  padding-right: 20px;
+  border-color: var(--sx-brand);
+  background: var(--sx-brand);
+  color: #FFF;
+}
+
+.sx-sec {
+  border-color: #CFCFCF;
+  color: var(--ink);
+}
+
+.sx-sec.is-hover,
+.sx-sec:hover {
+  border-color: var(--sx-brand);
+  color: var(--sx-brand);
+}
+
+.sx-gho {
+  padding: 0 4px;
+  color: var(--sx-brand);
+}
+
+
 /* Coded diagrams, round 15 (site.js initDiagrams): small interactive versions of four diagram images.
    Panel, radii and type follow the figures; orange only where the image or the decision needs it.
    Without JS: every block is a complete static diagram (both views, every description). */

@@ -1251,7 +1251,81 @@
       }
       select(0);
     };
-    const wire = { 'core-hours': coreHours, 'engagement-loop': loop, 'information-architecture': toggle, 'nav-four-to-three': toggle };
+    /* Design system anatomy (round 18): pick a slot in the list, or hover it, to find it on the schematic.
+       One dashed orange leader joins the picked marker to its list item on wide screens; the setup toggle
+       switches optional slots off or shows the progress modifier. */
+    const anatomy = (block) => {
+      const grid = block.querySelector('.sx-anat-grid');
+      const slots = $$('.sx-slot', block);
+      const parts = $$('.sx-card [data-n]', block);
+      const NS = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(NS, 'svg');
+      svg.setAttribute('class', 'sx-lead-line');
+      svg.setAttribute('aria-hidden', 'true');
+      grid.appendChild(svg);
+      let cur = '';
+      const draw = () => {
+        svg.replaceChildren();
+        if (!cur || getComputedStyle(svg).display === 'none') return;
+        const part = parts.find((p) => p.dataset.n === cur);
+        const slot = slots.find((s) => s.dataset.slot === cur);
+        const mk = part && part.querySelector('.sx-mk');
+        const n = slot && slot.querySelector('.sx-n');
+        if (!mk || !n || !mk.offsetParent) return;
+        const g = grid.getBoundingClientRect();
+        const a = mk.getBoundingClientRect();
+        const b = n.getBoundingClientRect();
+        const x1 = a.right - g.left + 4;
+        const y1 = a.top + a.height / 2 - g.top;
+        const x2 = b.left - g.left - 8;
+        const y2 = b.top + b.height / 2 - g.top;
+        const mid = x1 + Math.max(16, (x2 - x1) * 0.45);
+        svg.setAttribute('viewBox', `0 0 ${g.width} ${g.height}`);
+        const path = document.createElementNS(NS, 'path');
+        path.setAttribute('d', `M${x1} ${y1}H${mid}V${y2}H${x2}`);
+        const dot = document.createElementNS(NS, 'circle');
+        dot.setAttribute('cx', x2);
+        dot.setAttribute('cy', y2);
+        dot.setAttribute('r', 3);
+        svg.append(path, dot);
+      };
+      const pick = (key) => {
+        cur = key;
+        block.classList.toggle('has-on', !!key);
+        slots.forEach((s) => {
+          const on = s.dataset.slot === key;
+          s.classList.toggle('is-on', on);
+          s.querySelector('.sx-slot-btn').setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        parts.forEach((p) => p.classList.toggle('is-on', p.dataset.n === key));
+        requestAnimationFrame(draw);
+      };
+      slots.forEach((s) => {
+        const btn = s.querySelector('.sx-slot-btn');
+        btn.addEventListener('click', () => {
+          pick(s.dataset.slot);
+          firstUse(block);
+        });
+        btn.addEventListener('mouseenter', () => pick(s.dataset.slot));
+        btn.addEventListener('focus', () => pick(s.dataset.slot));
+      });
+      const modes = $$('.dg-tog', block);
+      modes.forEach((btn) => btn.addEventListener('click', () => {
+        block.dataset.view = btn.dataset.show;
+        modes.forEach((m) => m.setAttribute('aria-pressed', m === btn ? 'true' : 'false'));
+        const hidden = (s) => getComputedStyle(parts.find((p) => p.dataset.n === s.dataset.slot) || block).display === 'none';
+        const now = slots.find((s) => s.dataset.slot === cur);
+        if (now && hidden(now)) {
+          const next = slots.find((s) => !hidden(s));
+          if (next) pick(next.dataset.slot);
+        }
+        requestAnimationFrame(draw);
+        firstUse(block);
+      }));
+      window.addEventListener('resize', () => requestAnimationFrame(draw), { passive: true });
+      pick(slots.length ? slots[0].dataset.slot : '');
+    };
+    const wire = { 'core-hours': coreHours, 'engagement-loop': loop, 'information-architecture': toggle, 'nav-four-to-three': toggle, anatomy };
     const start = (block) => {
       if (block.dataset.ready) return;
       block.dataset.ready = '1';
