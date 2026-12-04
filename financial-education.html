@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f6acb29f">
+    <link rel="stylesheet" href="assets/css/site.css?v=101cdf33">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -555,105 +555,134 @@
                 <div class="sx-panel" role="tabpanel" id="sxp-foundations" aria-labelledby="sxt-foundations" data-tab="foundations">
                   <h3 class="sx-panel-title mono is-muted">Foundations</h3>
                   <div class="case-art sys-art">
-                    <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
+                    <h3 class="t-h3 rv">Tokens, as defined in&nbsp;Figma</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
-                      <div class="dg sx-spec sx-spec-fin">
-                        <div class="sx-group">
-                          <p class="mono">Colour tokens, from token to&nbsp;use</p>
-                          <div class="sx-thead mono is-muted" aria-hidden="true">
-                            <span>Token</span>
-                            <span>Used&nbsp;in</span>
+                      <div class="dg sx-plain fv-wrap">
+                        <div class="fv" data-diagram="figvars">
+                          <div class="fv-bar">
+                            <span class="fv-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="fv-title">Local&nbsp;variables</span>
+                            <span class="fv-cur" aria-hidden="true">Colour<svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
                           </div>
-                          <ul class="sx-trows">
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#C81F43"></span>
-                              <span class="sx-tname"><code>color/brand/primary</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Primary&nbsp;button</li>
-                                <li>Link</li>
-                                <li>Eyebrow</li>
+                          <div class="fv-body">
+                            <nav class="fv-side" aria-label="Collections">
+                              <p>Collections</p>
+                              <ul>
+                                <li>
+                                  <button type="button" class="fv-col" data-col="0" aria-pressed="true">Colour<span>6</span></button>
+                                </li>
+                                <li>
+                                  <button type="button" class="fv-col" data-col="1" aria-pressed="false">Badges<span>6</span></button>
+                                </li>
                               </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#00497B"></span>
-                              <span class="sx-tname"><code>color/brand/secondary</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Heading</li>
-                                <li>Card&nbsp;title</li>
-                                <li>Active&nbsp;tab</li>
-                                <li>Active&nbsp;page</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#1C1D20"></span>
-                              <span class="sx-tname"><code>color/neutral/black</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Body&nbsp;text</li>
-                                <li>Footer&nbsp;surface</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#FFFFFF"></span>
-                              <span class="sx-tname"><code>color/neutral/white</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Page&nbsp;surface</li>
-                                <li>Tag</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#F9D1DF"></span>
-                              <span class="sx-tname"><code>color/accent/primary</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Progress&nbsp;track</li>
-                                <li>Soft&nbsp;card</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#00CEF0"></span>
-                              <span class="sx-tname"><code>color/accent/secondary</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Logo</li>
-                                <li>Footer</li>
-                              </ul>
-                            </li>
-                          </ul>
+                            </nav>
+                            <div class="fv-main">
+                              <div class="fv-table" data-col="0" style="--fv-modes:1">
+                                <div class="fv-thead">
+                                  <span>Name</span>
+                                  <span>Value</span>
+                                  <span>Used&nbsp;in</span>
+                                </div>
+                                <ul>
+                                  <li class="fv-group" role="presentation">color/brand</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">primary</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#C81F43"></i></span>
+                                    <span class="fv-use">Primary button, link,&nbsp;eyebrow</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">secondary</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#00497B"></i></span>
+                                    <span class="fv-use">Heading, card title, active tab, active&nbsp;page</span>
+                                  </li>
+                                  <li class="fv-group" role="presentation">color/neutral</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">black</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#1C1D20"></i></span>
+                                    <span class="fv-use">Body text, footer&nbsp;surface</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">white</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#FFFFFF"></i></span>
+                                    <span class="fv-use">Page surface,&nbsp;tag</span>
+                                  </li>
+                                  <li class="fv-group" role="presentation">color/accent</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">primary</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#F9D1DF"></i></span>
+                                    <span class="fv-use">Progress track, soft&nbsp;card</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">secondary</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#00CEF0"></i></span>
+                                    <span class="fv-use">Logo,&nbsp;footer</span>
+                                  </li>
+                                </ul>
+                              </div>
+                              <div class="fv-table" data-col="1" style="--fv-modes:1" hidden>
+                                <div class="fv-thead">
+                                  <span>Name</span>
+                                  <span>Value</span>
+                                  <span>Used&nbsp;in</span>
+                                </div>
+                                <ul>
+                                  <li class="fv-group" role="presentation">color/badge</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">explore</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#F2C94C"></i></span>
+                                    <span class="fv-use">Badge,&nbsp;Explore</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">mastery</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#00497B"></i><b class="fv-alias">brand/secondary</b></span>
+                                    <span class="fv-use">Badge,&nbsp;Mastery</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">discipline</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#27AE60"></i></span>
+                                    <span class="fv-use">Badge,&nbsp;Discipline</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">apply</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#F2994A"></i></span>
+                                    <span class="fv-use">Badge,&nbsp;Apply</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">community</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#BB6BD9"></i></span>
+                                    <span class="fv-use">Badge,&nbsp;Community</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">seasonal</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#6D28D9"></i></span>
+                                    <span class="fv-use">Badge,&nbsp;Seasonal</span>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
                         </div>
+                      </div>
+                      <figcaption><span class="cap-text">Variables by collection and group, each with the place it is&nbsp;used.</span></figcaption>
+                    </figure>
+                  </div>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Buttons and the tokens they&nbsp;use</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
+                      <div class="dg sx-spec sx-plain">
                         <div class="sx-group">
-                          <p class="mono">Badge tokens, one per&nbsp;category</p>
-                          <ul class="sx-accs">
-                            <li class="sx-acc">
-                              <span class="sx-dot" style="background:#F2C94C"></span>
-                              <span><code>color/badge/explore</code></span>
-                            </li>
-                            <li class="sx-acc">
-                              <span class="sx-dot" style="background:#00497B"></span>
-                              <span><code>color/badge/mastery</code><span class="sx-alias mono">alias of color/brand/secondary</span></span>
-                            </li>
-                            <li class="sx-acc">
-                              <span class="sx-dot" style="background:#27AE60"></span>
-                              <span><code>color/badge/discipline</code></span>
-                            </li>
-                            <li class="sx-acc">
-                              <span class="sx-dot" style="background:#F2994A"></span>
-                              <span><code>color/badge/apply</code></span>
-                            </li>
-                            <li class="sx-acc">
-                              <span class="sx-dot" style="background:#BB6BD9"></span>
-                              <span><code>color/badge/community</code></span>
-                            </li>
-                            <li class="sx-acc">
-                              <span class="sx-dot" style="background:#6D28D9"></span>
-                              <span><code>color/badge/seasonal</code></span>
-                            </li>
-                          </ul>
-                        </div>
-                        <div class="sx-group sx-group-wide">
                           <p class="mono">Buttons, three levels, and the tokens they&nbsp;use</p>
                           <div class="sx-brow">
                             <div>
@@ -713,7 +742,7 @@
                           </div>
                         </div>
                       </div>
-                      <figcaption><span class="cap-text">Each colour has a name and a job. Buttons use the same&nbsp;tokens.</span></figcaption>
+                      <figcaption><span class="cap-text">Three levels, at rest and on hover, on the same colour&nbsp;tokens.</span></figcaption>
                     </figure>
                   </div>
                   <div class="case-art sys-art">
@@ -751,46 +780,40 @@
                     <h3 class="t-h3 rv">Input, four variants and four&nbsp;states</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="financial-education">
                       <div class="dg sx-exp sx-exp-fin-input" data-diagram="explorer" data-variant="icon" data-state="normal">
-                        <div class="sx-tgs">
-                          <div class="sx-tg">
-                            <span class="mono is-muted">Variant</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="Variant" data-key="variant">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="icon">With icon</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="simple">Simple</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="dropdown">Dropdown</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="both">Icon and dropdown</button>
-                            </div>
-                          </div>
-                          <div class="sx-tg">
-                            <span class="mono is-muted">State</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="State" data-key="state">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="normal">Normal</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="focus">Focus</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="error">Error</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="warning">Warning</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="sx-anat-grid">
-                          <div class="sx-stage">
+                        <div class="fg-grid">
+                          <div class="sx-stage fg-canvas">
+                            <span class="fg-frame mono" aria-hidden="true">Input</span>
                             <span class="fi" aria-hidden="true"><svg class="fi-ico" viewBox="0 0 16 16" width="16" height="16"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.4"/></svg><span class="fi-val" data-by="state" data-values='{&quot;normal&quot;: &quot;name@email.com&quot;, &quot;focus&quot;: &quot;name@email.com&quot;, &quot;error&quot;: &quot;name&quot;, &quot;warning&quot;: &quot;password123&quot;}'>name@email.com</span><svg class="fi-chev" viewBox="0 0 16 16" width="16" height="16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
                           </div>
-                          <div class="sx-props">
-                            <p class="mono sx-count js-only" data-total="16">Variant <span>1</span> of&nbsp;16</p>
-                            <ul>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Used&nbsp;for</span>
-                                <code>Search, forms and sign-in</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">State</span>
-                                <code data-by="state" data-values="{&quot;normal&quot;: &quot;At rest&quot;, &quot;focus&quot;: &quot;While typing&quot;, &quot;error&quot;: &quot;Derived from existing tokens&quot;, &quot;warning&quot;: &quot;Derived from existing tokens&quot;}">At rest</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Shape</span>
-                                <code>Pill, the same as buttons</code>
-                              </li>
-                            </ul>
+                          <div class="fp" role="group" aria-label="Input properties">
+                            <div class="fp-head">
+                              <svg class="fp-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l2.6 2.6L8 6.7 5.4 4.1zM11.9 5.4l2.6 2.6-2.6 2.6L9.3 8zM8 9.3l2.6 2.6L8 14.5l-2.6-2.6zM4.1 5.4L6.7 8l-2.6 2.6L1.5 8z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+                              <span class="fp-name">Input</span>
+                              <span class="fp-tag">Instance</span>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Properties</p>
+                              <label class="fp-row"><span class="fp-k">Variant</span><span class="fp-sel"><select data-key="variant" aria-label="Variant"><option value="icon">With icon</option><option value="simple">Simple</option><option value="dropdown">Dropdown</option><option value="both">Icon and dropdown</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                              <label class="fp-row"><span class="fp-k">State</span><span class="fp-sel"><select data-key="state" aria-label="State"><option value="normal">Normal</option><option value="focus">Focus</option><option value="error">Error</option><option value="warning">Warning</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Applied</p>
+                              <ul>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Used&nbsp;for</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>Search, forms <span class="nw">and sign-in</span></code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">State</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="state" data-values="{&quot;normal&quot;: &quot;At rest&quot;, &quot;focus&quot;: &quot;While typing&quot;, &quot;error&quot;: &quot;Derived from existing tokens&quot;, &quot;warning&quot;: &quot;Derived from existing tokens&quot;}">At&nbsp;rest</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Shape</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>Pill, the same as&nbsp;buttons</code></span>
+                                </li>
+                              </ul>
+                            </div>
+                            <p class="fp-count sx-count js-only" data-total="16">Variant <span>1</span> of&nbsp;16</p>
                           </div>
                         </div>
                       </div>
@@ -1163,6 +1186,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=8c643088" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

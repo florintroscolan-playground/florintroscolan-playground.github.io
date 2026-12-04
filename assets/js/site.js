@@ -1229,6 +1229,33 @@
       });
       show(0);
     });
+    /* Local variables window: the collection list switches the table, as in Figma. */
+    $$('.fv').forEach((win) => {
+      const cols = $$('.fv-col', win);
+      const tables = $$('.fv-table', win);
+      const cur = win.querySelector('.fv-cur');
+      cols.forEach((btn) => btn.addEventListener('click', () => {
+        cols.forEach((c) => c.setAttribute('aria-pressed', c === btn ? 'true' : 'false'));
+        tables.forEach((t) => { t.hidden = t.dataset.col !== btn.dataset.col; });
+        if (cur && cur.firstChild) cur.firstChild.textContent = btn.firstChild.textContent;
+        track('Diagram interact', { case: (win.closest('[data-case]') || {}).dataset?.case, diagram: 'variables' });
+      }));
+    });
+    /* Variant grids: every cell keeps its component on one line; when one is wider than its cell, the whole
+       grid scales down together so all variants stay the same size. */
+    const fit = () => $$('.ho-matrix').forEach((m) => {
+      const frames = $$('.ho-cstage > .ho-frame', m);
+      frames.forEach((f) => { f.style.zoom = ''; });
+      let z = 1;
+      frames.forEach((f) => {
+        const box = f.parentElement.clientWidth - 16;
+        const w = Math.max(...Array.from(f.children).map((c) => c.scrollWidth));
+        if (w > box && box > 0) z = Math.min(z, box / w);
+      });
+      if (z < 1) frames.forEach((f) => { f.style.zoom = z.toFixed(3); });
+    });
+    fit();
+    window.addEventListener('resize', () => requestAnimationFrame(fit), { passive: true });
   }
 
   function initDiagrams() {
@@ -1368,7 +1395,7 @@
     /* Component explorer (round 18): each toggle group sets one property on the block; the property list
        reads the current value from its own map, and the counter shows which of the variants is on screen. */
     const explorer = (block) => {
-      const groups = $$('.dg-toggle[data-key]', block);
+      const sels = $$('select[data-key]', block);
       const props = $$('[data-by]', block);
       const count = block.querySelector('.sx-count span');
       const update = () => {
@@ -1384,22 +1411,17 @@
         });
         if (count) {
           let idx = 0;
-          groups.forEach((g) => {
-            const opts = $$('.dg-tog', g);
-            const i = opts.findIndex((o) => o.getAttribute('aria-pressed') === 'true');
-            idx = idx * opts.length + Math.max(0, i);
-          });
+          sels.forEach((s) => { idx = idx * s.options.length + Math.max(0, s.selectedIndex); });
           count.textContent = String(idx + 1);
         }
       };
-      groups.forEach((g) => {
-        const opts = $$('.dg-tog', g);
-        opts.forEach((btn) => btn.addEventListener('click', () => {
-          block.dataset[g.dataset.key] = btn.dataset.v;
-          opts.forEach((o) => o.setAttribute('aria-pressed', o === btn ? 'true' : 'false'));
+      sels.forEach((s) => {
+        s.value = block.dataset[s.dataset.key];
+        s.addEventListener('change', () => {
+          block.dataset[s.dataset.key] = s.value;
           update();
           firstUse(block);
-        }));
+        });
       });
       update();
     };

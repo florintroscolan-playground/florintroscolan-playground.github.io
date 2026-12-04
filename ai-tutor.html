@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f6acb29f">
+    <link rel="stylesheet" href="assets/css/site.css?v=101cdf33">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -461,17 +461,9 @@
                     <h3 class="t-h3 rv">The same parts on both&nbsp;grounds</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
                       <div class="dg sx-exp sx-exp-ai-ground" data-diagram="explorer" data-ground="cream">
-                        <div class="sx-tgs">
-                          <div class="sx-tg">
-                            <span class="mono is-muted">Ground</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="Ground" data-key="ground">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="cream">Cream</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="navy">Navy</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="sx-anat-grid">
-                          <div class="sx-stage">
+                        <div class="fg-grid">
+                          <div class="sx-stage fg-canvas">
+                            <span class="fg-frame mono" aria-hidden="true">Practice&nbsp;card</span>
                             <div class="ag" aria-hidden="true">
                               <span class="ag-mark"></span>
                               <span class="ag-h">Today’s&nbsp;practice</span>
@@ -480,22 +472,34 @@
                               <span class="ag-btn">Start</span>
                             </div>
                           </div>
-                          <div class="sx-props">
-                            <p class="mono sx-count js-only" data-total="2">Variant <span>1</span> of&nbsp;2</p>
-                            <ul>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Ground</span>
-                                <code data-by="ground" data-values="{&quot;cream&quot;: &quot;color/cream&quot;, &quot;navy&quot;: &quot;color/navy-ink&quot;}">color/cream</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Mark</span>
-                                <code data-by="ground" data-values="{&quot;cream&quot;: &quot;color/indigo&quot;, &quot;navy&quot;: &quot;color/mint&quot;}">color/indigo</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Progress</span>
-                                <code>color/lavender</code>
-                              </li>
-                            </ul>
+                          <div class="fp" role="group" aria-label="Practice card properties">
+                            <div class="fp-head">
+                              <svg class="fp-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l2.6 2.6L8 6.7 5.4 4.1zM11.9 5.4l2.6 2.6-2.6 2.6L9.3 8zM8 9.3l2.6 2.6L8 14.5l-2.6-2.6zM4.1 5.4L6.7 8l-2.6 2.6L1.5 8z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+                              <span class="fp-name">Practice&nbsp;card</span>
+                              <span class="fp-tag">Instance</span>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Properties</p>
+                              <label class="fp-row"><span class="fp-k">Ground</span><span class="fp-sel"><select data-key="ground" aria-label="Ground"><option value="cream">Cream</option><option value="navy">Navy</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Applied</p>
+                              <ul>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Ground</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="ground" data-values="{&quot;cream&quot;: &quot;color/cream&quot;, &quot;navy&quot;: &quot;color/navy-ink&quot;}">color/cream</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Mark</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="ground" data-values="{&quot;cream&quot;: &quot;color/indigo&quot;, &quot;navy&quot;: &quot;color/mint&quot;}">color/indigo</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Progress</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>color/lavender</code></span>
+                                </li>
+                              </ul>
+                            </div>
+                            <p class="fp-count sx-count js-only" data-total="2">Variant <span>1</span> of&nbsp;2</p>
                           </div>
                         </div>
                       </div>
@@ -519,64 +523,70 @@
                 <div class="sx-panel" role="tabpanel" id="sxp-foundations" aria-labelledby="sxt-foundations" data-tab="foundations">
                   <h3 class="sx-panel-title mono is-muted">Foundations</h3>
                   <div class="case-art sys-art">
-                    <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
+                    <h3 class="t-h3 rv">Tokens, as defined in&nbsp;Figma</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
-                      <div class="dg sx-spec sx-spec-ai">
-                        <div class="sx-group sx-group-wide">
-                          <p class="mono">Five colours, each with one&nbsp;job</p>
-                          <div class="sx-thead mono is-muted" aria-hidden="true">
-                            <span>Token</span>
-                            <span>Used&nbsp;in</span>
+                      <div class="dg sx-plain fv-wrap">
+                        <div class="fv" data-diagram="figvars">
+                          <div class="fv-bar">
+                            <span class="fv-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="fv-title">Local&nbsp;variables</span>
+                            <span class="fv-cur" aria-hidden="true">Colour<svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
                           </div>
-                          <ul class="sx-trows">
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#0E1B2E"></span>
-                              <span class="sx-tname"><code>color/navy-ink</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Text</li>
-                                <li>Dark&nbsp;grounds</li>
+                          <div class="fv-body">
+                            <nav class="fv-side" aria-label="Collections">
+                              <p>Collections</p>
+                              <ul>
+                                <li>
+                                  <button type="button" class="fv-col" data-col="0" aria-pressed="true">Colour<span>5</span></button>
+                                </li>
                               </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#3B3BC9"></span>
-                              <span class="sx-tname"><code>color/indigo</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Primary</li>
-                                <li>Actions</li>
-                                <li>Links</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#B8B5FF"></span>
-                              <span class="sx-tname"><code>color/lavender</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Soft&nbsp;fills</li>
-                                <li>Progress</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#2CE0C4"></span>
-                              <span class="sx-tname"><code>color/mint</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>The mark on dark&nbsp;grounds</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#FAF9F6"></span>
-                              <span class="sx-tname"><code>color/cream</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Light&nbsp;canvas</li>
-                              </ul>
-                            </li>
-                          </ul>
+                            </nav>
+                            <div class="fv-main">
+                              <div class="fv-table" data-col="0" style="--fv-modes:1">
+                                <div class="fv-thead">
+                                  <span>Name</span>
+                                  <span>Value</span>
+                                  <span>Used&nbsp;in</span>
+                                </div>
+                                <ul>
+                                  <li class="fv-group" role="presentation">color</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">navy-ink</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#0E1B2E"></i></span>
+                                    <span class="fv-use">Text, dark&nbsp;grounds</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">indigo</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#3B3BC9"></i></span>
+                                    <span class="fv-use">Primary, actions,&nbsp;links</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">lavender</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#B8B5FF"></i></span>
+                                    <span class="fv-use">Soft fills,&nbsp;progress</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">mint</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#2CE0C4"></i></span>
+                                    <span class="fv-use">The mark on dark&nbsp;grounds</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">cream</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#FAF9F6"></i></span>
+                                    <span class="fv-use">Light&nbsp;canvas</span>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
                         </div>
                       </div>
-                      <figcaption><span class="cap-text">Names follow the palette, each token with the one job it&nbsp;has.</span></figcaption>
+                      <figcaption><span class="cap-text">Five colours, each with the one job it&nbsp;has.</span></figcaption>
                     </figure>
                   </div>
                 </div>
@@ -586,18 +596,9 @@
                     <h3 class="t-h3 rv">Every AI wait has a&nbsp;state</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="ai-tutor">
                       <div class="dg sx-exp sx-exp-ai-wait" data-diagram="explorer" data-step="upload">
-                        <div class="sx-tgs">
-                          <div class="sx-tg">
-                            <span class="mono is-muted">Step</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="Step" data-key="step">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="upload">Upload</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="analyse">Analyse</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="result">Result</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="sx-anat-grid">
-                          <div class="sx-stage">
+                        <div class="fg-grid">
+                          <div class="sx-stage fg-canvas">
+                            <span class="fg-frame mono" aria-hidden="true">AI&nbsp;wait</span>
                             <div class="aw" aria-hidden="true">
                               <ol>
                                 <li data-s="upload">
@@ -616,18 +617,30 @@
                               <span class="aw-bar"><b></b></span>
                             </div>
                           </div>
-                          <div class="sx-props">
-                            <p class="mono sx-count js-only" data-total="3">Variant <span>1</span> of&nbsp;3</p>
-                            <ul>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Step</span>
-                                <code data-by="step" data-values="{&quot;upload&quot;: &quot;Upload the homework&quot;, &quot;analyse&quot;: &quot;Analyse, with visible steps&quot;, &quot;result&quot;: &quot;The result&quot;}">Upload the homework</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Why</span>
-                                <code>Missing loading states were rated P0</code>
-                              </li>
-                            </ul>
+                          <div class="fp" role="group" aria-label="AI wait properties">
+                            <div class="fp-head">
+                              <svg class="fp-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l2.6 2.6L8 6.7 5.4 4.1zM11.9 5.4l2.6 2.6-2.6 2.6L9.3 8zM8 9.3l2.6 2.6L8 14.5l-2.6-2.6zM4.1 5.4L6.7 8l-2.6 2.6L1.5 8z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+                              <span class="fp-name">AI&nbsp;wait</span>
+                              <span class="fp-tag">Instance</span>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Properties</p>
+                              <label class="fp-row"><span class="fp-k">Step</span><span class="fp-sel"><select data-key="step" aria-label="Step"><option value="upload">Upload</option><option value="analyse">Analyse</option><option value="result">Result</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Applied</p>
+                              <ul>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Step</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="step" data-values="{&quot;upload&quot;: &quot;Upload the homework&quot;, &quot;analyse&quot;: &quot;Analyse, with visible steps&quot;, &quot;result&quot;: &quot;The result&quot;}">Upload the&nbsp;homework</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Why</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>Missing loading states were rated&nbsp;P0</code></span>
+                                </li>
+                              </ul>
+                            </div>
+                            <p class="fp-count sx-count js-only" data-total="3">Variant <span>1</span> of&nbsp;3</p>
                           </div>
                         </div>
                       </div>
@@ -917,6 +930,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=8c643088" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

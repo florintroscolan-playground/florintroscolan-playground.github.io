@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f6acb29f">
+    <link rel="stylesheet" href="assets/css/site.css?v=101cdf33">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -420,21 +420,9 @@
                     <h3 class="t-h3 rv">One section, six&nbsp;stories</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="campaign-landing-page">
                       <div class="dg sx-exp sx-exp-camp-scene" data-diagram="explorer" data-scenario="leave">
-                        <div class="sx-tgs">
-                          <div class="sx-tg">
-                            <span class="mono is-muted">Scenario</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="Scenario" data-key="scenario">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="leave">Leaving</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="evening">Evening</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="night">Night</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="away">Away</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="morning">Morning</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="everyday">Everyday</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="sx-anat-grid">
-                          <div class="sx-stage">
+                        <div class="fg-grid">
+                          <div class="sx-stage fg-canvas">
+                            <span class="fg-frame mono" aria-hidden="true">Scenario&nbsp;section</span>
                             <div class="cs" aria-hidden="true">
                               <div class="cs-tabs">
                                 <span class="cs-tab" data-s="leave">Leaving</span>
@@ -452,18 +440,30 @@
                               </div>
                             </div>
                           </div>
-                          <div class="sx-props">
-                            <p class="mono sx-count js-only" data-total="6">Variant <span>1</span> of&nbsp;6</p>
-                            <ul>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Structure</span>
-                                <code>Tabs, scene, headline, hotspot, products</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Hotspot</span>
-                                <code>Opens the product and where to buy it</code>
-                              </li>
-                            </ul>
+                          <div class="fp" role="group" aria-label="Scenario section properties">
+                            <div class="fp-head">
+                              <svg class="fp-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l2.6 2.6L8 6.7 5.4 4.1zM11.9 5.4l2.6 2.6-2.6 2.6L9.3 8zM8 9.3l2.6 2.6L8 14.5l-2.6-2.6zM4.1 5.4L6.7 8l-2.6 2.6L1.5 8z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+                              <span class="fp-name">Scenario&nbsp;section</span>
+                              <span class="fp-tag">Instance</span>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Properties</p>
+                              <label class="fp-row"><span class="fp-k">Scenario</span><span class="fp-sel"><select data-key="scenario" aria-label="Scenario"><option value="leave">Leaving</option><option value="evening">Evening</option><option value="night">Night</option><option value="away">Away</option><option value="morning">Morning</option><option value="everyday">Everyday</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Applied</p>
+                              <ul>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Structure</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>Tabs, scene, headline, hotspot,&nbsp;products</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Hotspot</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>Opens the product and where to buy&nbsp;it</code></span>
+                                </li>
+                              </ul>
+                            </div>
+                            <p class="fp-count sx-count js-only" data-total="6">Variant <span>1</span> of&nbsp;6</p>
                           </div>
                         </div>
                       </div>
@@ -852,6 +852,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=8c643088" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

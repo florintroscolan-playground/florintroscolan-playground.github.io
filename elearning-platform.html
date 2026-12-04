@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f6acb29f">
+    <link rel="stylesheet" href="assets/css/site.css?v=101cdf33">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -397,24 +397,9 @@
                     <h3 class="t-h3 rv">One card, four&nbsp;variants</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="elearning-platform">
                       <div class="dg sx-exp sx-exp-el-card" data-diagram="explorer" data-size="small" data-state="resting">
-                        <div class="sx-tgs">
-                          <div class="sx-tg">
-                            <span class="mono is-muted">Size</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="Size" data-key="size">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="small">Small</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="big">Big</button>
-                            </div>
-                          </div>
-                          <div class="sx-tg">
-                            <span class="mono is-muted">State</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="State" data-key="state">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="resting">Resting</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="hover">Hover</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="sx-anat-grid">
-                          <div class="sx-stage">
+                        <div class="fg-grid">
+                          <div class="sx-stage fg-canvas">
+                            <span class="fg-frame mono" aria-hidden="true">Course&nbsp;card</span>
                             <div class="ec" aria-hidden="true">
                               <div class="ec-media">
                                 <span class="ec-tag">Category</span>
@@ -427,22 +412,35 @@
                               </div>
                             </div>
                           </div>
-                          <div class="sx-props">
-                            <p class="mono sx-count js-only" data-total="4">Variant <span>1</span> of&nbsp;4</p>
-                            <ul>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Layout</span>
-                                <code data-by="size" data-values="{&quot;small&quot;: &quot;Image on top&quot;, &quot;big&quot;: &quot;Image on the left&quot;}">Image on top</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Media</span>
-                                <code data-by="state" data-values="{&quot;resting&quot;: &quot;Still image&quot;, &quot;hover&quot;: &quot;Dimmed, with a play button&quot;}">Still image</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Always&nbsp;there</span>
-                                <code>Category, author, title, duration, save</code>
-                              </li>
-                            </ul>
+                          <div class="fp" role="group" aria-label="Course card properties">
+                            <div class="fp-head">
+                              <svg class="fp-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l2.6 2.6L8 6.7 5.4 4.1zM11.9 5.4l2.6 2.6-2.6 2.6L9.3 8zM8 9.3l2.6 2.6L8 14.5l-2.6-2.6zM4.1 5.4L6.7 8l-2.6 2.6L1.5 8z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+                              <span class="fp-name">Course&nbsp;card</span>
+                              <span class="fp-tag">Instance</span>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Properties</p>
+                              <label class="fp-row"><span class="fp-k">Size</span><span class="fp-sel"><select data-key="size" aria-label="Size"><option value="small">Small</option><option value="big">Big</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                              <label class="fp-row"><span class="fp-k">State</span><span class="fp-sel"><select data-key="state" aria-label="State"><option value="resting">Resting</option><option value="hover">Hover</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Applied</p>
+                              <ul>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Layout</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="size" data-values="{&quot;small&quot;: &quot;Image on top&quot;, &quot;big&quot;: &quot;Image on the left&quot;}">Image on&nbsp;top</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Media</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="state" data-values="{&quot;resting&quot;: &quot;Still image&quot;, &quot;hover&quot;: &quot;Dimmed, with a play button&quot;}">Still&nbsp;image</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Always&nbsp;there</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>Category, author, title, duration,&nbsp;save</code></span>
+                                </li>
+                              </ul>
+                            </div>
+                            <p class="fp-count sx-count js-only" data-total="4">Variant <span>1</span> of&nbsp;4</p>
                           </div>
                         </div>
                       </div>
@@ -766,6 +764,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=8c643088" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>

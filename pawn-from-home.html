@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=f6acb29f">
+    <link rel="stylesheet" href="assets/css/site.css?v=101cdf33">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -399,55 +399,45 @@
                     <h3 class="t-h3 rv">One button, eighteen&nbsp;variants</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="pawn-from-home">
                       <div class="dg sx-exp sx-exp-pawn-button" data-diagram="explorer" data-style="primary" data-size="md" data-state="default">
-                        <div class="sx-tgs">
-                          <div class="sx-tg">
-                            <span class="mono is-muted">Style</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="Style" data-key="style">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="primary">Primary</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="outline">Outline</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="ghost">Ghost</button>
-                            </div>
-                          </div>
-                          <div class="sx-tg">
-                            <span class="mono is-muted">Size</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="Size" data-key="size">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="md">Md</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="sm">Sm</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="lg">Lg</button>
-                            </div>
-                          </div>
-                          <div class="sx-tg">
-                            <span class="mono is-muted">State</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="State" data-key="state">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="default">Default</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="disabled">Disabled</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="sx-anat-grid">
-                          <div class="sx-stage">
+                        <div class="fg-grid">
+                          <div class="sx-stage fg-canvas">
+                            <span class="fg-frame mono" aria-hidden="true">Button</span>
                             <span class="px-btn" aria-hidden="true"><span class="px-lab">Get an&nbsp;offer</span><svg class="px-arr" viewBox="0 0 16 16" width="16" height="16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
                           </div>
-                          <div class="sx-props">
-                            <p class="mono sx-count js-only" data-total="18">Variant <span>1</span> of&nbsp;18</p>
-                            <ul>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Fill</span>
-                                <code data-by="style" data-values="{&quot;primary&quot;: &quot;gradient/primary&quot;, &quot;outline&quot;: &quot;surface/page, 1 px border&quot;, &quot;ghost&quot;: &quot;none, a text link&quot;}">gradient/primary</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Label&nbsp;size</span>
-                                <code data-by="size" data-values="{&quot;sm&quot;: &quot;13&quot;, &quot;md&quot;: &quot;15&quot;, &quot;lg&quot;: &quot;20&quot;}">15</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">State</span>
-                                <code data-by="state" data-values="{&quot;default&quot;: &quot;Interactive&quot;, &quot;disabled&quot;: &quot;Faded, not clickable&quot;}">Interactive</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Text&nbsp;property</span>
-                                <code>Label</code>
-                              </li>
-                            </ul>
+                          <div class="fp" role="group" aria-label="Button properties">
+                            <div class="fp-head">
+                              <svg class="fp-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l2.6 2.6L8 6.7 5.4 4.1zM11.9 5.4l2.6 2.6-2.6 2.6L9.3 8zM8 9.3l2.6 2.6L8 14.5l-2.6-2.6zM4.1 5.4L6.7 8l-2.6 2.6L1.5 8z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+                              <span class="fp-name">Button</span>
+                              <span class="fp-tag">Instance</span>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Properties</p>
+                              <label class="fp-row"><span class="fp-k">Style</span><span class="fp-sel"><select data-key="style" aria-label="Style"><option value="primary">Primary</option><option value="outline">Outline</option><option value="ghost">Ghost</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                              <label class="fp-row"><span class="fp-k">Size</span><span class="fp-sel"><select data-key="size" aria-label="Size"><option value="md">Md</option><option value="sm">Sm</option><option value="lg">Lg</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                              <label class="fp-row"><span class="fp-k">State</span><span class="fp-sel"><select data-key="state" aria-label="State"><option value="default">Default</option><option value="disabled">Disabled</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Applied</p>
+                              <ul>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Fill</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="style" data-values="{&quot;primary&quot;: &quot;gradient/primary&quot;, &quot;outline&quot;: &quot;surface/page, 1 px border&quot;, &quot;ghost&quot;: &quot;none, a text link&quot;}">gradient/primary</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Label&nbsp;size</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="size" data-values="{&quot;sm&quot;: &quot;13&quot;, &quot;md&quot;: &quot;15&quot;, &quot;lg&quot;: &quot;20&quot;}">15</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">State</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="state" data-values="{&quot;default&quot;: &quot;Interactive&quot;, &quot;disabled&quot;: &quot;Faded, not clickable&quot;}">Interactive</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Text&nbsp;property</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>Label</code></span>
+                                </li>
+                              </ul>
+                            </div>
+                            <p class="fp-count sx-count js-only" data-total="18">Variant <span>1</span> of&nbsp;18</p>
                           </div>
                         </div>
                       </div>
@@ -479,109 +469,252 @@
                 <div class="sx-panel" role="tabpanel" id="sxp-foundations" aria-labelledby="sxt-foundations" data-tab="foundations">
                   <h3 class="sx-panel-title mono is-muted">Foundations</h3>
                   <div class="case-art sys-art">
-                    <h3 class="t-h3 rv">Tokens and where they are&nbsp;used</h3>
+                    <h3 class="t-h3 rv">Variables, as defined in&nbsp;Figma</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="pawn-from-home">
-                      <div class="dg sx-spec sx-spec-pawn">
-                        <div class="sx-group">
-                          <p class="mono">Colour variables, from token to&nbsp;use</p>
-                          <div class="sx-thead mono is-muted" aria-hidden="true">
-                            <span>Token</span>
-                            <span>Used&nbsp;in</span>
+                      <div class="dg sx-plain fv-wrap">
+                        <div class="fv" data-diagram="figvars">
+                          <div class="fv-bar">
+                            <span class="fv-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="fv-title">Local&nbsp;variables</span>
+                            <span class="fv-cur" aria-hidden="true">Brand<svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
                           </div>
-                          <ul class="sx-trows">
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:linear-gradient(90deg,#EF4923,#DB4325 58%,#892B2C)"></span>
-                              <span class="sx-tname"><code>gradient/primary</code><span class="sx-alias mono">three stops: brand/gradient-start, <span class="nw"><span class="nw">-mid, -end</span></span></span></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Primary&nbsp;button</li>
+                          <div class="fv-body">
+                            <nav class="fv-side" aria-label="Collections">
+                              <p>Collections</p>
+                              <ul>
+                                <li>
+                                  <button type="button" class="fv-col" data-col="0" aria-pressed="true">Brand<span>12</span></button>
+                                </li>
+                                <li>
+                                  <button type="button" class="fv-col" data-col="1" aria-pressed="false">Spacing<span>8</span></button>
+                                </li>
+                                <li>
+                                  <button type="button" class="fv-col" data-col="2" aria-pressed="false">Radius<span>5</span></button>
+                                </li>
+                                <li>
+                                  <button type="button" class="fv-col" data-col="3" aria-pressed="false">Size<span>2</span></button>
+                                </li>
                               </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#922920"></span>
-                              <span class="sx-tname"><code>brand/red-700</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Chip,&nbsp;active</li>
-                                <li>Input,&nbsp;focus</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#000000"></span>
-                              <span class="sx-tname"><code>text/primary</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Body&nbsp;text</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#575757"></span>
-                              <span class="sx-tname"><code>text/secondary</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Navigation</li>
-                                <li>Footer&nbsp;links</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#757575"></span>
-                              <span class="sx-tname"><code>text/muted</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Secondary&nbsp;icons</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#FFFFFF"></span>
-                              <span class="sx-tname"><code>surface/page</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Page</li>
-                                <li>Input&nbsp;fill</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#F4F4F4"></span>
-                              <span class="sx-tname"><code>surface/alt</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Footer</li>
-                                <li>Newsletter</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw" style="background:#F3F3F3"></span>
-                              <span class="sx-tname"><code>surface/input</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Search&nbsp;input</li>
-                              </ul>
-                            </li>
-                          </ul>
+                            </nav>
+                            <div class="fv-main">
+                              <div class="fv-table" data-col="0" style="--fv-modes:1">
+                                <div class="fv-thead">
+                                  <span>Name</span>
+                                  <span>Value</span>
+                                  <span>Used&nbsp;in</span>
+                                </div>
+                                <ul>
+                                  <li class="fv-group" role="presentation">gradient</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">primary</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:linear-gradient(90deg,#EF4923,#DB4325 58%,#892B2C)"></i></span>
+                                    <span class="fv-use">Primary button, from three&nbsp;stops</span>
+                                  </li>
+                                  <li class="fv-group" role="presentation">brand</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">red-700</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#922920"></i></span>
+                                    <span class="fv-use">Chip active, input&nbsp;focus</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">red-500</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#DE5428"></i></span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">warm-gray</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#CAC5B8"></i></span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">black</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#454038"></i></span>
+                                    <span class="fv-use">Reference for editorial&nbsp;content</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">white</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#FFFFFF"></i></span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-group" role="presentation">text</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">primary</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#000000"></i></span>
+                                    <span class="fv-use">Body&nbsp;text</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">secondary</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#575757"></i></span>
+                                    <span class="fv-use">Navigation, footer&nbsp;links</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">muted</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#757575"></i></span>
+                                    <span class="fv-use">Secondary&nbsp;icons</span>
+                                  </li>
+                                  <li class="fv-group" role="presentation">surface</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">page</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#FFFFFF"></i></span>
+                                    <span class="fv-use">Page, input&nbsp;fill</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">alt</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#F4F4F4"></i></span>
+                                    <span class="fv-use">Footer,&nbsp;newsletter</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-c"></i>
+                                    <code class="fv-name">input</code>
+                                    <span class="fv-val"><i class="fv-sw" style="background:#F3F3F3"></i></span>
+                                    <span class="fv-use">Search&nbsp;input</span>
+                                  </li>
+                                </ul>
+                              </div>
+                              <div class="fv-table" data-col="1" style="--fv-modes:1" hidden>
+                                <div class="fv-thead">
+                                  <span>Name</span>
+                                  <span>Value</span>
+                                  <span>Used&nbsp;in</span>
+                                </div>
+                                <ul>
+                                  <li class="fv-group" role="presentation">space</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">1</code>
+                                    <span class="fv-val"><i class="fv-sp" style="width:4px"></i>4</span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">2</code>
+                                    <span class="fv-val"><i class="fv-sp" style="width:8px"></i>8</span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">3</code>
+                                    <span class="fv-val"><i class="fv-sp" style="width:12px"></i>12</span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">4</code>
+                                    <span class="fv-val"><i class="fv-sp" style="width:16px"></i>16</span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">5</code>
+                                    <span class="fv-val"><i class="fv-sp" style="width:20px"></i>20</span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">6</code>
+                                    <span class="fv-val"><i class="fv-sp" style="width:24px"></i>24</span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">8</code>
+                                    <span class="fv-val"><i class="fv-sp" style="width:32px"></i>32</span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">10</code>
+                                    <span class="fv-val"><i class="fv-sp" style="width:40px"></i>40</span>
+                                    <span class="fv-use"></span>
+                                  </li>
+                                </ul>
+                              </div>
+                              <div class="fv-table" data-col="2" style="--fv-modes:1" hidden>
+                                <div class="fv-thead">
+                                  <span>Name</span>
+                                  <span>Value</span>
+                                  <span>Used&nbsp;in</span>
+                                </div>
+                                <ul>
+                                  <li class="fv-group" role="presentation">radius</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">sm</code>
+                                    <span class="fv-val"><i class="fv-rad" style="border-top-left-radius:4px"></i>4</span>
+                                    <span class="fv-use">Input, outline&nbsp;button</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">md</code>
+                                    <span class="fv-val"><i class="fv-rad" style="border-top-left-radius:5px"></i>5</span>
+                                    <span class="fv-use">Primary&nbsp;button</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">lg</code>
+                                    <span class="fv-val"><i class="fv-rad" style="border-top-left-radius:8px"></i>8</span>
+                                    <span class="fv-use">Panel,&nbsp;card</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">pill</code>
+                                    <span class="fv-val"><i class="fv-rad" style="border-top-left-radius:10px"></i>60</span>
+                                    <span class="fv-use">Chip</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">round</code>
+                                    <span class="fv-val"><i class="fv-rad" style="border-top-left-radius:10px"></i>999</span>
+                                    <span class="fv-use">Circle</span>
+                                  </li>
+                                </ul>
+                              </div>
+                              <div class="fv-table" data-col="3" style="--fv-modes:1" hidden>
+                                <div class="fv-thead">
+                                  <span>Name</span>
+                                  <span>Value</span>
+                                  <span>Used&nbsp;in</span>
+                                </div>
+                                <ul>
+                                  <li class="fv-group" role="presentation">size</li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">control</code>
+                                    <span class="fv-val"><i class="fv-num">#</i>48</span>
+                                    <span class="fv-use">Input&nbsp;height</span>
+                                  </li>
+                                  <li class="fv-row">
+                                    <i class="fv-t fv-t-n">#</i>
+                                    <code class="fv-name">chip</code>
+                                    <span class="fv-val"><i class="fv-num">#</i>37</span>
+                                    <span class="fv-use">Chip&nbsp;height</span>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
                         </div>
-                        <div class="sx-group">
-                          <p class="mono">Size&nbsp;variables</p>
-                          <ul class="sx-trows">
-                            <li class="sx-trow">
-                              <span class="sx-tsw sx-tsw-num mono">48</span>
-                              <span class="sx-tname"><code>size/control</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Input&nbsp;height</li>
-                              </ul>
-                            </li>
-                            <li class="sx-trow">
-                              <span class="sx-tsw sx-tsw-num mono">37</span>
-                              <span class="sx-tname"><code>size/chip</code></span>
-                              <span class="sx-tarrow" aria-hidden="true"></span>
-                              <ul class="sx-uses" aria-label="Used in">
-                                <li>Chip&nbsp;height</li>
-                              </ul>
-                            </li>
-                          </ul>
-                        </div>
-                        <div class="sx-group sx-group-wide px-comp">
-                          <p class="mono">Built from those&nbsp;tokens</p>
+                      </div>
+                      <figcaption><span class="cap-text">Names exactly as in the file. Pick a collection to see its&nbsp;variables.</span></figcaption>
+                    </figure>
+                  </div>
+                  <div class="case-art sys-art">
+                    <h3 class="t-h3 rv">Components built from&nbsp;them</h3>
+                    <figure class="case-fig case-wide case-diagram rv" data-case="pawn-from-home">
+                      <div class="dg sx-spec sx-plain">
+                        <div class="sx-group px-comp">
+                          <p class="mono">Built from those&nbsp;variables</p>
                           <div class="px-set">
                             <p class="mono is-muted">Chip, single&nbsp;choice</p>
                             <div class="px-row">
@@ -609,7 +742,7 @@
                           </div>
                         </div>
                       </div>
-                      <figcaption><span class="cap-text">Token names as in the variables collection, then the components built from&nbsp;them.</span></figcaption>
+                      <figcaption><span class="cap-text">Chips, checkbox chips and inputs, on the same&nbsp;variables.</span></figcaption>
                     </figure>
                   </div>
                   <div class="case-art sys-art">
@@ -658,94 +791,6 @@
                     </figure>
                   </div>
                   <div class="case-art sys-art">
-                    <h3 class="t-h3 rv">Spacing and&nbsp;radii</h3>
-                    <figure class="case-fig case-wide case-diagram rv" data-case="pawn-from-home">
-                      <div class="dg sx-spec sx-spacing">
-                        <div class="sx-group">
-                          <p class="mono">Spacing&nbsp;scale</p>
-                          <ul class="sp">
-                            <li>
-                              <code>space/1</code>
-                              <span class="sp-bar" style="width:12px"></span>
-                              <span class="mono">4&nbsp;px</span>
-                            </li>
-                            <li>
-                              <code>space/2</code>
-                              <span class="sp-bar" style="width:24px"></span>
-                              <span class="mono">8&nbsp;px</span>
-                            </li>
-                            <li>
-                              <code>space/3</code>
-                              <span class="sp-bar" style="width:36px"></span>
-                              <span class="mono">12&nbsp;px</span>
-                            </li>
-                            <li>
-                              <code>space/4</code>
-                              <span class="sp-bar" style="width:48px"></span>
-                              <span class="mono">16&nbsp;px</span>
-                            </li>
-                            <li>
-                              <code>space/5</code>
-                              <span class="sp-bar" style="width:60px"></span>
-                              <span class="mono">20&nbsp;px</span>
-                            </li>
-                            <li>
-                              <code>space/6</code>
-                              <span class="sp-bar" style="width:72px"></span>
-                              <span class="mono">24&nbsp;px</span>
-                            </li>
-                            <li>
-                              <code>space/8</code>
-                              <span class="sp-bar" style="width:96px"></span>
-                              <span class="mono">32&nbsp;px</span>
-                            </li>
-                            <li>
-                              <code>space/10</code>
-                              <span class="sp-bar" style="width:120px"></span>
-                              <span class="mono">40&nbsp;px</span>
-                            </li>
-                          </ul>
-                        </div>
-                        <div class="sx-group">
-                          <p class="mono">Corner&nbsp;radii</p>
-                          <ul class="rd">
-                            <li>
-                              <span class="rd-tile" style="border-radius:4px"></span>
-                              <code>radius/sm</code>
-                              <span class="mono">4&nbsp;px</span>
-                              <span class="rd-use">Input, outline&nbsp;button</span>
-                            </li>
-                            <li>
-                              <span class="rd-tile" style="border-radius:5px"></span>
-                              <code>radius/md</code>
-                              <span class="mono">5&nbsp;px</span>
-                              <span class="rd-use">Primary&nbsp;button</span>
-                            </li>
-                            <li>
-                              <span class="rd-tile" style="border-radius:8px"></span>
-                              <code>radius/lg</code>
-                              <span class="mono">8&nbsp;px</span>
-                              <span class="rd-use">Panel,&nbsp;card</span>
-                            </li>
-                            <li>
-                              <span class="rd-tile" style="border-radius:40px"></span>
-                              <code>radius/pill</code>
-                              <span class="mono">60&nbsp;px</span>
-                              <span class="rd-use">Chip</span>
-                            </li>
-                            <li>
-                              <span class="rd-tile" style="border-radius:40px"></span>
-                              <code>radius/round</code>
-                              <span class="mono">999&nbsp;px</span>
-                              <span class="rd-use">Circle</span>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                      <figcaption><span class="cap-text">Bound to every gap and padding. Photos keep the 10 px from the brand&nbsp;guide.</span></figcaption>
-                    </figure>
-                  </div>
-                  <div class="case-art sys-art">
                     <h3 class="t-h3 rv">Three widths for every&nbsp;step</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="pawn-from-home">
                       <div class="dg sx-plain">
@@ -780,19 +825,9 @@
                     <h3 class="t-h3 rv">Where trust breaks, a designed&nbsp;answer</h3>
                     <figure class="case-fig case-wide case-diagram rv" data-case="pawn-from-home">
                       <div class="dg sx-exp sx-exp-pawn-error" data-diagram="explorer" data-err="device">
-                        <div class="sx-tgs">
-                          <div class="sx-tg">
-                            <span class="mono is-muted">Error&nbsp;state</span>
-                            <div class="dg-toggle js-only" role="group" aria-label="Error state" data-key="err">
-                              <button class="dg-tog" type="button" aria-pressed="true" data-v="device">Device</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="expired">Expired offer</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="id">ID number</button>
-                              <button class="dg-tog" type="button" aria-pressed="false" data-v="iban">IBAN</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="sx-anat-grid">
-                          <div class="sx-stage">
+                        <div class="fg-grid">
+                          <div class="sx-stage fg-canvas">
+                            <span class="fg-frame mono" aria-hidden="true">Step,&nbsp;error</span>
                             <div class="pe" aria-hidden="true">
                               <span class="pe-step mono" data-by="err" data-values='{&quot;device&quot;: &quot;Step 01 \u00b7 Pick the item&quot;, &quot;expired&quot;: &quot;Step 02 \u00b7 See the estimate&quot;, &quot;id&quot;: &quot;Step 05 \u00b7 Confirm ID and IBAN&quot;, &quot;iban&quot;: &quot;Step 05 \u00b7 Confirm ID and IBAN&quot;}'>Step 01 · Pick the&nbsp;item</span>
                               <span class="pe-field"><i></i></span>
@@ -800,22 +835,34 @@
                               <span class="pe-btn">Continue</span>
                             </div>
                           </div>
-                          <div class="sx-props">
-                            <p class="mono sx-count js-only" data-total="4">Variant <span>1</span> of&nbsp;4</p>
-                            <ul>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Where</span>
-                                <code data-by="err" data-values="{&quot;device&quot;: &quot;Step 01, pick the item&quot;, &quot;expired&quot;: &quot;Step 02, see the estimate&quot;, &quot;id&quot;: &quot;Step 05, confirm ID and IBAN&quot;, &quot;iban&quot;: &quot;Step 05, confirm ID and IBAN&quot;}">Step 01, pick the item</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Rule</span>
-                                <code>Say what went wrong and how to fix it</code>
-                              </li>
-                              <li class="sx-prop">
-                                <span class="mono is-muted">Count</span>
-                                <code>More than 10 error and edge states</code>
-                              </li>
-                            </ul>
+                          <div class="fp" role="group" aria-label="Step, error properties">
+                            <div class="fp-head">
+                              <svg class="fp-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5l2.6 2.6L8 6.7 5.4 4.1zM11.9 5.4l2.6 2.6-2.6 2.6L9.3 8zM8 9.3l2.6 2.6L8 14.5l-2.6-2.6zM4.1 5.4L6.7 8l-2.6 2.6L1.5 8z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+                              <span class="fp-name">Step,&nbsp;error</span>
+                              <span class="fp-tag">Instance</span>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Properties</p>
+                              <label class="fp-row"><span class="fp-k">Error state</span><span class="fp-sel"><select data-key="err" aria-label="Error state"><option value="device">Device</option><option value="expired">Expired offer</option><option value="id">ID number</option><option value="iban">IBAN</option></select><svg class="fp-chev" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span></label>
+                            </div>
+                            <div class="fp-sec">
+                              <p class="fp-lab">Applied</p>
+                              <ul>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Where</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code data-by="err" data-values="{&quot;device&quot;: &quot;Step 01, pick the item&quot;, &quot;expired&quot;: &quot;Step 02, see the estimate&quot;, &quot;id&quot;: &quot;Step 05, confirm ID and IBAN&quot;, &quot;iban&quot;: &quot;Step 05, confirm ID and IBAN&quot;}">Step 01, pick the&nbsp;item</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Rule</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>Say what went wrong and how to fix&nbsp;it</code></span>
+                                </li>
+                                <li class="fp-row fp-row-v">
+                                  <span class="fp-k">Count</span>
+                                  <span class="fp-chip"><svg class="fv-vico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 1l4.3 2.5v5L6 11 1.7 8.5v-5z" fill="none" stroke="currentColor" stroke-width="1"/></svg><code>More than 10 error and edge&nbsp;states</code></span>
+                                </li>
+                              </ul>
+                            </div>
+                            <p class="fp-count sx-count js-only" data-total="4">Variant <span>1</span> of&nbsp;4</p>
                           </div>
                         </div>
                       </div>
@@ -1335,6 +1382,6 @@
     <dialog class="lightbox" aria-label="Image viewer">
       <button class="lb-close" type="button">Close <span aria-hidden="true">×</span></button>
     </dialog>
-    <script src="assets/js/site.js?v=f7257dfc" defer onerror="document.documentElement.classList.remove('js')"></script>
+    <script src="assets/js/site.js?v=8c643088" defer onerror="document.documentElement.classList.remove('js')"></script>
   </body>
 </html>
