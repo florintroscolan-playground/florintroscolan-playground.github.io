@@ -8342,8 +8342,8 @@ img.is-crop.obj-50-50,
 }
 
 .fv-col[aria-pressed="true"] {
-  background: #F0F0F0;
-  box-shadow: inset 2px 0 0 var(--orange);
+  background: #EBEBEB;
+  font-weight: 600;
 }
 
 .fv-col:focus-visible {
