@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=2eeb0698">
+    <link rel="stylesheet" href="assets/css/site.css?v=d92bca32">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -386,29 +386,28 @@
               <h2 class="t-h2">Six scenarios, one&nbsp;component</h2>
               <p class="lead is-muted">Every moment of the day runs on the same section, so a new scenario is new content, not a new&nbsp;layout.</p>
             </header>
-            <div class="sx-sum rv">
-              <div class="sx-sum-part">
-                <p class="mono sx-sum-lab">How it was&nbsp;built</p>
-                <ol class="sx-rail">
-                  <li>
-                    <p class="sx-ft"><span class="mono">01</span>Block&nbsp;layout</p>
-                    <p class="sx-fn">Hero, insight, scenarios, products and a call to&nbsp;action.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">02</span>Components</p>
-                    <p class="sx-fn">Desktop at 1440 and mobile at 393, built from the same&nbsp;parts.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">03</span>Prototype</p>
-                    <p class="sx-fn">Hover hotspots, card states and tabs, then coded in&nbsp;Antigravity.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">04</span>Content</p>
-                    <p class="sx-fn">June posts, carousels, stories with polls and 26 ad&nbsp;resizes.</p>
-                  </li>
-                </ol>
-              </div>
-            </div>
+            <ol class="sx-flow" aria-label="How the system was built">
+              <li class="rv">
+                <span class="sx-step mono is-accent">01</span>
+                <h3 class="t-h3b">Block&nbsp;layout</h3>
+                <p class="body is-muted">Hero, insight, scenarios, products and a call to&nbsp;action.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">02</span>
+                <h3 class="t-h3b">Components</h3>
+                <p class="body is-muted">Desktop at 1440 and mobile at 393, built from the same&nbsp;parts.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">03</span>
+                <h3 class="t-h3b">Prototype</h3>
+                <p class="body is-muted">Hover hotspots, card states and tabs, then coded in&nbsp;Antigravity.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">04</span>
+                <h3 class="t-h3b">Content</h3>
+                <p class="body is-muted">June posts, carousels, stories with polls and 26 ad&nbsp;resizes.</p>
+              </li>
+            </ol>
             <div class="sx-tabs-wrap" data-case="campaign-landing-page">
               <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
                 <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>

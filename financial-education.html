@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=2eeb0698">
+    <link rel="stylesheet" href="assets/css/site.css?v=d92bca32">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -403,58 +403,54 @@
               <h2 class="t-h2">One block system, <span class="nw">built bottom-up</span></h2>
               <p class="lead is-muted">Tokens first, then atoms, molecules and organisms. Every page is assembled from the same parts, so the bank’s team adds content without new&nbsp;components.</p>
             </header>
-            <div class="sx-sum rv">
-              <div class="sx-sum-part">
-                <p class="mono sx-sum-lab">At a&nbsp;glance</p>
-                <ul class="sx-facts">
-                  <li>
-                    <span class="sx-big" data-count="90">90</span>
-                    <span class="sx-sl">Content blocks in one&nbsp;system</span>
-                    <div class="sx-split" role="img" aria-label="45 kept, 11 upgraded, 34 new of 90">
-                      <div class="sx-segs">
-                        <span class="sx-seg sx-seg-0" style="flex:45"></span>
-                        <span class="sx-seg sx-seg-1" style="flex:11"></span>
-                        <span class="sx-seg sx-seg-2" style="flex:34"></span>
-                      </div>
-                    </div>
-                    <ul class="sx-legend mono" aria-hidden="true">
-                      <li><span class="sx-key sx-seg-0"></span>Kept <span class="num-s">45</span></li>
-                      <li><span class="sx-key sx-seg-1"></span>Upgraded <span class="num-s">11</span></li>
-                      <li><span class="sx-key sx-seg-2"></span>New <span class="num-s">34</span></li>
-                    </ul>
-                  </li>
-                  <li>
-                    <span class="sx-big" data-count="9">9</span>
-                    <span class="sx-sl">Pages on one universal card, 6 base pages and 3&nbsp;variants</span>
-                  </li>
-                  <li>
-                    <span class="sx-big" data-count="38">38</span>
-                    <span class="sx-sl">Email templates built from the same header, badge, card, button and&nbsp;footer</span>
-                  </li>
+            <ul class="case-outcome sx-stats">
+              <li class="rv">
+                <span class="num num-xl" data-count="90">90</span>
+                <span class="body">Content blocks in one&nbsp;system</span>
+                <div class="sx-split" role="img" aria-label="45 kept, 11 upgraded, 34 new of 90">
+                  <div class="sx-segs">
+                    <span class="sx-seg sx-seg-0" style="flex:45"></span>
+                    <span class="sx-seg sx-seg-1" style="flex:11"></span>
+                    <span class="sx-seg sx-seg-2" style="flex:34"></span>
+                  </div>
+                </div>
+                <ul class="sx-legend mono" aria-hidden="true">
+                  <li><span class="sx-key sx-seg-0"></span>Kept <span class="num-s">45</span></li>
+                  <li><span class="sx-key sx-seg-1"></span>Upgraded <span class="num-s">11</span></li>
+                  <li><span class="sx-key sx-seg-2"></span>New <span class="num-s">34</span></li>
                 </ul>
-              </div>
-              <div class="sx-sum-part">
-                <p class="mono sx-sum-lab">How it was&nbsp;built</p>
-                <ol class="sx-rail">
-                  <li>
-                    <p class="sx-ft"><span class="mono">01</span>Audit</p>
-                    <p class="sx-fn">Every block on 52 pages sorted into kept, upgraded or&nbsp;new.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">02</span>Foundations</p>
-                    <p class="sx-fn">Colour and type tokens. One accent per badge category, one gradient kept for&nbsp;celebrations.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">03</span>Components</p>
-                    <p class="sx-fn">Atoms to organisms, each with its states: buttons, inputs and the universal&nbsp;card.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">04</span>Templates and&nbsp;handoff</p>
-                    <p class="sx-fn">15 templates, buildable on Next.js 14 and Ant Design 5 from day one, with responsive&nbsp;notes.</p>
-                  </li>
-                </ol>
-              </div>
-            </div>
+              </li>
+              <li class="rv">
+                <span class="num num-xl" data-count="9">9</span>
+                <span class="body">Pages on one universal card, 6 base pages and 3&nbsp;variants</span>
+              </li>
+              <li class="rv">
+                <span class="num num-xl" data-count="38">38</span>
+                <span class="body">Email templates built from the same header, badge, card, button and&nbsp;footer</span>
+              </li>
+            </ul>
+            <ol class="sx-flow" aria-label="How the system was built">
+              <li class="rv">
+                <span class="sx-step mono is-accent">01</span>
+                <h3 class="t-h3b">Audit</h3>
+                <p class="body is-muted">Every block on 52 pages sorted into kept, upgraded or&nbsp;new.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">02</span>
+                <h3 class="t-h3b">Foundations</h3>
+                <p class="body is-muted">Colour and type tokens. One accent per badge category, one gradient kept for&nbsp;celebrations.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">03</span>
+                <h3 class="t-h3b">Components</h3>
+                <p class="body is-muted">Atoms to organisms, each with its states: buttons, inputs and the universal&nbsp;card.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">04</span>
+                <h3 class="t-h3b">Templates and&nbsp;handoff</h3>
+                <p class="body is-muted">15 templates, buildable on Next.js 14 and Ant Design 5 from day one, with responsive&nbsp;notes.</p>
+              </li>
+            </ol>
             <div class="sx-tabs-wrap" data-case="financial-education">
               <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
                 <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>

@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=2eeb0698">
+    <link rel="stylesheet" href="assets/css/site.css?v=d92bca32">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -363,29 +363,28 @@
               <h2 class="t-h2">One course card, reused&nbsp;everywhere</h2>
               <p class="lead is-muted">The homepage, the library and the learning area all list courses with the same card, in two sizes and two&nbsp;states.</p>
             </header>
-            <div class="sx-sum rv">
-              <div class="sx-sum-part">
-                <p class="mono sx-sum-lab">How it was&nbsp;built</p>
-                <ol class="sx-rail">
-                  <li>
-                    <p class="sx-ft"><span class="mono">01</span>Wireframes</p>
-                    <p class="sx-fn">Three homepage options in grey, each with a different&nbsp;lead.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">02</span>Explorations</p>
-                    <p class="sx-fn">A split collage hero and two centred photo&nbsp;heroes.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">03</span>Course&nbsp;card</p>
-                    <p class="sx-fn">One card in two sizes, resting and on hover, for every&nbsp;listing.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">04</span>Deliver</p>
-                    <p class="sx-fn">Desktop and mobile web, plus the course&nbsp;admin.</p>
-                  </li>
-                </ol>
-              </div>
-            </div>
+            <ol class="sx-flow" aria-label="How the system was built">
+              <li class="rv">
+                <span class="sx-step mono is-accent">01</span>
+                <h3 class="t-h3b">Wireframes</h3>
+                <p class="body is-muted">Three homepage options in grey, each with a different&nbsp;lead.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">02</span>
+                <h3 class="t-h3b">Explorations</h3>
+                <p class="body is-muted">A split collage hero and two centred photo&nbsp;heroes.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">03</span>
+                <h3 class="t-h3b">Course&nbsp;card</h3>
+                <p class="body is-muted">One card in two sizes, resting and on hover, for every&nbsp;listing.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">04</span>
+                <h3 class="t-h3b">Deliver</h3>
+                <p class="body is-muted">Desktop and mobile web, plus the course&nbsp;admin.</p>
+              </li>
+            </ol>
             <div class="sx-tabs-wrap" data-case="elearning-platform">
               <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
                 <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>

@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=2eeb0698">
+    <link rel="stylesheet" href="assets/css/site.css?v=d92bca32">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -349,46 +349,42 @@
               <h2 class="t-h2">A brand layer that works as a&nbsp;system</h2>
               <p class="lead is-muted">Colour, type, spacing and radii became tokens, with atoms, molecules, organisms and templates on top. A new category or state reuses parts that already&nbsp;exist.</p>
             </header>
-            <div class="sx-sum rv">
-              <div class="sx-sum-part">
-                <p class="mono sx-sum-lab">At a&nbsp;glance</p>
-                <ul class="sx-facts">
-                  <li>
-                    <span class="sx-big" data-count="18">18</span>
-                    <span class="sx-sl">Button variants from one component: 3 styles, 3 sizes, 2&nbsp;states</span>
-                  </li>
-                  <li>
-                    <span class="sx-big">4<span class="num-unit">px</span></span>
-                    <span class="sx-sl">Spacing scale, with five corner radii bound to every gap and&nbsp;padding</span>
-                  </li>
-                  <li>
-                    <span class="sx-big" data-count="5">5</span>
-                    <span class="sx-sl">Fixes, four colour tokens and one pattern, that remove about 90% of AA&nbsp;failures</span>
-                  </li>
-                </ul>
-              </div>
-              <div class="sx-sum-part">
-                <p class="mono sx-sum-lab">How it was&nbsp;built</p>
-                <ol class="sx-rail">
-                  <li>
-                    <p class="sx-ft"><span class="mono">01</span>Brand&nbsp;guide</p>
-                    <p class="sx-fn">Core colours from the new brand guide, with the chrome measured on the live&nbsp;site.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">02</span>Variables</p>
-                    <p class="sx-fn">Colour, type, spacing and radii as variables. The gradient lives as three&nbsp;stops.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">03</span>Components</p>
-                    <p class="sx-fn">Buttons, inputs, chips, checkbox chips and radio cards, each with its&nbsp;states.</p>
-                  </li>
-                  <li>
-                    <p class="sx-ft"><span class="mono">04</span>Audit and&nbsp;handoff</p>
-                    <p class="sx-fn">An accessibility audit of the prototype, then a flow file with edge states&nbsp;grouped.</p>
-                  </li>
-                </ol>
-              </div>
-            </div>
+            <ul class="case-outcome sx-stats">
+              <li class="rv">
+                <span class="num num-xl" data-count="18">18</span>
+                <span class="body">Button variants from one component: 3 styles, 3 sizes, 2&nbsp;states</span>
+              </li>
+              <li class="rv">
+                <span class="num num-xl">4<span class="num-unit">px</span></span>
+                <span class="body">Spacing scale, with five corner radii bound to every gap and&nbsp;padding</span>
+              </li>
+              <li class="rv">
+                <span class="num num-xl" data-count="5">5</span>
+                <span class="body">Fixes, four colour tokens and one pattern, that remove about 90% of AA&nbsp;failures</span>
+              </li>
+            </ul>
+            <ol class="sx-flow" aria-label="How the system was built">
+              <li class="rv">
+                <span class="sx-step mono is-accent">01</span>
+                <h3 class="t-h3b">Brand&nbsp;guide</h3>
+                <p class="body is-muted">Core colours from the new brand guide, with the chrome measured on the live&nbsp;site.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">02</span>
+                <h3 class="t-h3b">Variables</h3>
+                <p class="body is-muted">Colour, type, spacing and radii as variables. The gradient lives as three&nbsp;stops.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">03</span>
+                <h3 class="t-h3b">Components</h3>
+                <p class="body is-muted">Buttons, inputs, chips, checkbox chips and radio cards, each with its&nbsp;states.</p>
+              </li>
+              <li class="rv">
+                <span class="sx-step mono is-accent">04</span>
+                <h3 class="t-h3b">Audit and&nbsp;handoff</h3>
+                <p class="body is-muted">An accessibility audit of the prototype, then a flow file with edge states&nbsp;grouped.</p>
+              </li>
+            </ol>
             <div class="sx-tabs-wrap" data-case="pawn-from-home">
               <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
                 <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>
