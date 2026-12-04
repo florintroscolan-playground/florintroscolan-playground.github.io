@@ -6253,6 +6253,22 @@ img.is-crop.obj-50-50,
   --sf-a: #26B87A;
 }
 
+.sf {
+  container-type: inline-size;
+}
+
+@container (width < 400px) {
+  .sf-bar {
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+
+  .sf-tab {
+    padding: 3px 5px;
+    font-size: 10px;
+  }
+}
+
 .sf-bar {
   display: flex;
   gap: 4px;
@@ -7637,7 +7653,7 @@ img.is-crop.obj-50-50,
 }
 
 .ho-measure.has-h {
-  padding-left: 72px;
+  padding-left: 100px;
 }
 
 .ho-measure.has-w {
@@ -7662,7 +7678,7 @@ img.is-crop.obj-50-50,
   left: 0;
   display: flex;
   align-items: center;
-  width: 64px;
+  width: 92px;
 }
 
 .ho-measure.has-w .ho-h {
@@ -7688,7 +7704,10 @@ img.is-crop.obj-50-50,
 }
 
 .ho-h .mono {
-  max-width: 50px;
+  max-width: 80px;
+  font-size: 11px;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .ho-w {
@@ -7852,7 +7871,7 @@ img.is-crop.obj-50-50,
 
 .ho-matrix {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 128px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--ho-min, 128px)), 1fr));
   gap: 12px;
 }
 
@@ -8027,13 +8046,6 @@ img.is-crop.obj-50-50,
 }
 
 @container (width < 520px) {
-  .ho-measure.has-h {
-    padding-left: 60px;
-  }
-
-  .ho-h {
-    width: 54px;
-  }
 }
 
 /* Figma-style surfaces: the instance panel beside an explorer, and the Local variables window for tokens.
