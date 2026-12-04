@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=ea318fe4">
+    <link rel="stylesheet" href="assets/css/site.css?v=2eeb0698">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -409,42 +409,46 @@
               <h2 class="t-h2">Every component works around the 3D&nbsp;model</h2>
               <p class="lead is-muted">Material Design covered the grid and core components. The custom work went into the layer around the model, so no panel ever covers the&nbsp;viewport.</p>
             </header>
-            <ul class="case-outcome sx-stats">
-              <li class="rv">
-                <span class="num num-xl" data-count="3">3</span>
-                <span class="body">View densities for the same&nbsp;workspace</span>
-              </li>
-              <li class="rv">
-                <span class="num num-xl" data-count="4">4</span>
-                <span class="body">Area colours, one for each part of the&nbsp;workflow</span>
-              </li>
-              <li class="rv">
-                <span class="num num-xl" data-count="2">2</span>
-                <span class="body">Themes, light and dark, on one&nbsp;palette</span>
-              </li>
-            </ul>
-            <ol class="sx-flow" aria-label="How the system was built">
-              <li class="rv">
-                <span class="sx-step mono is-accent">01</span>
-                <h3 class="t-h3b">Material&nbsp;base</h3>
-                <p class="body is-muted">The grid and core components, so the custom work could go where it&nbsp;mattered.</p>
-              </li>
-              <li class="rv">
-                <span class="sx-step mono is-accent">02</span>
-                <h3 class="t-h3b">Assistive&nbsp;layer</h3>
-                <p class="body is-muted">Help menus, quick guides, onboarding highlights and feedback at the current&nbsp;step.</p>
-              </li>
-              <li class="rv">
-                <span class="sx-step mono is-accent">03</span>
-                <h3 class="t-h3b">State&nbsp;catalogue</h3>
-                <p class="body is-muted">Every job state, from not started to archived, with its own label, colour and&nbsp;actions.</p>
-              </li>
-              <li class="rv">
-                <span class="sx-step mono is-accent">04</span>
-                <h3 class="t-h3b">Online&nbsp;library</h3>
-                <p class="body is-muted">Interactive components with their code, for the web front&nbsp;end.</p>
-              </li>
-            </ol>
+            <div class="sx-sum rv">
+              <div class="sx-sum-part">
+                <p class="mono sx-sum-lab">At a&nbsp;glance</p>
+                <ul class="sx-facts">
+                  <li>
+                    <span class="sx-big" data-count="3">3</span>
+                    <span class="sx-sl">View densities for the same&nbsp;workspace</span>
+                  </li>
+                  <li>
+                    <span class="sx-big" data-count="4">4</span>
+                    <span class="sx-sl">Area colours, one for each part of the&nbsp;workflow</span>
+                  </li>
+                  <li>
+                    <span class="sx-big" data-count="2">2</span>
+                    <span class="sx-sl">Themes, light and dark, on one&nbsp;palette</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="sx-sum-part">
+                <p class="mono sx-sum-lab">How it was&nbsp;built</p>
+                <ol class="sx-rail">
+                  <li>
+                    <p class="sx-ft"><span class="mono">01</span>Material&nbsp;base</p>
+                    <p class="sx-fn">The grid and core components, so the custom work could go where it&nbsp;mattered.</p>
+                  </li>
+                  <li>
+                    <p class="sx-ft"><span class="mono">02</span>Assistive&nbsp;layer</p>
+                    <p class="sx-fn">Help menus, quick guides, onboarding highlights and feedback at the current&nbsp;step.</p>
+                  </li>
+                  <li>
+                    <p class="sx-ft"><span class="mono">03</span>State&nbsp;catalogue</p>
+                    <p class="sx-fn">Every job state, from not started to archived, with its own label, colour and&nbsp;actions.</p>
+                  </li>
+                  <li>
+                    <p class="sx-ft"><span class="mono">04</span>Online&nbsp;library</p>
+                    <p class="sx-fn">Interactive components with their code, for the web front&nbsp;end.</p>
+                  </li>
+                </ol>
+              </div>
+            </div>
             <div class="sx-tabs-wrap" data-case="simulation">
               <div class="sx-tabbar js-only" role="tablist" aria-label="Design system">
                 <button type="button" class="sx-tab" role="tab" id="sxt-components" aria-controls="sxp-components" aria-selected="true"><span class="sx-tab-n mono">01</span>Components</button>

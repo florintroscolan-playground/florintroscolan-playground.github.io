@@ -8503,6 +8503,156 @@ img.is-crop.obj-50-50,
   white-space: nowrap;
 }
 
+/* system summary: scale and the four-step build in one quiet card, so the section reads as one unit
+   and the orange numbers stay with the case outcome */
+.sx-sum {
+  display: grid;
+  margin-top: clamp(32px, 4vw, 56px);
+  margin-bottom: clamp(48px, 6vw, 88px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.sx-sum-part {
+  display: grid;
+  gap: 18px;
+  padding: clamp(22px, 3vw, 36px);
+}
+
+.sx-sum-part + .sx-sum-part {
+  border-top: 1px solid var(--line);
+}
+
+.sx-sum-lab {
+  color: var(--fg-muted);
+  font-size: 11px;
+}
+
+.sx-facts {
+  display: grid;
+  gap: 18px;
+}
+
+@media (width >= 720px) {
+  .sx-facts {
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    gap: 0;
+  }
+
+  .sx-facts > li + li {
+    padding-left: clamp(20px, 2.4vw, 32px);
+    border-left: 1px solid var(--line);
+  }
+
+  .sx-facts > li {
+    padding-right: clamp(16px, 2vw, 28px);
+  }
+}
+
+.sx-facts > li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 4px 14px;
+  align-items: center;
+}
+
+.sx-big {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(32px, 3vw, 42px);
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--fg);
+}
+
+.sx-sl {
+  color: var(--fg-muted);
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.sx-facts .sx-split,
+.sx-facts .sx-legend {
+  grid-column: 1 / -1;
+}
+
+.sx-facts .sx-split {
+  margin-top: 10px;
+}
+
+.sx-facts .sx-legend {
+  gap: 4px 14px;
+  font-size: 11px;
+}
+
+.sx-rail {
+  position: relative;
+  display: grid;
+  gap: 18px;
+}
+
+@media (width >= 720px) {
+  .sx-rail {
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    gap: 24px;
+    padding-top: 18px;
+  }
+
+  .sx-rail::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    right: 0;
+    left: 0;
+    height: 1px;
+    background: var(--line);
+  }
+
+  .sx-rail li::before {
+    content: "";
+    position: absolute;
+    top: -18px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--ink);
+  }
+
+  .sx-rail li:last-child::before {
+    background: var(--orange);
+  }
+}
+
+.sx-rail li {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.sx-ft {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+.sx-ft .mono {
+  color: var(--accent-fg);
+  font-size: 11px;
+}
+
+.sx-fn {
+  color: var(--fg-muted);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
 /* Coded diagrams, round 15 (site.js initDiagrams): small interactive versions of four diagram images.
    Panel, radii and type follow the figures; orange only where the image or the decision needs it.
    Without JS: every block is a complete static diagram (both views, every description). */
