@@ -2511,6 +2511,49 @@ p.lead + p.lead {
   background: var(--panel);
 }
 
+/* Presentation reel: one idea per tile, full width (1.69:1) or half (0.81:1), flat fields, short loops */
+.case-reel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(40px, 4.4vw, 64px) clamp(12px, 1.6vw, 24px);
+}
+
+.reel-tile {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  min-width: 0;
+}
+
+.reel-tile.is-full {
+  grid-column: 1 / -1;
+}
+
+.reel-tile video,
+.reel-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.reel-tile.is-full video,
+.reel-tile.is-full img {
+  aspect-ratio: 1920 / 1136;
+}
+
+.reel-tile.is-half video,
+.reel-tile.is-half img {
+  aspect-ratio: 1080 / 1334;
+}
+
+@media (max-width: 599px) {
+  .reel-tile.is-half {
+    grid-column: 1 / -1;
+  }
+}
+
 .case-pair {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
