@@ -4107,11 +4107,6 @@ img.is-crop {
   aspect-ratio: 8 / 5;
 }
 
-img.is-crop.obj-50-50,
-.tile.is-fill img.obj-50-50 {
-  object-position: 50% 50%;
-}
-
 
 
 
