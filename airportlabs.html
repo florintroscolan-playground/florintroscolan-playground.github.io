@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AirportLabs exercise | Florin Troscolan</title>
+    <meta name="description" content="Product designer exercise for AirportLabs: Flights, Filters and Flight details, redesigned.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#151515">
+    <link rel="icon" href="/assets/icons/favicon.svg?v=flux2" type="image/svg+xml">
+    <link rel="icon" href="/assets/icons/favicon-32.png?v=flux2" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png?v=flux2">
+    <link rel="preload" href="/assets/fonts/pp-neue-montreal-medium-subset.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') localStorage.setItem('umami.disabled', '1'); else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
+    </script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="af67fd52-4eb2-4ac6-8a9f-8dd648cfb0ec" data-domains="florintroscolan-playground.github.io"></script>
+    <style>
+      @font-face { font-family: "PP Neue Montreal"; src: url("/assets/fonts/pp-neue-montreal-medium-subset.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+      html, body { height: 100%; margin: 0; background: #151515; color: #f4f4f4; }
+      body { display: flex; flex-direction: column; font: 500 14px/1.4 "PP Neue Montreal", system-ui, sans-serif; }
+      .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 48px; padding: 0 20px; flex: none; }
+      .bar a { color: inherit; text-decoration: none; }
+      .bar a:hover, .bar a:focus-visible { text-decoration: underline; }
+      .muted { color: #9a9a9a; }
+      .frame { flex: 1; min-height: 0; }
+      iframe { display: block; width: 100%; height: 100%; border: 0; }
+    </style>
+  </head>
+  <body>
+    <header class="bar">
+      <a href="/index.html" data-umami-event="AirportLabs portfolio link">Florin Troscolan <span class="muted">/ AirportLabs exercise</span></a>
+      <a href="https://www.figma.com/proto/ny0taWEaSzwCEEziOdK6b0/AirportLabs-Product-Designer-Exercise---Florin-Troscolan?node-id=17-1503&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;page-id=17%3A1502&amp;starting-point-node-id=17%3A1503" target="_blank" rel="noopener" data-umami-event="AirportLabs open in Figma">Open in Figma</a>
+    </header>
+    <main class="frame">
+      <iframe title="AirportLabs exercise, Figma presentation" allowfullscreen src="https://embed.figma.com/proto/ny0taWEaSzwCEEziOdK6b0/AirportLabs-Product-Designer-Exercise---Florin-Troscolan?node-id=17-1503&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;page-id=17%3A1502&amp;starting-point-node-id=17%3A1503&amp;embed-host=share"></iframe>
+    </main>
+    <script>
+      (() => {
+        const ref = new URLSearchParams(location.search).get('ref') || 'direct';
+        const track = (name, data) => { try { if (window.umami) window.umami.track(name, Object.assign({ ref }, data)); } catch (e) {} };
+
+        // Time actually spent with the tab visible, reported at milestones.
+        const marks = [30, 60, 120, 180, 300, 480, 720, 1200];
+        let seconds = 0;
+        let next = 0;
+        let last = Date.now();
+        let visible = !document.hidden;
+        const tick = () => {
+          const now = Date.now();
+          if (visible) seconds += (now - last) / 1000;
+          last = now;
+          while (next < marks.length && seconds >= marks[next]) {
+            const s = marks[next];
+            track('AirportLabs time on page', { reached: s < 60 ? s + ' s' : s / 60 + ' min' });
+            next += 1;
+          }
+        };
+        setInterval(tick, 1000);
+
+        document.addEventListener('visibilitychange', () => {
+          tick();
+          visible = !document.hidden;
+          if (document.hidden) track('AirportLabs left tab', { seconds: Math.round(seconds) });
+          else track('AirportLabs came back', { seconds: Math.round(seconds) });
+        });
+
+        // First click into the presentation moves focus to the iframe.
+        let interacted = false;
+        window.addEventListener('blur', () => {
+          setTimeout(() => {
+            if (!interacted && document.activeElement && document.activeElement.tagName === 'IFRAME') {
+              interacted = true;
+              track('AirportLabs interacted', { after: Math.round(seconds) + ' s' });
+            }
+          }, 0);
+        });
+      })();
+    </script>
+  </body>
+</html>
