@@ -356,12 +356,12 @@
         await glide(florin, [38, 61], [56.8, 68.8], vary(700), -0.12);
         await wait(vary(180));
         await Promise.all([
-          glide(florin, [56.8, 68.8], [72.8, 68.8], vary(1050), 0.04),
-          resize(36, 52, 1050, easeInOut),
+          glide(florin, [56.8, 68.8], [78.8, 68.8], vary(1150), 0.04),
+          resize(36, 58, 1150, easeInOut),
         ]);
-        await resize(52, 52.8, 120, easeOut);        // overshoot on release
-        await resize(52.8, 52, 220, easeOut);        // and settle
-        glide(florin, [72.8, 68.8], [74, 80], vary(1300), 0.3);
+        await resize(58, 58.8, 120, easeOut);        // overshoot on release
+        await resize(58.8, 58, 220, easeOut);        // and settle
+        glide(florin, [78.8, 68.8], [80, 80], vary(1300), 0.3);
         await wait(vary(500));
         fade(client, 1, 350);
         await glide(client, [104, 4], [48, 20], vary(1250), -0.2);
@@ -384,7 +384,7 @@
           glide(client, [48, 20], [102, 2], vary(900), 0.15),
           fade(client, 0, 900),
         ]);
-        await Promise.all([fade(florin, 0, 500), fade(sel, 0, 500), resize(52, 36, 700, easeInOut)]);
+        await Promise.all([fade(florin, 0, 500), fade(sel, 0, 500), resize(58, 36, 700, easeInOut)]);
         await wait(vary(700));
       }
     };

@@ -1983,7 +1983,7 @@ p.lead + p.lead {
   flex-direction: column;
   gap: 10px;
   justify-content: center;
-  width: 52%;
+  width: 58%;
   height: 14%;
   padding: 0 2.4%;
   border-radius: 8px;
@@ -2004,7 +2004,7 @@ p.lead + p.lead {
   position: absolute;
   left: 20.4%;
   top: 54.2%;
-  width: 53.2%;
+  width: 59.2%;
   height: 15.6%;
   border: 1.5px solid var(--orange);
   border-radius: 4px;
@@ -2042,7 +2042,7 @@ p.lead + p.lead {
 }
 
 .demo-lf {
-  transform: translate(72.8%, 68.8%);
+  transform: translate(78.8%, 68.8%);
 }
 
 .demo-lc {
