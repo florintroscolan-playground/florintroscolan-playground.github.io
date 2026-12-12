@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Schibsted+Grotesk:wght@400;500;600&amp;display=swap">
-    <link rel="stylesheet" href="assets/css/site.css?v=ae331041">
+    <link rel="stylesheet" href="assets/css/site.css?v=89a532dc">
     <script>
   try { const o = new URLSearchParams(location.search).get('owner'); if (o === '1') { localStorage.setItem('umami.disabled', '1'); sessionStorage.setItem('owner-toast', '1'); } else if (o === '0') localStorage.removeItem('umami.disabled'); } catch (e) {}
   document.documentElement.classList.add('js');
@@ -205,7 +205,6 @@
       <div class="wrap">
         <section id="stages" class="sec ">
           <header class="sec-head rv">
-            <p class="mono is-accent eyebrow">The five&nbsp;stages</p>
             <h2 class="t-h2">Every project runs on the same five&nbsp;stages.</h2>
             <p class="lead">Each stage answers one question before the next one&nbsp;starts.</p>
             <p class="lead">Follow the link under each stage to see it in a real&nbsp;project.</p>
@@ -213,7 +212,7 @@
           <ol class="timeline">
             <li class="timeline-stage rv" id="stage-discover">
               <div class="timeline-head">
-                <p class="mono is-accent">Stage&nbsp;1</p>
+                <p class="mono is-accent stage-n">01</p>
                 <h3 class="t-h2">Discover</h3>
                 <p class="lead is-muted">What does success look like, and for whom?</p>
               </div>
@@ -228,7 +227,7 @@
             </li>
             <li class="timeline-stage rv" id="stage-audit-research">
               <div class="timeline-head">
-                <p class="mono is-accent">Stage&nbsp;2</p>
+                <p class="mono is-accent stage-n">02</p>
                 <h3 class="t-h2">Audit &amp;&nbsp;research</h3>
                 <p class="lead is-muted">Where does it break today, and what proves it?</p>
               </div>
@@ -243,7 +242,7 @@
             </li>
             <li class="timeline-stage rv" id="stage-structure">
               <div class="timeline-head">
-                <p class="mono is-accent">Stage&nbsp;3</p>
+                <p class="mono is-accent stage-n">03</p>
                 <h3 class="t-h2">Structure</h3>
                 <p class="lead is-muted">What goes where, and how do people move?</p>
               </div>
@@ -258,7 +257,7 @@
             </li>
             <li class="timeline-stage rv" id="stage-design-system">
               <div class="timeline-head">
-                <p class="mono is-accent">Stage&nbsp;4</p>
+                <p class="mono is-accent stage-n">04</p>
                 <h3 class="t-h2">Design &amp;&nbsp;system</h3>
                 <p class="lead is-muted">What does it look like in every state?</p>
               </div>
@@ -273,7 +272,7 @@
             </li>
             <li class="timeline-stage rv" id="stage-ship">
               <div class="timeline-head">
-                <p class="mono is-accent">Stage&nbsp;5</p>
+                <p class="mono is-accent stage-n">05</p>
                 <h3 class="t-h2">Ship</h3>
                 <p class="lead is-muted">Is it built as designed, and can everyone use it?</p>
               </div>
@@ -360,23 +359,26 @@
         </section>
         <section id="principles" class="sec ">
           <header class="sec-head rv">
-            <p class="mono is-accent eyebrow">Principles</p>
             <h2 class="t-h2">Four rules I hold myself to on every&nbsp;project.</h2>
           </header>
           <ol class="pgrid">
             <li class="principle rv">
+              <span class="principle-n mono is-accent">01</span>
               <h3 class="t-h3b">Start from evidence, not from&nbsp;screens.</h3>
               <p class="body is-muted">Every project starts from what an audit, a workshop or the data&nbsp;showed.</p>
             </li>
             <li class="principle rv">
+              <span class="principle-n mono is-accent">02</span>
               <h3 class="t-h3b"><span class="nw">Design the&nbsp;system,</span> <span class="nw">then the&nbsp;pages.</span></h3>
               <p class="body is-muted">Templates and components&nbsp;first.</p>
             </li>
             <li class="principle rv">
+              <span class="principle-n mono is-accent">03</span>
               <h3 class="t-h3b">Design every state, not only the happy path.</h3>
               <p class="body is-muted">Empty, loading, partial and error states are part of the&nbsp;brief.</p>
             </li>
             <li class="principle rv">
+              <span class="principle-n mono is-accent">04</span>
               <h3 class="t-h3b">Write decisions down, with what I rejected.</h3>
               <p class="body is-muted">Each key decision records the option I turned down and <span class="nw"><span class="nw">the trade-off.</span></span></p>
             </li>
@@ -384,7 +386,6 @@
         </section>
         <section id="anatomy" class="sec ">
           <header class="sec-head rv">
-            <p class="mono is-accent eyebrow">Anatomy of a&nbsp;decision</p>
             <h2 class="t-h2">How I document a&nbsp;decision.</h2>
             <p class="lead">Four fields, always in the same&nbsp;order.</p>
           </header>
@@ -415,7 +416,7 @@
                     <span class="t-h3">Tablets lose inline filters but get one <span class="nw"><span class="nw">touch-first pattern.</span></span></span>
                   </li>
                 </ol>
-                <p class="body anatomy-link"><a class="ulink" href="financial-education.html#decision-3" data-umami-event="Open case study" data-umami-event-project="financial-education" data-umami-event-location="process">See the full card in Financial education platform, decision&nbsp;3 <svg class="ext" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+                <p class="body anatomy-link"><a class="ulink" href="financial-education.html#decision-3" data-umami-event="Open case study" data-umami-event-project="financial-education" data-umami-event-location="process">See the full card in Financial education platform, decision&nbsp;03 <svg class="ext" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
               </div>
               <div class="anatomy-panel" role="tabpanel" id="anat-panel-1" aria-labelledby="anat-tab-1" hidden>
                 <ol class="anatomy">
@@ -436,7 +437,7 @@
                     <span class="t-h3">Every component maintained in two&nbsp;themes.</span>
                   </li>
                 </ol>
-                <p class="body anatomy-link"><a class="ulink" href="network-security.html#decision-3" data-umami-event="Open case study" data-umami-event-project="network-security" data-umami-event-location="process">See the full card in Network security console, decision&nbsp;3 <svg class="ext" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+                <p class="body anatomy-link"><a class="ulink" href="network-security.html#decision-3" data-umami-event="Open case study" data-umami-event-project="network-security" data-umami-event-location="process">See the full card in Network security console, decision&nbsp;03 <svg class="ext" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
               </div>
               <div class="anatomy-panel" role="tabpanel" id="anat-panel-2" aria-labelledby="anat-tab-2" hidden>
                 <ol class="anatomy">
@@ -457,7 +458,7 @@
                     <span class="t-h3">A bigger state catalogue to&nbsp;maintain.</span>
                   </li>
                 </ol>
-                <p class="body anatomy-link"><a class="ulink" href="simulation.html#decision-3" data-umami-event="Open case study" data-umami-event-project="simulation" data-umami-event-location="process">See the full card in Simulation in the browser, decision&nbsp;3 <svg class="ext" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+                <p class="body anatomy-link"><a class="ulink" href="simulation.html#decision-3" data-umami-event="Open case study" data-umami-event-project="simulation" data-umami-event-location="process">See the full card in Simulation in the browser, decision&nbsp;03 <svg class="ext" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
               </div>
               <div class="anatomy-panel" role="tabpanel" id="anat-panel-3" aria-labelledby="anat-tab-3" hidden>
                 <ol class="anatomy">
@@ -478,10 +479,10 @@
                     <span class="t-h3">Two metrics to explain, handled with short&nbsp;tooltips.</span>
                   </li>
                 </ol>
-                <p class="body anatomy-link"><a class="ulink" href="ai-tutor.html#decision-2" data-umami-event="Open case study" data-umami-event-project="ai-tutor" data-umami-event-location="process">See the full card in AI tutor for families, decision&nbsp;2 <svg class="ext" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+                <p class="body anatomy-link"><a class="ulink" href="ai-tutor.html#decision-2" data-umami-event="Open case study" data-umami-event-project="ai-tutor" data-umami-event-location="process">See the full card in AI tutor for families, decision&nbsp;02 <svg class="ext" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
               </div>
             </div>
-            <noscript><p class="body anatomy-more">More examples: <a class="ulink" href="network-security.html#decision-3" data-umami-event="Open case study" data-umami-event-project="network-security" data-umami-event-location="process">Network security console, decision 3</a>, <a class="ulink" href="simulation.html#decision-3" data-umami-event="Open case study" data-umami-event-project="simulation" data-umami-event-location="process">Simulation in the browser, decision 3</a>, <a class="ulink" href="ai-tutor.html#decision-2" data-umami-event="Open case study" data-umami-event-project="ai-tutor" data-umami-event-location="process">AI tutor for families, decision 2</a>.</p></noscript>
+            <noscript><p class="body anatomy-more">More examples: <a class="ulink" href="network-security.html#decision-3" data-umami-event="Open case study" data-umami-event-project="network-security" data-umami-event-location="process">Network security console, decision 03</a>, <a class="ulink" href="simulation.html#decision-3" data-umami-event="Open case study" data-umami-event-project="simulation" data-umami-event-location="process">Simulation in the browser, decision 03</a>, <a class="ulink" href="ai-tutor.html#decision-2" data-umami-event="Open case study" data-umami-event-project="ai-tutor" data-umami-event-location="process">AI tutor for families, decision 02</a>.</p></noscript>
           </div>
         </section>
       </div>
